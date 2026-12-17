@@ -39,6 +39,12 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 | bui | Arthur Buies, La Lanterne, éd. de Montréal, 1884 | https://archive.org/details/lalanterne00buie | oui | Numéro de page seul en tête de page ; « p. 9-10 » : en-tête 9 non lu. |
 | bou | Errol Bouchette, L'indépendance économique du Canada français, 1906 | https://archive.org/details/lindependanceeco0000bouc | oui | Numéro de page en tête. |
 | fen | Fénelon, Lettre sur les occupations de l'Académie française, suivie des Lettres de Lamotte et de Fénelon sur Homère et sur les anciens, éd. E. Despois, Paris, Ch. Delagrave, 1868 | https://archive.org/details/lettresurlesoccu00fn | oui | En-têtes « N LETTRE SUR LES OCCUPATIONS » / « DE L'ACADÉMIE FRANÇOISE N » ; chiffres parfois mal lus (U = 14, 53 = 23, 415 = 115). Notes de bas de page de l'éditeur Despois, mêlées au texte dans l'OCR : ne pas les attribuer à Fénelon. Fiches : lectures/fenelon-lettre-academie.md. |
+| mau | Olivier Maurault, p.s.s., Le Petit Séminaire de Montréal, Montréal, 1918 | https://archive.org/details/lepetitsminair00mauruoft | oui | En-têtes « N LE PETIT SEMINAIRE DE MONTREAL » aux pages paires ; pages impaires sans en-tête (planches hors texte comptées). |
+| lar | Hubert LaRue, Les corporations religieuses catholiques de Québec, Québec, Augustin Côté, 1870 | https://archive.org/details/cihm_23664 | oui | Numéro de page seul en tête de page (« 20 ») ; le § VI (Séminaire de Québec) est cité par paragraphe, sa page n'étant pas sûre dans l'OCR. |
+| ste | Annuaire du Collège de Sainte-Anne de la Pocatière, no 1, année académique 1887-88, Sainte-Anne de la Pocatière, 1888 | https://archive.org/details/cihm_53271 | oui | Par section (« Instruction », « Conditions »). |
+| sj55 | Collège Saint-Jean (Edmonton, Alberta), annuaire de l'année 1954-1955 | https://archive.org/details/SJCFC-2-12-1 | oui | Par section (« Conditions d'admission », « Conditions financières »). Collège classique bilingue des Oblats, hors du Québec : à nommer comme tel. |
+| sj59 | Collège Saint-Jean (Edmonton, Alberta), Annuaire et prospectus 1958-1959 | https://archive.org/details/csjannuaire1959csj | oui | Par section (« Lauréats (1957-58) », « II — Conditions d'admission »). |
+| rim | Mgr Jean Langevin, évêque de Saint-Germain de Rimouski, Circulaire au clergé : diverses collectes, 27 novembre 1888 | https://archive.org/details/cihm_57361 | oui | Par article (« I. Bourses »). |
 
 ## Textes locaux hors notes
 
@@ -52,7 +58,7 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 - Programme des couvents du Bon-Pasteur de Québec (cihm_47958) : enseignement primaire, hors sujet.
 - Loi des cégeps (1967) : aucune copie numérisée libre trouvée ; seule note sans lien.
 
-## Sources d'aujourd'hui (page « Du cours classique et de l'école secondaire d'aujourd'hui » seulement)
+## Sources d'aujourd'hui (page « Du cours classique et de l'école secondaire d'aujourd'hui » ; et, pour la seule conversion des prix, page « De l'admission des élèves et de la dépense du cours »)
 
 Décision de Philippe (17 déc. 2026) : pour l'école d'aujourd'hui, on prend les données d'aujourd'hui ; tout ce qui touche au cours classique reste tiré de documents d'avant 1960.
 
@@ -70,3 +76,4 @@ Décision de Philippe (17 déc. 2026) : pour l'école d'aujourd'hui, on prend le
 | lip | Loi sur l'instruction publique (RLRQ, c. I-13.3), art. 14 et 36. Texte non versé au dossier (site bloqué d'ici) : lu en ligne le 17 déc. 2026, extrait non vérifié par verifier.py | https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3 |
 | pfeq1 | PFEQ, Enseignement secondaire, premier cycle, ch. 1, « Un programme de formation pour le XXIe siècle ». Texte non versé au dossier (lu en ligne le 17 déc. 2026, extraits courts) | https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/PFEQ-presentation-premier-cycle-secondaire.pdf |
 | peica | MEQ, Faits saillants PEICA 2022 | https://cdn-contenu.quebec.ca/cdn-contenu/education/recherches/Faits_saillants_peica_2022.pdf |
+| ipc | Source d'aujourd'hui (outil de conversion seulement) : Statistique Canada, tableau 18-10-0005-01, Indice des prix à la consommation, moyenne annuelle, non désaisonnalisé, Canada, ensemble (2002=100), vecteur v41693271. Lu le 17 déc. 2026 par l'interface WDS de Statistique Canada ; valeurs transcrites dans sources/textes/ipc.txt | https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=1810000501 |
