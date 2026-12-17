@@ -15,9 +15,11 @@ Règles : citer d'après le texte seulement (jamais de mémoire) ; le latin fait
 - [ ] Ratio Studiorum (rat, r06) : règles du professeur de rhétorique
 - [ ] Ratio Studiorum : règles du professeur d'humanités et de grammaire
 - [ ] Ratio Studiorum : règles communes des professeurs des classes inférieures
-- [ ] Fénelon, Lettre à l'Académie (texte ancien)
+- [x] Fénelon, Lettre à l'Académie (texte ancien) : sections IV (Rhétorique) et X (Anciens et modernes), éd. Despois 1868, clé fen
 - [ ] Sertillanges, La vie intellectuelle (édition d'avant 1960), ch. sur l'organisation du travail et les notes
 
 ## Fiches produites
 
 (La tâche ajoute ici une ligne par semaine : date, morceau lu, fichier de fiches.)
+
+- 2026-12-17 : Fénelon, Lettre à l'Académie, sections IV et X → lectures/fenelon-lettre-academie.md

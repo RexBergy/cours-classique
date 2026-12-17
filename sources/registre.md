@@ -38,6 +38,7 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 | rec | Recueil de documents sur la discussion des classiques chrétiens et païens au Canada (Annales de philosophie chrétienne, août 1867) | https://archive.org/details/cihm_04963 | oui | Pages paires « N LA QUESTION… », impaires « TELLE QU'ELLE EXISTE AU CANADA. N ». |
 | bui | Arthur Buies, La Lanterne, éd. de Montréal, 1884 | https://archive.org/details/lalanterne00buie | oui | Numéro de page seul en tête de page ; « p. 9-10 » : en-tête 9 non lu. |
 | bou | Errol Bouchette, L'indépendance économique du Canada français, 1906 | https://archive.org/details/lindependanceeco0000bouc | oui | Numéro de page en tête. |
+| fen | Fénelon, Lettre sur les occupations de l'Académie française, suivie des Lettres de Lamotte et de Fénelon sur Homère et sur les anciens, éd. E. Despois, Paris, Ch. Delagrave, 1868 | https://archive.org/details/lettresurlesoccu00fn | oui | En-têtes « N LETTRE SUR LES OCCUPATIONS » / « DE L'ACADÉMIE FRANÇOISE N » ; chiffres parfois mal lus (U = 14, 53 = 23, 415 = 115). Notes de bas de page de l'éditeur Despois, mêlées au texte dans l'OCR : ne pas les attribuer à Fénelon. Fiches : lectures/fenelon-lettre-academie.md. |
 
 ## Textes locaux hors notes
 
