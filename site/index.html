@@ -266,7 +266,7 @@ footer a{text-decoration:none;margin:0 8px}
 </div></section>
 
 </main>
-<footer><a href="#accueil">Table des matières</a>·<a href="#latin">Latin</a>·<a href="#college">Le collège</a>·<a href="#bibliotheque">Bibliothèque</a>·<a href="#credits">Crédits</a><div style="margin-top:10px">Prototype. Les programmes des classes sont des programmes types, établis d'après le Ratio et les usages des collèges canadiens.</div></footer>
+<footer><a href="#accueil">Table des matières</a>·<a href="#latin">Latin</a>·<a href="#college">Le collège</a>·<a href="#bibliotheque">Bibliothèque</a>·<a href="#credits">Crédits</a><div style="margin-top:10px">Les programmes sont ceux du collège Sainte-Marie (1919) et du Petit Séminaire de Québec (1863), cités d'après les originaux.</div></footer>
 
 <script>
 {
@@ -449,7 +449,8 @@ const SRC={
  rec:{t:"Recueil de quelques documents historiques concernant la discussion sur les classiques chrétiens et païens dans le Canada, extrait des Annales de philosophie chrétienne, août 1867",u:"https://archive.org/details/cihm_04963"},
  bui:{t:"Arthur Buies, La Lanterne [1868-1869], nouvelle édition, Montréal, 1884",u:"https://archive.org/details/lalanterne00buie"},
  bou:{t:"Errol Bouchette, L'indépendance économique du Canada français, Arthabaska, 1906",u:"https://archive.org/details/lindependanceeco0000bouc"},
- par:{t:"Rapport de la Commission royale d'enquête sur l'enseignement dans la province de Québec (rapport Parent), t. II, Les structures pédagogiques, 1964 ; éd. numérique des Classiques des sciences sociales",u:"http://classiques.uqam.ca/contemporains/quebec_commission_parent/quebec_commission_parent.html"},
+ par:{t:"Rapport de la Commission royale d'enquête sur l'enseignement dans la province de Québec (rapport Parent), t. II, Les structures pédagogiques, 1964 ; éd. numérique des Classiques des sciences sociales",u:"https://classiques.uqam.ca/contemporains/quebec_commission_parent/commission_parent.html"},
+ lor:{t:"S.-A. Lortie, Elementa philosophiae christianae ad mentem S. Thomae Aquinatis exposita, t. I, Québec, L'Action sociale, 1917",u:"https://archive.org/details/elementaphilosop01lort"},
  soir:{t:"Petit Séminaire de Québec : soirée dramatique et musicale donnée par les élèves de rhétorique, 1899",u:"https://www.canadiana.ca/view/oocihm.35442"}
 };
 
@@ -569,7 +570,7 @@ philo:{
  },
  auteurs:[
   ["Maîtres","Aristote, dont le maître ne s'écartera pas sans raison ;{r06|Règles du professeur de philosophie, 2} saint Thomas d'Aquin, dont Léon XIII recommande la doctrine.{paq|p. 298}"],
-  ["Manuels parus à Québec","les <i>Institutiones philosophicae</i> de M. Jérôme Demers (1835), premier traité de philosophie imprimé au pays, et les <i>Elementa philosophiae christianae</i> de Mgr Lortie (1917)."],
+  ["Manuels parus à Québec","les <i>Institutiones philosophicae</i> de M. Jérôme Demers, imprimées à Québec en 1835 ;{dem|page de titre} les <i>Elementa philosophiae christianae</i> de Mgr Lortie, dans l'édition de 1917.{lor|t. I, page de titre}"],
   ["Manuels de l'époque","la logique, la métaphysique et la morale du P. Jouin ; l'apologétique du P. Devivier.{s19|Matière de l'enseignement}{b75|Cours classique}"],
   ["Sciences","la physique de Ganot, de Péclet ; la chimie de Troost ou de Desmarest.{b75|Cours classique}{q39|Philosophie}{s19|Matière de l'enseignement}"]
  ]
@@ -588,7 +589,7 @@ const CLSX={
   raison:[`La troisième classe achève la grammaire. Le <i>Ratio</i> en fait le degré de « la connaissance achevée de la grammaire » : on y reprend la syntaxe depuis le commencement, en y ajoutant toutes les exceptions et tous les idiotismes, la construction figurée et l'art de la mesure des vers.{rat|Règles du professeur de la grammaire supérieure, 1}`,
    `Le nom de la classe vient de la <i>méthode</i>, c'est-à-dire de la « manière de rendre en latin les gallicismes ».{m00|II} À la fin de l'année, la méthode est « terminée ».{q63|Cinquième}`]},
  versification:{ratio:"Ars metrica (fin de la grammaire supérieure)",
-  raison:[`Le <i>Ratio</i> place l'art de la mesure des vers à la fin de la grammaire.{rat|Règles du professeur de la grammaire supérieure, 1} Les collèges du pays en ont fait une classe à part, qui ouvre les humanités.`,
+  raison:[`Le <i>Ratio</i> place l'art de la mesure des vers à la fin de la grammaire.{rat|Règles du professeur de la grammaire supérieure, 1} Les collèges du pays en ont fait une classe à part : la Versification à Sainte-Marie,{s19|Matière de l'enseignement} la quatrième au Petit Séminaire de Québec,{q63|Quatrième} la troisième au Petit Séminaire de Montréal.{m00|II}`,
    `On y apprend la prosodie latine et la versification, avec un abrégé de mythologie « pour l'intelligence des poètes » ; on explique Virgile et Ovide, et l'on orne la mémoire des fables de La Fontaine.{m00|II} À Québec, en quatrième, on composait les premiers vers latins.{q63|Quatrième}`]},
  "belles-lettres":{ratio:"Humanitas",
   raison:[`Au sortir de la grammaire, la classe d'humanités doit « préparer comme le terrain de l'éloquence ». Elle le fait de trois manières : par la connaissance de la langue, par quelque érudition, et par une courte exposition des préceptes de la rhétorique.{rat|Règles du professeur d'humanités, 1}`,
@@ -755,7 +756,7 @@ manuels:{titre:"Les manuels",lead:"Les manuels changent d'une maison et d'une g�
  <p><span class="sc red">Ce qu'on peut répondre.</span> — Le cours ne prétendait pas être l'école de tous. Il voulait, avant de faire des médecins ou des négociants, « former des hommes ».{paq|p. 303-304} Or le rapport lui-même demande à l'éducateur de chercher un humanisme moderne « sans négliger de puiser dans la tradition »,{par|§ 2} et veut que chacun puisse s'épanouir dans « l'humanisme complet ».{par|§ 259} La vraie question n'était donc pas d'abolir la formation générale, mais de l'étendre à un plus grand nombre.</p>
  <h2>« Une formation trop exclusivement générale »</h2>
  <p><span class="sc red">Le reproche.</span> — L'ancien cours offrait à une minorité « une longue formation trop exclusivement générale ».{par|§ 261} En sciences et en sciences humaines, le bachelier « retardait de deux ans » sur le finissant du <i>high school</i>.{par|§ 33}</p>
- <p><span class="sc red">Ce qu'il a de juste.</span> — Le retard est un fait. Le futur chimiste ou économiste commençait sa spécialité plus tard que son voisin de langue anglaise.</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Le retard est un fait. Le bachelier n'était nullement spécialisé en sciences, alors que le finissant du <i>high school</i> avait déjà commencé ses études universitaires dans ces matières.{par|§ 33}</p>
  <p><span class="sc red">Ce qu'on peut répondre.</span> — Ce retard était voulu. Le système des jésuites visait d'abord l'exercice général de l'esprit ;{sch|p. 456} « l'enseignement professionnel est une chose et l'enseignement secondaire en est une autre ».{paq|p. 303} Le rapport reconnaît d'ailleurs que les collèges classiques avaient déjà commencé à diversifier leur enseignement par des options, « dans leur volonté de s'adapter aux nécessités contemporaines ».{par|§ 74}</p>
  <h2>« L'homme de la Renaissance »</h2>
  <p><span class="sc red">Le reproche.</span> — L'homme de la Renaissance, « connaissant tous les Grecs et les Latins, connaissant peu l'univers des sciences », pouvait se croire universel ; on ne le peut plus aujourd'hui.{par|§ 77}</p>
@@ -763,7 +764,7 @@ manuels:{titre:"Les manuels",lead:"Les manuels changent d'une maison et d'une g�
  <p><span class="sc red">Ce qu'on peut répondre.</span> — Le cours classique du pays n'enfermait pas l'élève chez les Grecs et les Latins : à Sainte-Marie, il comprenait l'histoire, la géographie, les mathématiques, l'anglais, et deux années de philosophie et de sciences.{s19|Cours classique} Dès 1832, le <i>Ratio</i> revu donnait plus de temps aux mathématiques et aux sciences.{sch|p. 191-192} Quant à la prétention, Rollin apprenait au contraire à l'élève à ne pas « prononcer d'un ton de maître ».{rol1|p. 302} Le rapport lui-même conclut que le secondaire, « tout comme autrefois », enseignera « un certain ensemble assez complet de connaissances ».{par|§ 77}</p>
  <h2>Le prestige des humanités</h2>
  <p><span class="sc red">Le reproche.</span> — L'opinion publique « donne tout le prestige aux humanités » et regarde le cours technique comme un pis-aller ; bien des parents rougiraient de voir leur enfant s'y engager.{par|§ 12}</p>
- <p><span class="sc red">Ce qu'il a de juste.</span> — Ce préjugé était réel, et il a nui à bien des enfants.</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Ce préjugé était réel, et le rapport en nomme les effets : « mauvaises orientations, échecs, retards scolaires, pertes de temps et d'argent ».{par|§ 12}</p>
  <p><span class="sc red">Ce qu'on peut répondre.</span> — Le rapport attribue ce préjugé au « jeu de l'opinion publique », non à l'enseignement des collèges.{par|§ 12} Les maîtres eux-mêmes ne promettaient pas un rang. Ils voulaient former « des jeunes gens d'étude, de piété, de devoir et d'initiative ».{s19|début} En 1914, ils déploraient que tant de jeunes gens préfèrent « des situations de tout repos » à l'effort intellectuel.{act|p. 165}</p>
  <h2>Des collèges trop nombreux et trop petits</h2>
  <p><span class="sc red">Le reproche.</span> — Une centaine de collèges classiques donnent l'enseignement « collégial » ; cette dispersion est un « gaspillage d'énergies et de ressources ».{par|§ 260}</p>
@@ -771,15 +772,15 @@ manuels:{titre:"Les manuels",lead:"Les manuels changent d'une maison et d'une g�
  <p><span class="sc red">Ce qu'on peut répondre.</span> — C'est un reproche de moyens, non de principe. Le rapport convient d'ailleurs que beaucoup de collèges « ont heureusement répondu » au besoin des familles des campagnes et des petites villes.{par|§ 260}</p>
  <h2>L'abandon des études</h2>
  <p><span class="sc red">Le reproche.</span> — Dans les collèges classiques affiliés à l'Université de Montréal, environ 25 % des élèves abandonnent pendant les quatre années « collégiales », malgré la sélection faite auparavant.{par|§ 352}</p>
- <p><span class="sc red">Ce qu'il a de juste.</span> — Un élève sur quatre n'achevait pas son cours.</p>
- <p><span class="sc red">Ce qu'on peut répondre.</span> — Le même paragraphe donne les termes de comparaison : 14 % en Grande-Bretagne, et jusqu'à 40 et même 50 % en France et aux États-Unis, dans l'enseignement supérieur.{par|§ 352} Le chiffre des collèges n'a donc rien d'exceptionnel.</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Dans ces collèges, un élève sur quatre quittait pendant les années « collégiales ». Le rapport précise qu'il n'a pas de données globales pour le Québec.{par|§ 352}</p>
+ <p><span class="sc red">Ce qu'on peut répondre.</span> — Le même paragraphe donne les termes de comparaison : 14 % en Grande-Bretagne, et jusqu'à 40 et même 50 % en France et aux États-Unis, dans l'enseignement supérieur.{par|§ 352} Le taux des collèges se place donc entre ces chiffres : plus haut qu'en Grande-Bretagne, bien plus bas qu'en France et aux États-Unis.</p>
  <h2>Ce qui ressort de cet examen</h2>
  <p>Les critiques se rangent en deux familles. Les unes visent le principe : trop de païens pour les uns, trop de lettres et pas assez de science pour les autres. Les autres visent l'exécution : des maîtres ou des manuels médiocres, des collèges trop petits, des diplômés pédants. Sur le principe, l'Église a tranché en faveur des auteurs anciens, et même Bouchette et le rapport Parent, dans les passages relevés ici, ne demandent pas qu'on abolisse les humanités : ils refusent qu'elles soient la seule voie, et veulent y joindre la science. Sur l'exécution, les reproches étaient souvent fondés. Les maîtres eux-mêmes, au congrès de 1914, parlaient déjà ouvertement des faiblesses de leurs maisons.{act|p. 21, 55, 165} Ce que le cours classique enseignait de meilleur, la lecture des grands auteurs, la prélection, l'effort, la formation de l'homme avant celle du spécialiste, n'est pas, dans ces passages, ce que le rapport lui reproche.</p>`}
 };
 
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=i=>document.getElementById(i);
-const R=["I","II","III","IV","V","VI","VII","VIII"];
+const R=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII"];
 const lvById=Object.fromEntries(LV.map(l=>[l.id,l]));
 const SUBJ={latin:"Latin",grec:"Grec",francais:"Français",histoire:"Histoire",philo:"Philosophie"};
 const SUBMATCH={latin:["latin"],grec:["grec"],francais:["francais"],histoire:["histoire"],philo:["philo"]};
