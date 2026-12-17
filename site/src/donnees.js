@@ -18,38 +18,17 @@ const IMG={
  bossuet:{f:"img/bossuet.jpg",t:"Bossuet",a:"gravure de Drevet, d'après Hyacinthe Rigaud",d:"d'après le portrait de 1702",l:"Gravure (détail)",u:"https://commons.wikimedia.org/wiki/File:Visage_bossuet_drevet_d_apres_rigaud.jpg",lic:"Domaine public"},
  groulx:{f:"img/groulx.jpg",t:"L'abbé Lionel Groulx, professeur d'histoire à l'Université de Montréal",a:"Agence Rol",d:"20 janvier 1931",l:"Bibliothèque nationale de France, Estampes et photographie",u:"https://commons.wikimedia.org/wiki/File:20-1-31,_l'abbé_Lionel_Groulx,_professeur_d'histoire_à_l'université_de_Montréal_-_btv1b532384664.jpg",lic:"Domaine public"},
 };
-const ALIAS={arts:"classe",ignace:"hero",seminaire:"pseminaire"};
-const IK=k=>IMG[k]?k:ALIAS[k];
 const LV=[
- {id:"elements",n:"Éléments latins",ratio:"Grammaire inférieure",rl:"Infima grammatica",age:"12-13 ans",ex:"Déclinaisons et conjugaisons",img:"arts",
-  s:"On y apprend les formes : les cinq déclinaisons, les conjugaisons, les premiers mots. L'élève traduit des phrases très simples et l'histoire sainte en latin facile."},
- {id:"syntaxe",n:"Syntaxe",ratio:"Grammaire moyenne",rl:"Media grammatica",age:"13-14 ans",ex:"Règles d'accord et de construction",img:"arts",
-  s:"On passe des mots à la phrase : accords, cas, propositions. Les premières versions suivies sont tirées des vies des hommes illustres de Rome."},
- {id:"methode",n:"Méthode",ratio:"Grammaire supérieure",rl:"Suprema grammatica",age:"14-15 ans",ex:"Syntaxe complète, éléments de grec",img:"classe",
-  s:"On achève la grammaire latine et l'on avance dans le grec. On lit César et les fables de Phèdre ; les thèmes deviennent plus étendus."},
- {id:"versification",n:"Versification",ratio:"Humanités, première année",rl:"Humanitas",age:"15-16 ans",ex:"Prosodie et vers latins",img:"virgile",
-  s:"On apprend la quantité des syllabes et la mesure des vers. L'élève compose des vers latins à l'imitation d'Ovide et de Virgile, le Gradus à la main."},
- {id:"belles-lettres",n:"Belles-Lettres",ratio:"Humanités, seconde année",rl:"Humanitas",age:"16-17 ans",ex:"Narration, description, lettre",img:"homere",
-  s:"On lit les auteurs pour leurs beautés : Virgile, Horace, Tite-Live, Homère. On étudie les genres et l'on compose narrations, portraits et lettres."},
- {id:"rhetorique",n:"Rhétorique",ratio:"Rhétorique",rl:"Rhetorica",age:"17-18 ans",ex:"Le discours",img:"ciceron",
-  s:"C'est le couronnement des lettres : l'art de persuader. On y apprend les préceptes de Cicéron, d'Aristote et de Quintilien, on analyse les grands discours et l'on compose des discours latins et français."},
- {id:"philo1",n:"Philosophie I",ratio:"Logique",rl:"Logica",age:"18-19 ans",ex:"Logique et dispute",img:"thomas",
-  s:"On y étudie la logique, la critique et la métaphysique générale selon la doctrine de saint Thomas, longtemps enseignées en latin, avec les disputes du samedi."},
- {id:"philo2",n:"Philosophie II",ratio:"Physique et métaphysique",rl:"Physica, Metaphysica",age:"19-20 ans",ex:"Morale et sciences",img:"hero",
-  s:"On y étudie la psychologie, la théodicée et la morale, avec la physique et la chimie. Le cours se termine par l'examen du baccalauréat ès arts."}
+ {id:"elements",n:"Éléments latins"},
+ {id:"syntaxe",n:"Syntaxe"},
+ {id:"methode",n:"Méthode"},
+ {id:"versification",n:"Versification"},
+ {id:"belles-lettres",n:"Belles-Lettres"},
+ {id:"rhetorique",n:"Rhétorique"},
+ {id:"philo1",n:"Philosophie I"},
+ {id:"philo2",n:"Philosophie II"}
 ];
-const GRID={
- elements:{latin:"Déclinaisons, conjugaisons. Epitome historiae sacrae.",grec:"—",francais:"Grammaire de Lhomond ; dictées, analyse.",philo:"—"},
- syntaxe:{latin:"Accords et cas. De viris illustribus, Cornélius Népos.",grec:"Premiers éléments, dans certaines maisons.",francais:"Analyse logique ; narrations simples.",philo:"—"},
- methode:{latin:"Syntaxe complète. César, Phèdre.",grec:"Grammaire de Burnouf ; fables d'Ésope.",francais:"Lettres et récits ; morceaux choisis.",philo:"—"},
- versification:{latin:"Prosodie, vers latins. Ovide, Bucoliques.",grec:"Xénophon ; premiers chants d'Homère.",francais:"Versification française ; La Fontaine.",philo:"—"},
- "belles-lettres":{latin:"Énéide, Horace, Tite-Live.",grec:"Homère, Odyssée ; Plutarque.",francais:"Les genres ; Corneille, Racine, Boileau.",philo:"—"},
- rhetorique:{latin:"Cicéron, De oratore ; Quintilien ; Tacite.",grec:"Démosthène ; Platon.",francais:"Bossuet ; littérature canadienne.",philo:"—"},
- philo1:{latin:"Langue des cours et des disputes.",grec:"—",francais:"Dissertation philosophique.",philo:"Logique, critique, métaphysique générale."},
- philo2:{latin:"Thèses du baccalauréat en latin.",grec:"—",francais:"Dissertation philosophique.",philo:"Psychologie, théodicée, morale ; sciences."}
-};
 const MT={latin:"Latin",grec:"Grec",francais:"Français",philo:"Philosophie",histoire:"Histoire et doctrine",anglais:"Anglais",sciences:"Sciences"};
-const MSUB={latin:{img:"virgile",s:"Le latin est la colonne du cours : on le commence dès la première année et on ne le quitte plus."},grec:{img:"homere",s:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard."},francais:{img:"seminaire",s:"Le français se forme par la traduction et l'imitation des grands écrivains du XVIIe siècle."},philo:{img:"thomas",s:"Deux années de philosophie scolastique, selon la doctrine de saint Thomas."}};
 const TY={officiel:"Texte officiel",manuel:"Manuel",auteur:"Auteur expliqué",doctrine:"Doctrine de l'enseignement",temoin:"Histoire et témoignage"};
 const RATIO="Prescrit par le Ratio de 1599", PAQ="Cité par Mgr Paquet (1909)";
 const B=[
@@ -100,29 +79,6 @@ const B=[
 const LATIN=new Set(["r1606","r1832","pach","inst","alv","soar","gret","cand","diis","epit","vir","dem","zig","lo1","lo2","thes"]),EN=new Set(["fitz","hug","sch"]);
 B.forEach(b=>b.lg=EN.has(b.id)?"en":LATIN.has(b.id)?"la":"fr");
 const GEN=[{h:"Le Ratio de 1599 prescrit",items:[["alv","la grammaire latine du P. Alvarez"],["soar","la rhétorique du P. Soarez (« Cyprien »)"],["cic","Cicéron, dont le style doit être pris presque seul"]]},{h:"Les maîtres jésuites ont laissé",items:[["jouv","la méthode du professeur"],["cand","le manuel de rhétorique de l'élève"],["diis","la fable pour lire les poètes"],["grad","le dictionnaire du versificateur"],["gret","la grammaire grecque des collèges"]]},{h:"Mgr Paquet (1909) s'appuie sur",items:[["leo","Léon XIII, Depuis le jour"],["fou","Fouillée, Les études classiques et la démocratie"],["sch","Schwickerath, Jesuit Education"],["roch","Rochemonteix, Le collège de La Flèche"],["dup","Mgr Dupanloup"],["roll","Rollin, qu'il nomme d'après Rochemonteix"]]}];
-const DETAIL={
- rhetorique:{
-  intro:"La Rhétorique couronne les humanités. Pendant cinq années, l'élève a appris la langue, puis la poésie, puis le goût ; il apprend maintenant à s'en servir, en composant un discours qui instruise, qui plaise et qui touche. Le Ratio nomme cette fin <span class=\"lat\">eloquentia perfecta</span>, l'éloquence accomplie, qui unit la parole, la pensée et la vertu.",
-  def:"<b>La rhétorique</b> est l'art de bien dire, c'est-à-dire de parler de manière à persuader. Elle se divise en cinq parties : l'invention, qui trouve les arguments ; la disposition, qui les ordonne ; l'élocution, qui les exprime ; la mémoire, qui les retient ; l'action, qui les prononce. Instruire, plaire et toucher sont, selon Cicéron, les trois devoirs de l'orateur.",
-  goals:["Connaître les préceptes des cinq parties de la rhétorique","Analyser un discours modèle : plan, preuves, figures, mouvements","Composer un discours complet, en latin et en français","Prononcer en public : déclamations et académies"],
-  latin:["Cicéron : Catilinaires, Pro Archia, Pro Milone, De oratore","Quintilien : Institution oratoire, livres choisis","Tite-Live : discours des grands personnages","Horace : Odes et Art poétique"],
-  grec:["Démosthène : Philippiques, Sur la couronne","Homère : chants choisis","Platon : dialogues choisis","Les Pères grecs : saint Jean Chrysostome"],
-  fr:["Bossuet : Oraisons funèbres, Sermons","Corneille et Racine : tragédies","Boileau : Art poétique","Les orateurs et poètes canadiens, d'après M. Camille Roy"],
-  ex:["Le discours latin, à l'imitation de Cicéron","La dissertation littéraire en français","L'analyse d'un discours modèle","La traduction d'un passage de Démosthène","La déclamation devant la classe et les séances publiques"],
-  end:"Dans les collèges affiliés à l'Université Laval, puis à l'Université de Montréal, l'année se terminait par un premier examen universitaire, le baccalauréat de rhétorique. Les élèves donnaient aussi des séances publiques, dont le Petit Séminaire de Québec a conservé les programmes.",
-  qz:["Quelle est la fin de la classe de Rhétorique ?","Qu'est-ce que la rhétorique ?","En combien de parties se divise-t-elle ? Nommez-les.","Quels sont les trois devoirs de l'orateur ?","Quel manuel de rhétorique le Ratio fait-il suivre ?","Quels discours de Cicéron explique-t-on dans cette classe ?","Quel orateur grec lui est comparé ?","Quel est le modèle de l'éloquence française ?","Qu'appelle-t-on une académie ?","Par quel examen se terminait l'année ?"]
- }
-};
-const MD={
- latin:{
-  intro:"Le latin est comme la colonne du cours. On le commence dès la première année et on ne le quitte plus : il sert à apprendre la grammaire, puis la poésie, puis l'éloquence, puis la philosophie, enseignée elle-même en latin.",
-  why:"Traduire du latin, c'est apprendre à penser. La langue procède par flexions ; elle est concise, et chaque terminaison y compte. L'élève doit analyser avant de comprendre, puis chercher en français le mot propre. Cet exercice, répété huit années durant, forme l'exactitude de l'esprit ; c'est pourquoi Mgr Paquet loue le latin «\u00a0par son énergie, sa précision, son relief\u00a0».",
-  steps:{elements:"Les formes : déclinaisons, conjugaisons, premiers mots. On lit l'Epitome historiae sacrae, dans la grammaire de Lhomond, ou jadis dans l'abrégé d'Alvarez.",syntaxe:"Les accords et les cas ; les propositions. On lit le De viris illustribus et Cornélius Népos.",methode:"La syntaxe complète. On lit César et les fables de Phèdre ; la grammaire est celle de Burnouf.",versification:"La prosodie et la mesure des vers. On lit Ovide et les Bucoliques ; on compose les premiers vers latins, le Gradus à la main.",["belles-lettres"]:"La lecture littéraire. On lit l'Énéide, Horace, Tite-Live et les lettres de Cicéron.",rhetorique:"L'éloquence. On lit les discours de Cicéron, le De oratore, Quintilien et Tacite ; on compose des discours latins.",philo1:"Le latin devient langue de travail : cours, manuels et disputes de philosophie (Demers, Zigliara, Lortie).",philo2:"Même usage en morale et en métaphysique ; les thèses du baccalauréat sont rédigées en latin."},
-  exs:[["Le thème","On traduit du français en latin ; il oblige à posséder la grammaire de l'intérieur."],["La version","On traduit du latin en français ; elle oblige à comprendre, puis à bien écrire."],["Les vers latins","On compose des hexamètres ; ils obligent à connaître la quantité de chaque syllabe."],["La récitation","On apprend par cœur les règles et les grands textes."]],
-  qz:["Pourquoi le latin est-il appelé la colonne du cours ?","Par quel livre commence la lecture du latin ?","Quelle grammaire le Ratio impose-t-il ?","Qu'est-ce qu'un thème ? une version ?","À quoi sert le Gradus ad Parnassum ?","En quelle classe compose-t-on des vers latins ?","Quels auteurs lit-on en Belles-Lettres ?","Pourquoi le latin forme-t-il l'exactitude de l'esprit ?"]
- }
-};
-const MS={grec:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard : on apprend la grammaire (celle de Gretser jadis, celle de Burnouf ensuite), puis on lit Xénophon, Homère, Démosthène et Platon dans les éditions juxtalinéaires.",francais:"Le français se forme par la traduction et l'imitation. On y lit les classiques du XVIIe siècle et, à la fin du cours, les auteurs canadiens, d'après le manuel de M. Camille Roy.",philo:"On y consacre deux années de philosophie scolastique selon saint Thomas : logique, métaphysique, psychologie, théodicée et morale. Les manuels sont latins, de Demers (1835) à Lortie (1917) ; le français s'impose à partir des années 1940."};
 
 /* Planches : la gravure en tête de chaque page, et celles qui suivent un titre de section (indice du <h2>) */
 const PLX={
