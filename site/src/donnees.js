@@ -48,7 +48,7 @@ const GRID={
  philo1:{latin:"Langue des cours et des disputes.",grec:"—",francais:"Dissertation philosophique.",philo:"Logique, critique, métaphysique générale."},
  philo2:{latin:"Thèses du baccalauréat en latin.",grec:"—",francais:"Dissertation philosophique.",philo:"Psychologie, théodicée, morale ; sciences."}
 };
-const MT={latin:"Latin",grec:"Grec",francais:"Français",philo:"Philosophie",histoire:"Histoire et doctrine"};
+const MT={latin:"Latin",grec:"Grec",francais:"Français",philo:"Philosophie",histoire:"Histoire et doctrine",anglais:"Anglais",sciences:"Sciences"};
 const MSUB={latin:{img:"virgile",s:"Le latin est la colonne du cours : on le commence dès la première année et on ne le quitte plus."},grec:{img:"homere",s:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard."},francais:{img:"seminaire",s:"Le français se forme par la traduction et l'imitation des grands écrivains du XVIIe siècle."},philo:{img:"thomas",s:"Deux années de philosophie scolastique, selon la doctrine de saint Thomas."}};
 const TY={officiel:"Texte officiel",manuel:"Manuel",auteur:"Auteur expliqué",doctrine:"Doctrine de l'enseignement",temoin:"Histoire et témoignage"};
 const RATIO="Prescrit par le Ratio de 1599", PAQ="Cité par Mgr Paquet (1909)";

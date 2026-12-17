@@ -5,6 +5,8 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 | Clé | Ouvrage | Lien | Texte local | Pagination dans l’OCR |
 |---|---|---|---|---|
 | tho | Saint Thomas d'Aquin, Summa theologica, t. I (Prima pars), Turin, Marietti, 1926 — extrait : Ia, q. 39 | https://archive.org/details/sthomaeaquinatis0001thom | oui (extrait) | En-têtes de page en chiffres seuls (« 266 »). |
+| som | Saint Thomas d'Aquin, La Somme théologique, trad. intégrale de l'abbé C.-J. Drioux, Paris, Belin, 1851 et suiv., 8 tomes | https://archive.org/details/lasommethologi01thom (t. 1 ; t. 2 à 8 : …02thom à …08thom) | oui (8 tomes) | Citer par partie, question, article (« Ia q. 117 a. 1 ») ; l'OCR sépare les tomes par « ===== TOME n ». Traduction : le latin (tho) fait foi. Voir sources/maitres-a-penser.md. |
+| gro | Abbé Lionel Groulx, L'éducation de la volonté en vue du devoir social, conférence à l'Académie Émard, collège de Valleyfield, 22 février 1906, Montréal, 1906 | https://archive.org/details/leducationdelavo0000grou | oui | Pas de pagination fiable : citer par passage (« conférence, début », etc.). |
 | s19 | Prospectus du Collège Sainte-Marie, Montréal, 1919 | https://archive.org/details/cihm_79267 | oui | Par section du prospectus (« Matière de l’enseignement », « Discipline… »). |
 | q63 | Programme des études du Petit Séminaire de Québec, Québec, A. Côté, 1863 | https://archive.org/details/cihm_47543 | oui | Par classe (« Septième »… « Classes de philosophie »). |
 | q39 | Programme abrégé du cours d'études du Petit Séminaire de Québec pour l'année 1838-1839 | https://archive.org/details/cihm_47505 | oui | Par classe. |

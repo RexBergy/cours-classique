@@ -22,3 +22,5 @@
 - Dossier versé dans le dépôt GitHub RexBergy/cours-classique (public, pour GitHub Pages). Les leçons de latin (archives/lecons-latin) restent hors du dépôt, dans l'archive zip.
 - Version embellie approuvée par Philippe (17 déc., 13 h 44, heure de Québec) et versée dans le dépôt, puis les corrections de relecture 1 à 5.
 - lectures/plan.md : plan de la « lecture de la semaine » (tâche planifiée).
+- 2026-12-17 : versés au dossier les textes des maîtres à penser : som (Somme théologique, trad. Drioux, 1851, 8 tomes) et gro (Groulx, L'éducation de la volonté, 1906) ; registre mis à jour ; passages repérés dans sources/maitres-a-penser.md.
+- 2026-12-17 : Bibliothèque : 29 manuels nommés dans les programmes (m00, q39, q63, b75, s19) ajoutés, chacun avec le programme qui le nomme (champ c) ; matières « Anglais » et « Sciences » ajoutées au filtre. Liste complète, avec les introuvables : /mnt/project-files/recherche-manuels/manuels-des-programmes.md.
