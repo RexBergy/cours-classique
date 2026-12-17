@@ -14,7 +14,7 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 | b75 | Collège Bourget à Rigaud : prospectus, 1875 | https://archive.org/details/cihm_54201 | oui | Par section. |
 | rat | Ratio atque institutio studiorum Societatis Jesu, édition revue de 1832 | https://archive.org/details/bub_gb_oVUEtNxvIH8C | oui | Par règle (« Règles du professeur de rhétorique, 1 »). OCR très imparfait. |
 | r06 | Ratio atque institutio studiorum Societatis Iesu, édition de 1606 | https://archive.org/details/bub_gb_6mcuvbXlgXEC | oui | Par règle. OCR très imparfait. |
-| paq | Mgr L.-A. Paquet, L'Église et l'éducation, Québec, 1909, ch. XI | https://archive.org/details/cihm_75442 | oui | En-têtes « — N — » fiables. |
+| paq | Mgr L.-A. Paquet, L'Église et l'éducation, Québec, 1909 (introduction et ch. XI) | https://archive.org/details/cihm_75442 | oui | En-têtes « — N — » fiables. |
 | rol1 | Rollin, Traité des études, éd. Letronne, Paris, Didot, 1881, t. I | https://archive.org/details/traitedesetudes01rolluoft | oui | En-têtes « TRAITÉ DES ÉTUDES. N » ; chiffres souvent déformés (10» = 108). |
 | rol2 | Rollin, Traité des études, éd. de 1881, t. II | https://archive.org/details/traitedesetudes02rolluoft | oui | Idem t. I. |
 | rol3 | Rollin, Traité des études, éd. de 1881, t. III | https://archive.org/details/traitedesetudes03rolluoft | oui | Idem t. I. |
@@ -51,6 +51,7 @@ Décision de Philippe (17 déc. 2026) : pour l'école d'aujourd'hui, on prend le
 | cgar | Cégep Garneau, Formation générale 2026-2027 | https://espace-etudiant.cegepgarneau.ca/formation-generale-2026-2027/ |
 | pisa22 | CMEC, Measuring Up: PISA 2022 | https://www.cmec.ca/Publications/Lists/Publications/Attachments/438/PISA-2022_Canadian_Report_EN.pdf |
 | pisa25 | CMEC, Faits saillants PISA 2025 | https://www.cmec.ca/docs/pisa2025/PISA_2025_Highlights_FR.pdf |
+| lip | Loi sur l'instruction publique (RLRQ, c. I-13.3), art. 14 et 36 | https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3 |
 | peica | MEQ, Faits saillants PEICA 2022 | https://cdn-contenu.quebec.ca/cdn-contenu/education/recherches/Faits_saillants_peica_2022.pdf |
 | rec | Recueil de documents sur la discussion des classiques chrétiens et païens au Canada (Annales de philosophie chrétienne, août 1867) | https://archive.org/details/cihm_04963 | oui | Pages paires « N LA QUESTION… », impaires « TELLE QU'ELLE EXISTE AU CANADA. N ». |
 | bui | Arthur Buies, La Lanterne, éd. de Montréal, 1884 | https://archive.org/details/lalanterne00buie | oui | Numéro de page seul en tête de page ; « p. 9-10 » : en-tête 9 non lu. |
