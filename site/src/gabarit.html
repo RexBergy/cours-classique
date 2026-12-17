@@ -68,6 +68,8 @@ nav.top a[aria-current=page]{color:var(--red)}
 .tp .ep{font-style:italic;color:var(--red);margin:26px 0 22px;font-size:19px}
 .tp .im{font-variant:small-caps;letter-spacing:.25em;font-size:18px}
 .tp .yr{letter-spacing:.2em;font-size:17px;color:var(--soft)}
+.tp .go.pq{display:block;margin-top:30px;font-size:21px;color:var(--red,#8b1a1a);font-style:normal;font-variant:small-caps;letter-spacing:.04em}
+.tp .go.pq+.go{display:block;margin-top:10px}
 .tp .go{margin-top:34px;font-style:italic;color:var(--soft);font-size:17px;text-decoration:none}
 
 /* table des matières */
@@ -183,7 +185,7 @@ footer a{text-decoration:none;margin:0 8px}
 <body>
 <header><div class="hd">
  <a class="brand" href="#accueil">Le cours classique</a>
- <nav class="top" aria-label="Navigation principale"><a href="#latin">Latin</a><a href="#grec">Grec</a><a href="#francais">Français</a><a href="#histoire">Histoire</a><a href="#philo">Philosophie</a><a href="#college">Le collège</a><a href="#bibliotheque">Bibliothèque</a></nav>
+ <nav class="top" aria-label="Navigation principale"><a href="#pourquoi">Pourquoi ?</a><a href="#latin">Latin</a><a href="#grec">Grec</a><a href="#francais">Français</a><a href="#histoire">Histoire</a><a href="#philo">Philosophie</a><a href="#college">Le collège</a><a href="#bibliotheque">Bibliothèque</a></nav>
  <button class="sbtn" id="openS" type="button">Chercher</button>
 </div></header>
 
@@ -206,10 +208,13 @@ footer a{text-decoration:none;margin:0 8px}
   <div class="im">Québec</div>
   <div class="yr">MMXXVI</div>
  </div>
+ <a class="go pq" href="#pourquoi">Pourquoi le cours classique ? →</a>
  <a class="go" href="#table">Table des matières ↓</a></div></div>
  <div class="page wide" id="seuil"></div>
  <div class="page" id="table">
   <h1 style="font-size:32px;font-variant:small-caps;letter-spacing:.08em">Table des matières</h1>
+  <div class="part">Avant-propos</div>
+  <ul class="toc-b"><li><a href="#pourquoi"><b>Pourquoi le cours classique ?</b></a><span class="dots"></span><span class="pg">—</span><span class="sub">Ce qu'était le cours, sa fin, ses moyens, et les raisons d'y revenir</span></li></ul>
   <div class="part">Première partie · Les matières</div>
   <ul class="toc-b" id="tocM"></ul>
   <div class="part">Seconde partie · Le collège</div>
@@ -429,18 +434,18 @@ function renderLevel(id){const N=Notes(),i=LV.findIndex(l=>l.id===id),l=LV[i],C=
  $("classe").innerHTML=h;}
 
 /* pages rédigées */
-function renderText(key){const N=Notes(),P=PGX[key],j=CPAGES.findIndex(c=>c[0]===key),pv=CPAGES[j-1],nx=CPAGES[j+1];
- let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a></div><div class="kick">${R[j]}</div><h1>${P.titre}</h1><p class="lead">${P.lead}</p>`;
+function renderText(key){const N=Notes(),P=PGX[key],AP=key==="pourquoi",j=CPAGES.findIndex(c=>c[0]===key),pv=AP?null:CPAGES[j-1],nx=AP?CPAGES[0]:CPAGES[j+1];
+ let h=`<div class="crumb"><a href="#accueil">Table</a>${AP?"":` · <a href="#college">Le collège</a>`}</div><div class="kick">${AP?"Avant-propos":R[j]}</div><h1>${P.titre}</h1><p class="lead">${P.lead}</p>`;
  const heads=[...P.body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m=>m[1]);
  if(heads.length>2)h+=`<p class="inline-toc">${heads.map((x,n)=>`<a href="#${key}" data-to="t-${n}">${x}</a>`).join(" · ")}</p>`;
  const PX=PLX.txt[key]||{};PLN=0;h+=fig(PX.top,"top");
  let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i])})).replace("@@CONC@@",concTable());
  if(key==="auteurs")h+=autTable(N);
- h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:'<a href="#college">← Le collège</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
+ h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:AP?'<a href="#accueil">← Page de titre</a>':'<a href="#college">← Le collège</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
  $("texte").innerHTML=h;}
 
 /* recherche */
-const IDX=[...Object.entries(SUBJ).map(([k,v])=>({k:"Matière",t:v,h:"#"+k})),...LV.map(l=>({k:"Classe",t:l.n,h:"#"+l.id})),...CPAGES.map(([h,x])=>({k:"Page",t:x,h:"#"+h})),...B.map(b=>({k:"Ouvrage",t:b.t+" ("+b.a+", "+b.y+")",h:"#bibliotheque",b:b.id}))];
+const IDX=[...Object.entries(SUBJ).map(([k,v])=>({k:"Matière",t:v,h:"#"+k})),...LV.map(l=>({k:"Classe",t:l.n,h:"#"+l.id})),{k:"Page",t:"Pourquoi le cours classique ?",h:"#pourquoi"},...CPAGES.map(([h,x])=>({k:"Page",t:x,h:"#"+h})),...B.map(b=>({k:"Ouvrage",t:b.t+" ("+b.a+", "+b.y+")",h:"#bibliotheque",b:b.id}))];
 let sel=0;
 function srender(){const q=norm($("sq").value.trim()),hits=q?IDX.filter(x=>norm(x.t).includes(q)).slice(0,14):IDX.slice(0,8);sel=0;$("sres").innerHTML=hits.map((x,i)=>`<a href="${x.h}" ${x.b?`data-b="${x.b}"`:""} class="${i?"":"on"}"><span>${esc(x.k)}</span>${esc(x.t)}</a>`).join("")||'<p class="muted">Aucun résultat.</p>'}
 const openS=()=>{$("sov").hidden=false;$("sq").value="";srender();$("sq").focus()},closeS=()=>{$("sov").hidden=true;$("openS").focus()};
@@ -460,7 +465,7 @@ window.ROUTE=function(){let h=location.hash.slice(1)||"accueil";if(h==="table")r
  let v=h,nav=NAVOF[h]??"",title=TT[h];
  if(SUBJ[h]){v="matiere";nav=h;renderMat(h);title=SUBJ[h]}
  else if(lvById[h]){v="classe";nav="college";renderLevel(h);title=lvById[h].n}
- else if(PGX[h]){v="texte";nav="college";renderText(h);title=PGX[h].titre}
+ else if(PGX[h]){v="texte";nav=h==="pourquoi"?"pourquoi":"college";renderText(h);title=PGX[h].titre}
  else if(h==="programme"){renderProg()}
  else if(!views.some(s=>s.dataset.view===h)){v="accueil";nav=""}
  if(v==="accueil")tocM();
