@@ -130,7 +130,7 @@ const PLX={
  cls:{elements:"classe",syntaxe:"smarie1919",methode:"classe",versification:"virgile","belles-lettres":"homere",rhetorique:"ciceron",philo1:"thomas",philo2:"hero"},
  txt:{but:{top:"hero",4:"thomas"},vie:{top:"sortie",4:"smarie1919"},fruits:{top:"csm"},pedagogie:{top:"classe"},
   origines:{top:"laval",0:"franquelin",1:"pseminaire",2:"college"},auteurs:{0:"homere",1:["ciceron","demosthene"],2:["fenelon","bossuet"]},
-  manuels:{top:"shyacinthe"},pourquoi:{top:"hero",1:"groulx",2:"thomas"},critiques:{},maitre:{top:"thomas",4:"groulx"}}
+  manuels:{top:"shyacinthe"},pourquoi:{top:"hero",1:"groulx",2:"thomas"},critiques:{},aujourdhui:{},maitre:{top:"thomas",4:"groulx"}}
 };
 
 /* Tableau des auteurs à traduire, Petit Séminaire de Québec, 1863 (clé q63, par classe) */

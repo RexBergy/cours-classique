@@ -14,7 +14,7 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 | b75 | Collège Bourget à Rigaud : prospectus, 1875 | https://archive.org/details/cihm_54201 | oui | Par section. |
 | rat | Ratio atque institutio studiorum Societatis Jesu, édition revue de 1832 | https://archive.org/details/bub_gb_oVUEtNxvIH8C | oui | Par règle (« Règles du professeur de rhétorique, 1 »). OCR très imparfait. |
 | r06 | Ratio atque institutio studiorum Societatis Iesu, édition de 1606 | https://archive.org/details/bub_gb_6mcuvbXlgXEC | oui | Par règle. OCR très imparfait. |
-| paq | Mgr L.-A. Paquet, L'Église et l'éducation, Québec, 1909, ch. XI | https://archive.org/details/cihm_75442 | oui | En-têtes « — N — » fiables. |
+| paq | Mgr L.-A. Paquet, L'Église et l'éducation, Québec, 1909 (introduction et ch. XI) | https://archive.org/details/cihm_75442 | oui | En-têtes « — N — » fiables. |
 | rol1 | Rollin, Traité des études, éd. Letronne, Paris, Didot, 1881, t. I | https://archive.org/details/traitedesetudes01rolluoft | oui | En-têtes « TRAITÉ DES ÉTUDES. N » ; chiffres souvent déformés (10» = 108). |
 | rol2 | Rollin, Traité des études, éd. de 1881, t. II | https://archive.org/details/traitedesetudes02rolluoft | oui | Idem t. I. |
 | rol3 | Rollin, Traité des études, éd. de 1881, t. III | https://archive.org/details/traitedesetudes03rolluoft | oui | Idem t. I. |
@@ -33,6 +33,8 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 | loi | Loi des collèges d'enseignement général et professionnel, Statuts de Québec, 1966-1967, chap. 71 | — | non | Non utilisé avec pagination. |
 | soir | Petit Séminaire de Québec : soirée dramatique et musicale donnée par les élèves de rhétorique, 1899 | https://www.canadiana.ca/view/oocihm.35442 | non | Non utilisé avec pagination. |
 | par | Rapport Parent, t. II, Les structures pédagogiques, 1964 (éd. numérique des Classiques des sciences sociales) | https://classiques.uqam.ca/contemporains/quebec_commission_parent/commission_parent.html | oui | Par paragraphe numéroté (§). Seule source postérieure à 1960 : citée pour être discutée (page « critiques »). |
+| acy | Annuaire du Canada 1927-1928, Résumé de l'instruction publique au Canada, par province (Québec : chiffres de 1925) | https://www65.statcan.gc.ca/acyb02/1927/acyb02_19270918001a-fra.htm | non | Tableau en ligne ; citer la ligne (« Québec, collèges classiques »). |
+| par3 | Rapport Parent, t. II (suite), Les structures pédagogiques, 1964 (vol. 3 de l'éd. numérique des Classiques des sciences sociales) | https://classiques.uqam.ca/contemporains/quebec_commission_parent/commission_parent.html | oui | Par paragraphe numéroté (§). Postérieur à 1960 : cité pour être discuté (pages « critiques » et « aujourdhui »). |
 | rec | Recueil de documents sur la discussion des classiques chrétiens et païens au Canada (Annales de philosophie chrétienne, août 1867) | https://archive.org/details/cihm_04963 | oui | Pages paires « N LA QUESTION… », impaires « TELLE QU'ELLE EXISTE AU CANADA. N ». |
 | bui | Arthur Buies, La Lanterne, éd. de Montréal, 1884 | https://archive.org/details/lalanterne00buie | oui | Numéro de page seul en tête de page ; « p. 9-10 » : en-tête 9 non lu. |
 | bou | Errol Bouchette, L'indépendance économique du Canada français, 1906 | https://archive.org/details/lindependanceeco0000bouc | oui | Numéro de page en tête. |
@@ -48,3 +50,21 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 - Mgr Paquet, *Discours et allocutions* (1915) : non lu.
 - Programme des couvents du Bon-Pasteur de Québec (cihm_47958) : enseignement primaire, hors sujet.
 - Loi des cégeps (1967) : aucune copie numérisée libre trouvée ; seule note sans lien.
+
+## Sources d'aujourd'hui (page « Du cours classique et de l'école secondaire d'aujourd'hui » seulement)
+
+Décision de Philippe (17 déc. 2026) : pour l'école d'aujourd'hui, on prend les données d'aujourd'hui ; tout ce qui touche au cours classique reste tiré de documents d'avant 1960.
+
+| Clé | Ouvrage | Lien |
+|---|---|---|
+| isq | ISQ, Taux de diplomation et de qualification 7 ans après l'entrée au secondaire | https://statistique.quebec.ca/vitrine/15-29-ans/theme/education/taux-diplomation-qualification-7-ans-apres-entree-secondaire |
+| isqs | ISQ, Sorties sans diplôme ni qualification au secondaire | https://statistique.quebec.ca/vitrine/15-29-ans/theme/education/sorties-sans-diplome-ni-qualification-au-secondaire |
+| epr | MEQ, Document d'information, épreuve d'écriture, 5e secondaire, 2021-2022 | https://cybersavoir.cssdm.gouv.qc.ca/evaluation/wp-content/uploads/sites/9/2021/11/DI_FLE_5e_sec_2021-2022_p13-14.pdf |
+| rc23 | Radio-Canada, Évaluation de l'orthographe en secondaire 5 (juin 2023) | https://ici.radio-canada.ca/nouvelle/2020149/francais-niveau-ecole-eleve-secondaire |
+| pfeq | PFEQ, Français, langue d'enseignement, secondaire, 2026 | https://cdn-contenu.quebec.ca/cdn-contenu/education/pfeq/secondaire/programmes/PFEQ-Programme-francais-langue-enseignement-secondaire.pdf |
+| grc | École secondaire Roger-Comtois, grille-matières 2025-2026, 2e cycle | https://ecole-secondairerogercomtois.cssc.gouv.qc.ca/wp-content/uploads/2024/11/grille-matieres-2025-2026-2e-cycle.pdf |
+| cgar | Cégep Garneau, Formation générale 2026-2027 | https://espace-etudiant.cegepgarneau.ca/formation-generale-2026-2027/ |
+| pisa22 | CMEC, Measuring Up: PISA 2022 | https://www.cmec.ca/Publications/Lists/Publications/Attachments/438/PISA-2022_Canadian_Report_EN.pdf |
+| pisa25 | CMEC, Faits saillants PISA 2025 | https://www.cmec.ca/docs/pisa2025/PISA_2025_Highlights_FR.pdf |
+| lip | Loi sur l'instruction publique (RLRQ, c. I-13.3), art. 14 et 36 | https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3 |
+| peica | MEQ, Faits saillants PEICA 2022 | https://cdn-contenu.quebec.ca/cdn-contenu/education/recherches/Faits_saillants_peica_2022.pdf |
