@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le cours classique</title>
+<meta name="claude:search" content="Site d'étude du cours classique, présenté comme un vieux livre : page de titre, table des matières, papier crème et caractères anciens. On y parcourt les matières (latin, grec, français, histoire, philosophie), le programme des huit classes du Ratio Studiorum et des collèges du Québec, et une bibliothèque d'ouvrages d'époque numérisés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--paper:light-dark(#f6f0e1,#1b1712);--ink:light-dark(#2a2318,#e8dfcb);--soft:light-dark(#6e624d,#a99d85);--rule:light-dark(#d8cbae,#3b3328);--red:light-dark(#8f1d1d,#e3907f);--wash:light-dark(#efe6d1,#241f18)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:64px}
+body{background:var(--paper);color:var(--ink);font:20px/1.62 "EB Garamond",Garamond,Georgia,serif;overflow-x:clip;-webkit-font-smoothing:antialiased;font-variant-numeric:oldstyle-nums}
+a{color:inherit;text-decoration-color:var(--rule);text-underline-offset:3px}
+a:hover{color:var(--red);text-decoration-color:currentColor}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+p{margin:0 0 .9em}
+h1,h2,h3{font-weight:500;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,5vw,46px);text-align:center;margin-bottom:.35em}
+h2{font-size:27px;margin:1.8em 0 .6em;text-align:center}
+h2::after{content:"";display:block;width:60px;margin:.45em auto 0;border-top:1px solid var(--rule)}
+h3{font-size:21px;font-variant:small-caps;letter-spacing:.03em;margin:1.4em 0 .4em}
+.page{max-width:720px;margin:0 auto;padding:34px max(5vw,20px) 80px}
+.wide{max-width:920px}
+.sc{font-variant:small-caps;letter-spacing:.04em}
+.red{color:var(--red)}
+.muted,.small{color:var(--soft)}
+.small{font-size:16.5px;line-height:1.5}
+.center{text-align:center}
+.kick{text-align:center;font-variant:small-caps;letter-spacing:.12em;color:var(--red);font-size:17px;margin-bottom:6px}
+.lead{text-align:center;font-style:italic;color:var(--soft);max-width:34em;margin:0 auto 1.4em}
+.orn{text-align:center;color:var(--red);font-size:22px;margin:1.2em 0;letter-spacing:.6em}
+.crumb{font-size:16px;color:var(--soft);text-align:center;margin-bottom:22px}
+.crumb a{text-decoration:none}
+.note{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;font-size:17.5px;color:var(--soft)}
+.btn{display:inline-block;font:inherit;font-size:18px;font-variant:small-caps;letter-spacing:.05em;color:var(--red);background:none;border:1px solid var(--red);border-radius:2px;padding:6px 18px;min-height:44px;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--red);color:var(--paper)}
+.lnk{background:none;border:0;padding:4px 0;min-height:36px;font:inherit;font-size:16.5px;font-style:italic;color:var(--red);cursor:pointer}
+input,select{font:inherit;font-size:18px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--soft);border-radius:0;padding:6px 2px;min-height:42px}
+select{border:1px solid var(--rule);padding:4px 6px;background:var(--paper)}
+table{border-collapse:collapse}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* en-tête */
+header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--rule)}
+.hd{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:8px max(4vw,16px);min-height:52px}
+.brand{text-decoration:none;font-variant:small-caps;letter-spacing:.08em;font-size:19px;white-space:nowrap}
+nav.top{display:flex;gap:2px 16px;margin-left:auto;overflow-x:auto;font-size:17.5px}
+nav.top a{text-decoration:none;white-space:nowrap;padding:8px 0;color:var(--soft)}
+nav.top a[aria-current=page]{color:var(--red)}
+.sbtn{background:none;border:0;font:inherit;font-size:17.5px;font-style:italic;color:var(--soft);cursor:pointer;min-height:44px;padding:0 4px;white-space:nowrap}
+@media(max-width:860px){.hd{flex-wrap:wrap;gap:0 12px}.brand{flex:1}nav.top{order:3;width:100%;margin:0;gap:0 18px;padding-bottom:4px}}
+
+/* page de titre */
+.tp{min-height:calc(100vh - 53px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 20px 64px}
+.tp .frame{max-width:560px;width:100%;border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:6px;padding:48px 34px 40px}
+.tp .t1{font-variant:small-caps;letter-spacing:.3em;font-size:20px}
+.tp .t2{font-size:clamp(42px,8vw,64px);line-height:1;letter-spacing:.04em;margin:.12em 0 .18em;font-variant:small-caps}
+.tp .rl{width:120px;margin:16px auto;border-top:1px solid var(--ink)}
+.tp .t3{font-style:italic;font-size:19px}
+.tp .t4{font-variant:small-caps;letter-spacing:.08em;font-size:22px;line-height:1.35;margin:6px 0 4px}
+.tp .t5{font-size:17.5px;line-height:1.5;color:var(--soft)}
+.tp .ep{font-style:italic;color:var(--red);margin:26px 0 22px;font-size:19px}
+.tp .im{font-variant:small-caps;letter-spacing:.25em;font-size:18px}
+.tp .yr{letter-spacing:.2em;font-size:17px;color:var(--soft)}
+.tp .go{margin-top:34px;font-style:italic;color:var(--soft);font-size:17px;text-decoration:none}
+
+/* table des matières */
+.toc-b{list-style:none;margin:0;padding:0}
+.toc-b li{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 8px;padding:5px 0}
+.toc-b a{text-decoration:none}
+.toc-b a:hover b{color:var(--red)}
+.toc-b b{font-weight:400}
+.toc-b .dots{flex:1;border-bottom:1px dotted var(--soft);transform:translateY(-5px);min-width:20px}
+.toc-b .pg{font-size:16.5px;font-style:italic;color:var(--soft);white-space:nowrap}
+.toc-b .sub{flex-basis:100%;font-size:16px;line-height:1.4;color:var(--soft);font-style:italic}
+.part{text-align:center;font-variant:small-caps;letter-spacing:.14em;color:var(--red);margin:2em 0 .5em;font-size:18px}
+
+/* contenu */
+.inline-toc{text-align:center;font-size:16.5px;color:var(--soft);margin:0 0 10px;line-height:1.9}
+.inline-toc a{text-decoration:none;margin:0 6px;white-space:nowrap;display:inline-block}
+.inline-toc{overflow-wrap:anywhere}
+.inline-toc a:hover{color:var(--red)}
+ul.plain{margin:0 0 1em;padding-left:1.1em}
+ul.plain li{margin-bottom:.25em}
+.def{border-left:2px solid var(--red);padding:2px 0 2px 16px;margin:1em 0 1.2em}
+blockquote{margin:1em 0;padding:0 1.4em;font-style:italic}
+blockquote cite{display:block;font-style:normal;font-size:16px;color:var(--soft);margin-top:4px}
+.rtab{width:100%;font-size:18px;margin:.6em 0 1em}
+.rtab caption{font-variant:small-caps;letter-spacing:.06em;color:var(--soft);font-size:16.5px;padding-bottom:6px;text-align:center}
+.rtab th,.rtab td{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:7px 10px;text-align:left;vertical-align:top}
+.rtab thead th{font-weight:400;font-variant:small-caps;letter-spacing:.05em;color:var(--soft);border-top:2px solid var(--ink)}
+.rtab tbody tr:last-child td,.rtab tbody tr:last-child th{border-bottom:2px solid var(--ink)}
+.rtab th[scope=row]{font-weight:400}
+.rtab td.m{color:var(--soft)}
+.plate{margin:1.6em 0;text-align:center}
+.plate img{max-width:100%;filter:sepia(.35) saturate(.8);border:1px solid var(--rule);padding:6px;background:var(--wash)}
+.plate figcaption{font-size:16px;font-style:italic;color:var(--soft);margin-top:6px}
+.pager{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--rule);margin-top:2.4em;padding-top:14px;font-size:17.5px}
+.pager a{text-decoration:none;font-style:italic}
+.pager a:hover{color:var(--red)}
+
+/* notes */
+sup.fn{font-size:.62em;line-height:0;margin-left:1px}
+sup.fn a{text-decoration:none;color:var(--red)}
+ol.notes{font-size:15.5px;line-height:1.45;color:var(--soft);padding-left:1.6em;margin:0}
+ol.notes li{margin-bottom:4px}
+ol.notes li:target,ol.notes li.hl{background:var(--wash)}
+.prog-c{margin:0 0 1em}
+.prog-c .cl{font-variant:small-caps;letter-spacing:.04em;color:var(--red)}
+/* bibliothèque */
+.filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1fr));gap:10px 18px;font-size:17px;margin:1em 0}
+@media(max-width:640px){.filters{grid-template-columns:1fr 1fr}.filters .q{grid-column:1/-1}}
+.filters label{display:grid;gap:2px;color:var(--soft);font-style:italic;font-size:16px}
+.book{padding:12px 0;border-bottom:1px dotted var(--rule)}
+.book .h{display:flex;gap:12px;align-items:baseline}
+.book .y{color:var(--red);flex:none;width:2.6em}
+.book .ti{font-style:italic}
+.book .by{font-size:17px;color:var(--soft);padding-left:3.4em}
+.book p{font-size:17.5px;margin:3px 0 0;padding-left:3.4em}
+.book .ct{font-size:16px;font-variant:small-caps;color:var(--red);padding-left:3.4em}
+.book.hl{background:var(--wash)}
+details summary{cursor:pointer;font-style:italic;color:var(--red);min-height:40px;display:flex;align-items:center;justify-content:center}
+
+/* recherche */
+.sov{position:fixed;inset:0;z-index:50;background:color-mix(in srgb,var(--paper) 70%,transparent);display:flex;justify-content:center;align-items:flex-start;padding:12vh 16px 16px}
+.sov[hidden]{display:none}
+.sbox{width:min(620px,100%);background:var(--paper);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:4px;padding:14px 18px}
+.sbox input{width:100%;font-size:21px}
+.sres{max-height:55vh;overflow:auto;margin-top:8px}
+.sres a{display:flex;gap:12px;padding:7px 4px;text-decoration:none;border-bottom:1px dotted var(--rule)}
+.sres a span{color:var(--soft);font-style:italic;font-size:16px;width:5.5em;flex:none}
+.sres a.on{background:var(--wash)}
+footer{border-top:1px solid var(--rule);text-align:center;font-size:16px;color:var(--soft);padding:28px 20px 40px}
+footer a{text-decoration:none;margin:0 8px}
+</style>
+</head>
+<body>
+<header><div class="hd">
+ <a class="brand" href="#accueil">Le cours classique</a>
+ <nav class="top" aria-label="Navigation principale"><a href="#latin">Latin</a><a href="#grec">Grec</a><a href="#francais">Français</a><a href="#histoire">Histoire</a><a href="#philo">Philosophie</a><a href="#college">Le collège</a><a href="#bibliotheque">Bibliothèque</a></nav>
+ <button class="sbtn" id="openS" type="button">Chercher</button>
+</div></header>
+
+<div class="sov" id="sov" hidden role="dialog" aria-modal="true" aria-label="Recherche"><div class="sbox"><input id="sq" type="search" placeholder="Une matière, une classe, un auteur, un ouvrage…" autocomplete="off" aria-label="Rechercher"><div class="sres" id="sres"></div></div></div>
+
+<main id="main">
+
+<section data-view="accueil">
+ <div class="tp"><div class="frame">
+  <div class="t1">Le</div>
+  <div class="t2">Cours classique</div>
+  <div class="t3">ou</div>
+  <div class="rl"></div>
+  <div class="t4">Méthode pour apprendre<br>les lettres et la philosophie</div>
+  <div class="t5">selon le plan du <i>Ratio Studiorum</i><br>et l'usage des collèges du Canada</div>
+  <div class="rl"></div>
+  <div class="t5">avec les programmes, les auteurs<br>et les autorités du temps</div>
+  <div class="ep">Ad majorem Dei gloriam</div>
+  <div class="orn">❦</div>
+  <div class="im">Québec</div>
+  <div class="yr">MMXXVI</div>
+ </div>
+ <a class="go" href="#table">Table des matières ↓</a></div>
+ <div class="page" id="table">
+  <h1 style="font-size:32px;font-variant:small-caps;letter-spacing:.08em">Table des matières</h1>
+  <div class="part">Première partie · Les matières</div>
+  <ul class="toc-b" id="tocM"></ul>
+  <div class="part">Seconde partie · Le collège</div>
+  <ul class="toc-b" id="tocC"></ul>
+  <div class="part">Appendice</div>
+  <ul class="toc-b">
+   <li><a href="#bibliotheque"><b>Bibliothèque</b></a><span class="dots"></span><span class="pg" id="nbook"></span><span class="sub">Les ouvrages d'époque, numérisés</span></li>
+   <li><a href="#credits"><b>Planches et crédits</b></a><span class="dots"></span><span class="pg">—</span></li>
+  </ul>
+  <div class="orn">❦</div>
+  <h2 style="font-size:22px">Avis au lecteur</h2>
+  <p class="small">On appelait cours classique l'ensemble des études par lesquelles la jeunesse, durant huit années, était formée aux lettres et à la philosophie. Le présent ouvrage est conçu comme le prospectus d'un collège du Canada qui n'a jamais existé, mais qui suivrait fidèlement le plan du <i>Ratio Studiorum</i> et l'usage des maisons du pays.</p>
+  <p class="small">Rien n'y est avancé sans autorité. Chaque page renvoie, par des notes numérotées, aux programmes, prospectus, règlements et traités du temps : le Petit Séminaire de Montréal (vers 1800), le Petit Séminaire de Québec (1839 et 1863), le collège Bourget de Rigaud (1875), le collège Sainte-Marie de Montréal (1919), le <i>Ratio</i>, Rollin, le P. de Jouvancy, Mgr Dupanloup et Mgr Paquet. Le lecteur pourra toujours ouvrir l'original.</p>
+ </div>
+</section>
+
+<section data-view="matiere" hidden><div class="page" id="mat"></div></section>
+<section data-view="classe" hidden><div class="page" id="classe"></div></section>
+
+<section data-view="college" hidden><div class="page">
+ <div class="crumb"><a href="#accueil">Table</a></div>
+ <div class="kick">Seconde partie</div><h1>Le collège</h1>
+ <p class="lead">Ce que le collège se propose, ce qu'il enseigne, comment l'on y vit, et ce qu'on en retire.</p>
+ <ul class="toc-b" id="tocC2"></ul>
+ <h2>Les huit classes</h2><ul class="toc-b" id="clsList"></ul>
+</div></section>
+
+<section data-view="programme" hidden><div class="page wide" id="progpage"></div></section>
+<section data-view="texte" hidden><div class="page" id="texte"></div></section>
+
+
+<section data-view="bibliotheque" hidden><div class="page wide">
+ <div class="crumb"><a href="#accueil">Table</a></div>
+ <div class="kick">Appendice</div><h1>Bibliothèque</h1>
+ <p class="lead">Textes officiels, manuels, auteurs expliqués, ouvrages de doctrine et témoignages, tous parus avant 1960 et consultables librement. Chaque notice a été vérifiée sur le catalogue qui conserve l'ouvrage.</p>
+ <details><summary>Les sources dans les sources</summary><div id="genea"></div></details>
+ <div class="filters" role="search">
+  <label class="q">Rechercher<input id="fq" type="search"></label>
+  <label>Genre<select id="ft"><option value="">Tous</option></select></label>
+  <label>Matière<select id="fm"><option value="">Toutes</option></select></label>
+  <label>Classe<select id="fl"><option value="">Toutes</option></select></label>
+ </div>
+ <p class="small center" id="cnt" aria-live="polite"></p>
+ <div id="books"></div>
+</div></section>
+
+<section data-view="credits" hidden><div class="page">
+ <div class="crumb"><a href="#accueil">Table</a></div>
+ <div class="kick">IV</div><h1>Planches et crédits</h1>
+ <p class="lead">Les œuvres reproduites appartiennent au domaine public. Les reproductions proviennent de Wikimedia Commons.</p>
+ <div id="credits"></div>
+</div></section>
+
+</main>
+<footer><a href="#accueil">Table des matières</a>·<a href="#latin">Latin</a>·<a href="#college">Le collège</a>·<a href="#bibliotheque">Bibliothèque</a>·<a href="#credits">Crédits</a><div style="margin-top:10px">Prototype. Les programmes des classes sont des programmes types, établis d'après le Ratio et les usages des collèges canadiens.</div></footer>
+
+<script>
+{
+const IMG={
+ hero:{f:"img/ecole-athenes.jpg",t:"L'École d'Athènes",a:"Raphaël",d:"1509-1511",l:"Stanza della Segnatura, Vatican",u:"https://commons.wikimedia.org/wiki/File:Raffael_058.jpg",pos:"50% 35%"},
+ classe:{f:"img/voltolina.jpg",t:"Henri d'Allemagne faisant la leçon à ses étudiants",a:"Laurentius de Voltolina",d:"seconde moitié du XIVe siècle",l:"Miniature, Kupferstichkabinett, Berlin",u:"https://commons.wikimedia.org/wiki/File:Laurentius_de_Voltolina_001.jpg",pos:"50% 50%"},
+ ciceron:{f:"img/ciceron.jpg",t:"Cicéron dénonce Catilina",a:"Cesare Maccari",d:"1889",l:"Fresque, Palazzo Madama, Rome",u:"https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari_-_4.jpg",pos:"50% 40%"},
+ thomas:{f:"img/thomas.jpg",t:"Le Triomphe de saint Thomas d'Aquin",a:"Benozzo Gozzoli",d:"1471",l:"Musée du Louvre, Paris",u:"https://commons.wikimedia.org/wiki/File:Benozzo_Gozzoli_-_Triumph_of_St_Thomas_Aquinas_-_WGA10334.jpg",pos:"50% 25%"},
+ college:{f:"img/college-jesuites.jpg",t:"L'ancien Collège des Jésuites de Québec",a:"Studio Livernois",d:"vers 1870",l:"Photographie, Québec",u:"https://commons.wikimedia.org/wiki/File:Ancien_College_Jesuites_Quebec_1870.jpg",pos:"50% 50%"},
+};
+const ALIAS={arts:"classe",virgile:"ciceron",homere:"hero",ignace:"hero",seminaire:"college"};
+const IK=k=>IMG[k]?k:ALIAS[k];
+const LV=[
+ {id:"elements",n:"Éléments latins",ratio:"Grammaire inférieure",rl:"Infima grammatica",age:"12-13 ans",ex:"Déclinaisons et conjugaisons",img:"arts",
+  s:"On y apprend les formes : les cinq déclinaisons, les conjugaisons, les premiers mots. L'élève traduit des phrases très simples et l'histoire sainte en latin facile."},
+ {id:"syntaxe",n:"Syntaxe",ratio:"Grammaire moyenne",rl:"Media grammatica",age:"13-14 ans",ex:"Règles d'accord et de construction",img:"arts",
+  s:"On passe des mots à la phrase : accords, cas, propositions. Les premières versions suivies sont tirées des vies des hommes illustres de Rome."},
+ {id:"methode",n:"Méthode",ratio:"Grammaire supérieure",rl:"Suprema grammatica",age:"14-15 ans",ex:"Syntaxe complète, éléments de grec",img:"classe",
+  s:"On achève la grammaire latine et l'on avance dans le grec. On lit César et les fables de Phèdre ; les thèmes deviennent plus étendus."},
+ {id:"versification",n:"Versification",ratio:"Humanités, première année",rl:"Humanitas",age:"15-16 ans",ex:"Prosodie et vers latins",img:"virgile",
+  s:"On apprend la quantité des syllabes et la mesure des vers. L'élève compose des vers latins à l'imitation d'Ovide et de Virgile, le Gradus à la main."},
+ {id:"belles-lettres",n:"Belles-Lettres",ratio:"Humanités, seconde année",rl:"Humanitas",age:"16-17 ans",ex:"Narration, description, lettre",img:"homere",
+  s:"On lit les auteurs pour leurs beautés : Virgile, Horace, Tite-Live, Homère. On étudie les genres et l'on compose narrations, portraits et lettres."},
+ {id:"rhetorique",n:"Rhétorique",ratio:"Rhétorique",rl:"Rhetorica",age:"17-18 ans",ex:"Le discours",img:"ciceron",
+  s:"C'est le couronnement des lettres : l'art de persuader. On y apprend les préceptes de Cicéron, d'Aristote et de Quintilien, on analyse les grands discours et l'on compose des discours latins et français."},
+ {id:"philo1",n:"Philosophie I",ratio:"Logique",rl:"Logica",age:"18-19 ans",ex:"Logique et dispute",img:"thomas",
+  s:"On y étudie la logique, la critique et la métaphysique générale selon la doctrine de saint Thomas, longtemps enseignées en latin, avec les disputes du samedi."},
+ {id:"philo2",n:"Philosophie II",ratio:"Physique et métaphysique",rl:"Physica, Metaphysica",age:"19-20 ans",ex:"Morale et sciences",img:"hero",
+  s:"On y étudie la psychologie, la théodicée et la morale, avec la physique et la chimie. Le cours se termine par l'examen du baccalauréat ès arts."}
+];
+const GRID={
+ elements:{latin:"Déclinaisons, conjugaisons. Epitome historiae sacrae.",grec:"—",francais:"Grammaire de Lhomond ; dictées, analyse.",philo:"—"},
+ syntaxe:{latin:"Accords et cas. De viris illustribus, Cornélius Népos.",grec:"Premiers éléments, dans certaines maisons.",francais:"Analyse logique ; narrations simples.",philo:"—"},
+ methode:{latin:"Syntaxe complète. César, Phèdre.",grec:"Grammaire de Burnouf ; fables d'Ésope.",francais:"Lettres et récits ; morceaux choisis.",philo:"—"},
+ versification:{latin:"Prosodie, vers latins. Ovide, Bucoliques.",grec:"Xénophon ; premiers chants d'Homère.",francais:"Versification française ; La Fontaine.",philo:"—"},
+ "belles-lettres":{latin:"Énéide, Horace, Tite-Live.",grec:"Homère, Odyssée ; Plutarque.",francais:"Les genres ; Corneille, Racine, Boileau.",philo:"—"},
+ rhetorique:{latin:"Cicéron, De oratore ; Quintilien ; Tacite.",grec:"Démosthène ; Platon.",francais:"Bossuet ; littérature canadienne.",philo:"—"},
+ philo1:{latin:"Langue des cours et des disputes.",grec:"—",francais:"Dissertation philosophique.",philo:"Logique, critique, métaphysique générale."},
+ philo2:{latin:"Thèses du baccalauréat en latin.",grec:"—",francais:"Dissertation philosophique.",philo:"Psychologie, théodicée, morale ; sciences."}
+};
+const MT={latin:"Latin",grec:"Grec",francais:"Français",philo:"Philosophie",histoire:"Histoire et doctrine"};
+const MSUB={latin:{img:"virgile",s:"Le latin est la colonne du cours : on le commence dès la première année et on ne le quitte plus."},grec:{img:"homere",s:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard."},francais:{img:"seminaire",s:"Le français se forme par la traduction et l'imitation des grands écrivains du XVIIe siècle."},philo:{img:"thomas",s:"Deux années de philosophie scolastique, selon la doctrine de saint Thomas."}};
+const TY={officiel:"Texte officiel",manuel:"Manuel",auteur:"Auteur expliqué",doctrine:"Doctrine de l'enseignement",temoin:"Histoire et témoignage"};
+const RATIO="Prescrit par le Ratio de 1599", PAQ="Cité par Mgr Paquet (1909)";
+const B=[
+ {id:"r1606",t:"Ratio atque institutio studiorum Societatis Iesu",a:"Compagnie de Jésus",y:1606,ty:"officiel",m:["histoire"],lv:[],p:"Rome, Collège romain",u:"https://archive.org/details/bub_gb_6mcuvbXlgXEC",d:"Le texte de 1599, en une réimpression romaine de 1606. Règlement complet : supérieurs, professeurs, classes, exercices."},
+ {id:"r1832",t:"Ratio atque institutio studiorum Societatis Iesu (révision de 1832)",a:"Compagnie de Jésus",y:1832,ty:"officiel",m:["histoire"],lv:[],u:"https://archive.org/details/bub_gb_oVUEtNxvIH8C",d:"La version adaptée après le rétablissement de la Compagnie ; plus de place y est faite à la langue maternelle et aux sciences."},
+ {id:"pach",t:"Ratio studiorum et institutiones scholasticae Societatis Jesu, tome II",a:"G. M. Pachtler, éditeur",y:1887,ty:"officiel",m:["histoire"],lv:[],p:"Berlin, Hofmann",u:"https://archive.org/details/ratiostudiorumetinstitutiones2",d:"Édition savante qui donne en regard les versions de 1586, 1599 et 1832. L'instrument de référence pour les comparer."},
+ {id:"inst",t:"Institutum Societatis Iesu, vol. III",a:"Compagnie de Jésus",y:1893,ty:"officiel",m:["histoire"],lv:[],p:"Florence",u:"https://archive.org/details/Institutum3",d:"Recueil officiel des règles de la Compagnie, où figure le Ratio Studiorum."},
+ {id:"fitz",t:"St. Ignatius and the Ratio Studiorum",a:"Edward A. Fitzpatrick, éditeur",y:1933,ty:"officiel",m:["histoire"],lv:[],p:"New York, McGraw-Hill",u:"https://ecommons.luc.edu/ignatianpedagogy_books/42",d:"Traduction anglaise complète du Ratio de 1599 et de la quatrième partie des Constitutions.",w:"Anglais"},
+ {id:"alv",t:"Limen grammaticum, ex Emmanuelis Alvari Institutionibus excerptum",a:"Emmanuel Alvarez, abrégé par J.-B. Fagaeus",y:1797,ty:"manuel",m:["latin"],lv:["elements","syntaxe","methode"],lg:"Latin",p:"Remondini",u:"https://archive.org/details/bub_gb_1kShn9ufy8wC",d:"Abrégé pour les commençants de la grammaire latine du P. Emmanuel Alvarez, que le Ratio prescrit aux classes de grammaire.",c:RATIO,w:"En latin"},
+ {id:"soar",t:"De arte rhetorica libri tres",a:"Cyprien Soarez, S. J.",y:1589,ty:"manuel",m:["latin"],lv:["belles-lettres","rhetorique"],p:"Reproduction en microfilm",u:"https://archive.org/details/per_british-and-continental-rhetoric-and-elocution_de-arte-rhetorica_soarez-cypriano_1589",d:"La rhétorique du P. Cyprien Soarez, tirée surtout d'Aristote, de Cicéron et de Quintilien. Le Ratio veut qu'on en voie l'abrégé en humanités et qu'on l'explique en rhétorique.",c:RATIO,w:"En latin"},
+ {id:"gret",t:"Rudimenta linguae graecae",a:"Jacques Gretser, S. J.",y:1752,ty:"manuel",m:["grec"],lv:["syntaxe","methode"],p:"Naples, Collège de la Compagnie",u:"https://archive.org/details/bub_gb_DaB-eIJY0yIC",d:"Premiers éléments de la grammaire grecque du P. Gretser, que le P. de Jouvancy recommande au jeune maître.",w:"En latin"},
+ {id:"jouv",t:"De la manière d'apprendre et d'enseigner",a:"Joseph de Jouvancy, trad. H. Ferté",y:1892,ty:"manuel",m:["latin","francais","histoire"],lv:["belles-lettres","rhetorique"],p:"Paris, Hachette",u:"https://archive.org/details/per_british-and-continental-rhetoric-and-elocution_ferte-h-par_1892",d:"Le manuel du professeur jésuite (1692), écrit pour l'application du Ratio : comment faire la prélection, corriger les devoirs, choisir les auteurs."},
+ {id:"cand",t:"Candidatus rhetoricae",a:"Joseph de Jouvancy, d'après le P. Pomey",y:1739,ty:"manuel",m:["latin"],lv:["rhetorique"],p:"Reproduction en microfilm",u:"https://archive.org/details/per_british-and-continental-rhetoric-and-elocution_candidatus-rhetoricae_jouvancy-joseph-_1739",d:"Le manuel de rhétorique de l'élève dans les collèges de la Compagnie : préceptes, exemples, exercices.",w:"En latin"},
+ {id:"diis",t:"Appendix de diis et heroibus poeticis",a:"Joseph de Jouvancy",y:1764,ty:"manuel",m:["latin"],lv:["versification","belles-lettres"],p:"Paris, Aumont",u:"https://archive.org/details/appendixdediiset00jouv",d:"Abrégé de la fable des dieux et des héros, pour l'intelligence des poètes."},
+ {id:"lh99",t:"Élémens de la langue latine, à l'usage du Séminaire de Québec",a:"C.-F. Lhomond",y:1799,ty:"manuel",m:["latin"],lv:["elements","syntaxe"],p:"Québec, John Neilson",u:"https://archive.org/details/cihm_51247",d:"La grammaire latine de Lhomond, imprimée à Québec en 1799 pour l'usage du Séminaire."},
+ {id:"lh08",t:"Éléments de grammaire latine",a:"C.-F. Lhomond, annotés par F. Deltour",y:1908,ty:"manuel",m:["latin"],lv:["elements","syntaxe","methode"],p:"Paris, Delalain",u:"https://archive.org/details/lmentsdegram00lhom",d:"La même grammaire, revue et complétée au commencement du XXe siècle ; claire et progressive."},
+ {id:"lhfr",t:"Éléments de la grammaire française de Lhomond",a:"C.-F. Lhomond, éd. N. Lacasse",y:1873,ty:"manuel",m:["francais"],lv:["elements","syntaxe"],p:"Québec, C. Darveau",u:"https://archive.org/details/cihm_08372",d:"Grammaire française élémentaire, éditée à Québec. Le Petit Séminaire de Québec l'enseignait en septième."},
+ {id:"epit",t:"Epitome historiae sacrae",a:"C.-F. Lhomond",y:1856,ty:"auteur",m:["latin"],lv:["elements"],u:"https://archive.org/details/lhomond-c.-epitome-historiae-sacrae-1856",d:"L'histoire sainte en latin très simple : le premier livre que traduisaient les élèves de la première classe.",w:"En latin"},
+ {id:"vir",t:"Urbis Romae viri illustres",a:"C.-F. Lhomond, éd. J. C. Rolfe",y:1892,ty:"auteur",m:["latin"],lv:["syntaxe","methode"],p:"Boston, Allyn and Bacon",u:"https://archive.org/details/urbisromaeviriil00lhom",d:"Le De viris de Lhomond : vies des grands Romains en latin facile. On le traduisait en syntaxe.",w:"Notes en anglais"},
+ {id:"bula",t:"Méthode pour étudier la langue latine",a:"J.-L. Burnouf",y:1851,ty:"manuel",m:["latin"],lv:["methode","versification","belles-lettres"],p:"Paris",u:"https://archive.org/details/mthodepourtudier00burn",d:"Grammaire latine complète de J.-L. Burnouf, en français."},
+ {id:"bugr",t:"Méthode pour étudier la langue grecque",a:"J.-L. Burnouf",y:1868,ty:"manuel",m:["grec"],lv:["syntaxe","methode","versification","belles-lettres","rhetorique"],p:"Paris",u:"https://archive.org/details/mthodepourtudie00burn",d:"Grammaire grecque de J.-L. Burnouf, en français."},
+ {id:"grad",t:"Gradus ad Parnassum, ou Nouveau dictionnaire poétique latin-français",a:"François Noël, d'après le P. Vanière",y:1852,ty:"manuel",m:["latin"],lv:["versification","belles-lettres"],p:"Bruxelles",u:"https://archive.org/details/gradusadparnassu00noel",d:"Le dictionnaire du versificateur : quantité des syllabes, épithètes, synonymes et expressions poétiques. Il descend du dictionnaire poétique du jésuite Vanière."},
+ {id:"quiq",t:"Institution oratoire de Quintilien",a:"Quintilien, trad. Panckoucke",y:1829,ty:"auteur",m:["latin"],lv:["rhetorique"],p:"Paris, Panckoucke",u:"https://archive.org/details/institutionorat01pancgoog",d:"Le traité classique de l'éducation de l'orateur, texte et traduction ; l'une des sources de Soarez et de toute la rhétorique des collèges."},
+ {id:"cic",t:"Catilinaires de Cicéron et Philippiques de Démosthène",a:"Cicéron, Démosthène ; trad. d'Olivet, notes de Jouvancy",y:1812,ty:"auteur",m:["latin","grec"],lv:["rhetorique"],p:"Lyon, A. Leroy",u:"https://archive.org/details/catilinairesdeci00cic",d:"Les Catilinaires de Cicéron et les Philippiques de Démosthène, avec traduction et notes. On traduisait les Catilinaires en humanités et en rhétorique."},
+ {id:"virg",t:"Œuvres de Virgile",a:"Virgile, éd. E. Benoist",y:1884,ty:"auteur",m:["latin"],lv:["versification","belles-lettres"],p:"Paris, Hachette",u:"https://archive.org/details/oeuvresdevirgil00virggoog",d:"Texte latin de Virgile, avec un commentaire et des notes en français."},
+ {id:"odys",t:"L'Odyssée, expliquée littéralement",a:"Homère, éd. É. Sommer",y:1897,ty:"auteur",m:["grec"],lv:["belles-lettres","rhetorique"],p:"Paris, Hachette",u:"https://archive.org/details/lodysse06hom",d:"Collection des « auteurs grecs expliqués d'après une méthode nouvelle par deux traductions françaises » : l'une littérale et juxtalinéaire, l'autre correcte. L'instrument de travail des élèves."},
+ {id:"boss",t:"Oraisons funèbres",a:"Bossuet, éd. A. Rébelliau",y:1906,ty:"auteur",m:["francais"],lv:["rhetorique"],p:"Paris, Hachette",u:"https://archive.org/details/oraisonsfhache00boss",d:"Édition scolaire annotée. Bossuet était le modèle de l'éloquence française en Rhétorique."},
+ {id:"quib",t:"Cours abrégé de rhétorique, à l'usage du Collège de Montréal",a:"Attribué à J.-V. Quiblier",y:1835,ty:"manuel",m:["francais"],lv:["rhetorique"],p:"Montréal",u:"https://www.canadiana.ca/view/oocihm.40121",d:"Le manuel de rhétorique d'un collège canadien, en français : un témoin direct de l'enseignement de cette classe au pays."},
+ {id:"roy",t:"Manuel d'histoire de la littérature canadienne-française",a:"L'abbé Camille Roy",y:1918,ty:"manuel",m:["francais"],lv:["belles-lettres","rhetorique"],p:"Québec, L'Action sociale",u:"https://collections.banq.qc.ca/document/s/t/qUjO749BMTqBIgpCZoDPdQ",d:"Le manuel de M. l'abbé Camille Roy. En 1906, les supérieurs des collèges avaient décidé d'inscrire l'histoire de la littérature canadienne au programme du baccalauréat."},
+ {id:"dem",t:"Institutiones philosophicae ad usum studiosae juventutis",a:"Jérôme Demers",y:1835,ty:"manuel",m:["philo"],lv:["philo1","philo2"],p:"Québec, T. Cary",u:"https://www.canadiana.ca/view/oocihm.34760",d:"Le cours de philosophie de M. Jérôme Demers, professeur au Séminaire de Québec, imprimé à Québec en 1835.",w:"En latin"},
+ {id:"zig",t:"Summa philosophica in usum scholarum, tome I",a:"Card. T.-M. Zigliara, O. P.",y:1887,ty:"manuel",m:["philo"],lv:["philo1","philo2"],p:"Lyon, Delhomme et Briguet",u:"https://archive.org/details/summaphilosophic01zigl",d:"Le manuel thomiste du cardinal Zigliara, de l'ordre des Frères prêcheurs.",w:"En latin"},
+ {id:"lo1",t:"Elementa philosophiae christianae, tome I",a:"Stanislas-A. Lortie",y:1917,ty:"manuel",m:["philo"],lv:["philo1"],p:"Québec, L'Action sociale",u:"https://archive.org/details/elementaphilosop01lort",d:"Le manuel de philosophie de Mgr Stanislas-A. Lortie, de Québec : logique et métaphysique.",w:"En latin"},
+ {id:"lo2",t:"Elementa philosophiae christianae, tome II",a:"Stanislas-A. Lortie",y:1917,ty:"manuel",m:["philo"],lv:["philo2"],p:"Québec, L'Action sociale",u:"https://archive.org/details/elementaphilosop02lort",d:"La suite du premier tome : cosmologie, psychologie et théodicée.",w:"En latin"},
+ {id:"thes",t:"Theses philosophicae in usum adeuntium baccalaureatum",a:"Stanislas-A. Lortie",y:1902,ty:"manuel",m:["philo"],lv:["philo2"],p:"Québec",u:"https://www.canadiana.ca/view/oocihm.74990",d:"Les thèses proposées aux candidats au baccalauréat, comme le dit le titre.",w:"En latin"},
+ {id:"roll",t:"Traité des études",a:"Charles Rollin",y:1881,ty:"doctrine",m:["histoire","latin","francais"],lv:[],p:"Paris, Firmin-Didot",u:"https://archive.org/details/traitedesetudes01rolluoft",d:"Le grand traité de l'éducation classique, paru en 1726. Le prospectus cite souvent cette édition.",c:"Nommé par Mgr Paquet (1909)"},
+ {id:"dup",t:"De la haute éducation intellectuelle, tome II",a:"Mgr Félix Dupanloup",y:1866,ty:"doctrine",m:["histoire"],lv:[],p:"Paris, Douniol",u:"https://archive.org/details/delahauteeducati02dupauoft",d:"L'évêque d'Orléans traite de l'histoire, de la philosophie, des sciences, du temps, du travail et de l'émulation.",c:"Cité par Mgr Paquet (1909)"},
+ {id:"fou",t:"Les études classiques et la démocratie",a:"Alfred Fouillée",y:1898,ty:"doctrine",m:["histoire"],lv:[],p:"Paris, A. Colin",u:"https://archive.org/details/lesetudesclassiq00fouiuoft",d:"Un philosophe laïque soutient que les études classiques conviennent aux démocraties mêmes, pour la formation des esprits dirigeants.",c:PAQ},
+ {id:"leo",t:"Depuis le jour : lettre encyclique au clergé de France",a:"Léon XIII",y:1899,ty:"doctrine",m:["histoire","latin","philo"],lv:[],p:"Rome, 8 septembre 1899",u:"https://www.vatican.va/content/leo-xiii/fr/encyclicals/documents/hf_l-xiii_enc_08091899_depuis-le-jour.pdf",d:"Sur la formation du clergé : le pape y demande que les petits séminaires gardent les études classiques et la philosophie de saint Thomas.",c:PAQ},
+ {id:"paq",t:"L'Église et l'éducation à la lumière de l'histoire et des principes chrétiens",a:"Mgr Louis-Adolphe Paquet",y:1909,ty:"doctrine",m:["histoire","latin","philo"],lv:[],p:"Québec, L'Événement",u:"https://archive.org/details/cihm_75442",d:"Le chapitre XI, « L'Église et la culture classique », expose le but de l'enseignement secondaire. Voyez la page « Du but des études »."},
+ {id:"paqd",t:"Discours et allocutions",a:"Mgr Louis-Adolphe Paquet",y:1915,ty:"doctrine",m:["histoire"],lv:[],p:"Québec, Imprimerie franciscaine missionnaire",u:"https://collections.banq.qc.ca/document/s/t/U2HQd4VqlT51iuv0I2dVXQ",d:"Recueil des discours de Mgr Paquet."},
+ {id:"royp",t:"Nos problèmes d'enseignement",a:"Mgr Camille Roy",y:1935,ty:"doctrine",m:["histoire"],lv:[],p:"Montréal, Albert Lévesque",u:"https://collections.banq.qc.ca/document/s/t/xi8487ImPQzDkkFH4JOFQQ",d:"Recueil d'écrits de Mgr Camille Roy sur l'enseignement secondaire et supérieur."},
+ {id:"roch",t:"Un collège de jésuites aux XVIIe et XVIIIe siècles : le Collège Henri IV de La Flèche",a:"Camille de Rochemonteix",y:1889,ty:"temoin",m:["histoire"],lv:[],p:"Le Mans, Leguicheux",u:"https://archive.org/details/uncollgedejsuite00roch",d:"Histoire du collège des jésuites de La Flèche, d'après ses archives.",c:"Cité par Mgr Paquet (1909)"},
+ {id:"gasp",t:"Mémoires",a:"Philippe Aubert de Gaspé",y:1885,ty:"temoin",m:["histoire"],lv:[],p:"Québec, N. S. Hardy",u:"https://archive.org/details/memoires00aube",d:"Souvenirs de l'auteur des Anciens Canadiens, ancien élève du Petit Séminaire de Québec."},
+ {id:"soir",t:"Petit Séminaire de Québec : soirée dramatique et musicale donnée par les élèves de rhétorique",a:"Petit Séminaire de Québec",y:1899,ty:"temoin",m:["histoire"],lv:["rhetorique"],p:"Québec, 5 avril 1899",u:"https://www.canadiana.ca/view/oocihm.35442",d:"Programme d'une séance donnée par la classe de Rhétorique : un témoin des « académies » et des exercices publics recommandés par le Ratio."},
+ {id:"hug",t:"Loyola and the Educational System of the Jesuits",a:"Thomas Hughes, S. J.",y:1892,ty:"temoin",m:["histoire"],lv:[],p:"New York, Scribner",u:"https://www.gutenberg.org/ebooks/46018",d:"Histoire et analyse du Ratio, partie par partie.",w:"Anglais"},
+ {id:"sch",t:"Jesuit Education: Its History and Principles",a:"Robert Schwickerath, S. J.",y:1903,ty:"temoin",m:["histoire"],lv:[],p:"Saint-Louis, B. Herder",u:"https://www.gutenberg.org/ebooks/77466",d:"Histoire et principes de l'enseignement des jésuites : la genèse du Ratio, la révision de 1832, la méthode. Le prospectus en tire sa chronologie.",c:PAQ,w:"Anglais"}
+];
+const LATIN=new Set(["r1606","r1832","pach","inst","alv","soar","gret","cand","diis","epit","vir","dem","zig","lo1","lo2","thes"]),EN=new Set(["fitz","hug","sch"]);
+B.forEach(b=>b.lg=EN.has(b.id)?"en":LATIN.has(b.id)?"la":"fr");
+const GEN=[{h:"Le Ratio de 1599 prescrit",items:[["alv","la grammaire latine du P. Alvarez"],["soar","la rhétorique du P. Soarez (« Cyprien »)"],["cic","Cicéron, dont le style doit être pris presque seul"]]},{h:"Les maîtres jésuites ont laissé",items:[["jouv","la méthode du professeur"],["cand","le manuel de rhétorique de l'élève"],["diis","la fable pour lire les poètes"],["grad","le dictionnaire du versificateur"],["gret","la grammaire grecque des collèges"]]},{h:"Mgr Paquet (1909) s'appuie sur",items:[["leo","Léon XIII, Depuis le jour"],["fou","Fouillée, Les études classiques et la démocratie"],["sch","Schwickerath, Jesuit Education"],["roch","Rochemonteix, Le collège de La Flèche"],["dup","Mgr Dupanloup"],["roll","Rollin, qu'il nomme d'après Rochemonteix"]]}];
+const DETAIL={
+ rhetorique:{
+  intro:"La Rhétorique couronne les humanités. Pendant cinq années, l'élève a appris la langue, puis la poésie, puis le goût ; il apprend maintenant à s'en servir, en composant un discours qui instruise, qui plaise et qui touche. Le Ratio nomme cette fin <span class=\"lat\">eloquentia perfecta</span>, l'éloquence accomplie, qui unit la parole, la pensée et la vertu.",
+  def:"<b>La rhétorique</b> est l'art de bien dire, c'est-à-dire de parler de manière à persuader. Elle se divise en cinq parties : l'invention, qui trouve les arguments ; la disposition, qui les ordonne ; l'élocution, qui les exprime ; la mémoire, qui les retient ; l'action, qui les prononce. Instruire, plaire et toucher sont, selon Cicéron, les trois devoirs de l'orateur.",
+  goals:["Connaître les préceptes des cinq parties de la rhétorique","Analyser un discours modèle : plan, preuves, figures, mouvements","Composer un discours complet, en latin et en français","Prononcer en public : déclamations et académies"],
+  latin:["Cicéron : Catilinaires, Pro Archia, Pro Milone, De oratore","Quintilien : Institution oratoire, livres choisis","Tite-Live : discours des grands personnages","Horace : Odes et Art poétique"],
+  grec:["Démosthène : Philippiques, Sur la couronne","Homère : chants choisis","Platon : dialogues choisis","Les Pères grecs : saint Jean Chrysostome"],
+  fr:["Bossuet : Oraisons funèbres, Sermons","Corneille et Racine : tragédies","Boileau : Art poétique","Les orateurs et poètes canadiens, d'après M. Camille Roy"],
+  ex:["Le discours latin, à l'imitation de Cicéron","La dissertation littéraire en français","L'analyse d'un discours modèle","La traduction d'un passage de Démosthène","La déclamation devant la classe et les séances publiques"],
+  end:"Dans les collèges affiliés à l'Université Laval, puis à l'Université de Montréal, l'année se terminait par un premier examen universitaire, le baccalauréat de rhétorique. Les élèves donnaient aussi des séances publiques, dont le Petit Séminaire de Québec a conservé les programmes.",
+  qz:["Quelle est la fin de la classe de Rhétorique ?","Qu'est-ce que la rhétorique ?","En combien de parties se divise-t-elle ? Nommez-les.","Quels sont les trois devoirs de l'orateur ?","Quel manuel de rhétorique le Ratio fait-il suivre ?","Quels discours de Cicéron explique-t-on dans cette classe ?","Quel orateur grec lui est comparé ?","Quel est le modèle de l'éloquence française ?","Qu'appelle-t-on une académie ?","Par quel examen se terminait l'année ?"]
+ }
+};
+const MD={
+ latin:{
+  intro:"Le latin est comme la colonne du cours. On le commence dès la première année et on ne le quitte plus : il sert à apprendre la grammaire, puis la poésie, puis l'éloquence, puis la philosophie, enseignée elle-même en latin.",
+  why:"Traduire du latin, c'est apprendre à penser. La langue procède par flexions ; elle est concise, et chaque terminaison y compte. L'élève doit analyser avant de comprendre, puis chercher en français le mot propre. Cet exercice, répété huit années durant, forme l'exactitude de l'esprit ; c'est pourquoi Mgr Paquet loue le latin «\u00a0par son énergie, sa précision, son relief\u00a0».",
+  steps:{elements:"Les formes : déclinaisons, conjugaisons, premiers mots. On lit l'Epitome historiae sacrae, dans la grammaire de Lhomond, ou jadis dans l'abrégé d'Alvarez.",syntaxe:"Les accords et les cas ; les propositions. On lit le De viris illustribus et Cornélius Népos.",methode:"La syntaxe complète. On lit César et les fables de Phèdre ; la grammaire est celle de Burnouf.",versification:"La prosodie et la mesure des vers. On lit Ovide et les Bucoliques ; on compose les premiers vers latins, le Gradus à la main.",["belles-lettres"]:"La lecture littéraire. On lit l'Énéide, Horace, Tite-Live et les lettres de Cicéron.",rhetorique:"L'éloquence. On lit les discours de Cicéron, le De oratore, Quintilien et Tacite ; on compose des discours latins.",philo1:"Le latin devient langue de travail : cours, manuels et disputes de philosophie (Demers, Zigliara, Lortie).",philo2:"Même usage en morale et en métaphysique ; les thèses du baccalauréat sont rédigées en latin."},
+  exs:[["Le thème","On traduit du français en latin ; il oblige à posséder la grammaire de l'intérieur."],["La version","On traduit du latin en français ; elle oblige à comprendre, puis à bien écrire."],["Les vers latins","On compose des hexamètres ; ils obligent à connaître la quantité de chaque syllabe."],["La récitation","On apprend par cœur les règles et les grands textes."]],
+  qz:["Pourquoi le latin est-il appelé la colonne du cours ?","Par quel livre commence la lecture du latin ?","Quelle grammaire le Ratio impose-t-il ?","Qu'est-ce qu'un thème ? une version ?","À quoi sert le Gradus ad Parnassum ?","En quelle classe compose-t-on des vers latins ?","Quels auteurs lit-on en Belles-Lettres ?","Pourquoi le latin forme-t-il l'exactitude de l'esprit ?"]
+ }
+};
+const MS={grec:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard : on apprend la grammaire (celle de Gretser jadis, celle de Burnouf ensuite), puis on lit Xénophon, Homère, Démosthène et Platon dans les éditions juxtalinéaires.",francais:"Le français se forme par la traduction et l'imitation. On y lit les classiques du XVIIe siècle et, à la fin du cours, les auteurs canadiens, d'après le manuel de M. Camille Roy.",philo:"On y consacre deux années de philosophie scolastique selon saint Thomas : logique, métaphysique, psychologie, théodicée et morale. Les manuels sont latins, de Demers (1835) à Lortie (1917) ; le français s'impose à partir des années 1940."};
+
+/* ===== Contenu rédigé d'après les sources ; chaque note {clé|lieu} renvoie à SRC ===== */
+const SRC={
+ s19:{t:"Prospectus du Collège Sainte-Marie, Montréal, 1919",u:"https://archive.org/details/cihm_79267"},
+ q63:{t:"Programme des études du Petit Séminaire de Québec, Québec, A. Côté, 1863",u:"https://archive.org/details/cihm_47543"},
+ q39:{t:"Programme abrégé du cours d'études du Petit Séminaire de Québec pour l'année 1838-1839",u:"https://archive.org/details/cihm_47505"},
+ m00:{t:"Prospectus de l'éducation que reçoivent les jeunes gens au Petit Séminaire de Montréal [vers 1800]",u:"https://archive.org/details/cihm_51395"},
+ b75:{t:"Collège Bourget à Rigaud : prospectus, 1875",u:"https://archive.org/details/cihm_54201"},
+ rat:{t:"Ratio atque institutio studiorum Societatis Jesu, édition revue de 1832",u:"https://archive.org/details/bub_gb_oVUEtNxvIH8C"},
+ r06:{t:"Ratio atque institutio studiorum Societatis Iesu, édition de 1606",u:"https://archive.org/details/bub_gb_6mcuvbXlgXEC"},
+ paq:{t:"Mgr L.-A. Paquet, L'Église et l'éducation, Québec, 1909, ch. XI",u:"https://archive.org/details/cihm_75442"},
+ rol1:{t:"Rollin, Traité des études, éd. Letronne, Paris, Didot, 1881, t. I",u:"https://archive.org/details/traitedesetudes01rolluoft"},
+ rol2:{t:"Rollin, Traité des études, éd. de 1881, t. II",u:"https://archive.org/details/traitedesetudes02rolluoft"},
+ rol3:{t:"Rollin, Traité des études, éd. de 1881, t. III",u:"https://archive.org/details/traitedesetudes03rolluoft"},
+ jouv:{t:"Le P. de Jouvancy, De la manière d'apprendre et d'enseigner, trad. H. Ferté, Paris, 1892",u:"https://archive.org/details/per_british-and-continental-rhetoric-and-elocution_ferte-h-par_1892"},
+ dup:{t:"Mgr Dupanloup, De la haute éducation intellectuelle, t. II, Paris, 1866",u:"https://archive.org/details/delahauteeducati02dupauoft"},
+ gos:{t:"L'abbé D. Gosselin, Les étapes d'une classe au Petit Séminaire de Québec, 1859-1868, Québec, 1908",u:"https://archive.org/details/lestapesdunecl00gossuoft"},
+ gasp:{t:"Ph. Aubert de Gaspé, Mémoires, Québec, 1885",u:"https://archive.org/details/memoires00aube"},
+ bell:{t:"L'enseignement des Jésuites au Canada : le Collège Sainte-Marie de Montréal, extrait de la Revue canadienne, 1891",u:"https://archive.org/details/lenseignementdes00bell"},
+ sch:{t:"R. Schwickerath, S. J., Jesuit Education: Its History and Principles, Saint-Louis, Herder, 1903",u:"https://archive.org/details/jesuiteducationi00schwrich"},
+ lav:{t:"Annuaire de l'Université Laval pour l'année académique 1888-1889",u:"https://archive.org/details/annuairedeluniv01lavagoog"},
+ sou:{t:"Souvenir des fêtes jubilaires de la Congrégation au Petit Séminaire de Québec, 1767-1917, Québec, 1918",u:"https://archive.org/details/souvenirdesftesj00unse"},
+ act:{t:"Actes du Congrès de l'enseignement secondaire tenu au Séminaire de Québec en 1914, Québec, 1915",u:"https://archive.org/details/actesducongrsdel00cong"},
+ dem:{t:"J. Demers, Institutiones philosophicae ad usum studiosae juventutis, Québec, 1835",u:"https://www.canadiana.ca/view/oocihm.34760"},
+ quib:{t:"Cours abrégé de rhétorique, à l'usage du Collège de Montréal, Montréal, 1835",u:"https://www.canadiana.ca/view/oocihm.40121"},
+ loi:{t:"Loi des collèges d'enseignement général et professionnel, Statuts de Québec, 1966-1967, chap. 71",u:""},
+ rec:{t:"Recueil de quelques documents historiques concernant la discussion sur les classiques chrétiens et païens dans le Canada, extrait des Annales de philosophie chrétienne, août 1867",u:"https://archive.org/details/cihm_04963"},
+ bui:{t:"Arthur Buies, La Lanterne [1868-1869], nouvelle édition, Montréal, 1884",u:"https://archive.org/details/lalanterne00buie"},
+ bou:{t:"Errol Bouchette, L'indépendance économique du Canada français, Arthabaska, 1906",u:"https://archive.org/details/lindependanceeco0000bouc"},
+ par:{t:"Rapport de la Commission royale d'enquête sur l'enseignement dans la province de Québec (rapport Parent), t. II, Les structures pédagogiques, 1964 ; éd. numérique des Classiques des sciences sociales",u:"http://classiques.uqam.ca/contemporains/quebec_commission_parent/quebec_commission_parent.html"},
+ soir:{t:"Petit Séminaire de Québec : soirée dramatique et musicale donnée par les élèves de rhétorique, 1899",u:"https://www.canadiana.ca/view/oocihm.35442"}
+};
+
+/* ---------- Les matières ---------- */
+const MATX={
+latin:{
+ lead:"Le latin est le fonds des études du collège. On le commence dès la première classe et on ne le quitte qu'au sortir de la philosophie.",
+ why:[
+  `<span class="sc red">I. Le latin est l'occupation propre des classes.</span> — « C'est l'étude de cette langue, dit Rollin, qui fait proprement l'occupation des classes, et qui est comme le fonds des exercices du collège. » On y apprend non seulement à entendre le latin, mais encore à l'écrire et à le parler.{rol1|p. 182}`,
+  `<span class="sc red">II. Il exerce l'esprit plus qu'aucune langue vivante.</span> — L'étude des langues anciennes demande, selon le P. Burnichon que cite Mgr Paquet, un travail « plus long, plus intense et, disons-le hardiment, plus intellectuel ». La pensée des anciens se cache sous des images et des allusions ; pour l'aller surprendre, il faut que l'esprit sorte de lui-même. « C'est un labeur et une conquête. Ce labeur féconde le talent ; cette conquête orne et enrichit toutes les facultés. »{paq|p. 306-307}`,
+  `<span class="sc red">III. Il est la langue de la doctrine.</span> — Le latin, par son énergie, sa précision, son relief, par la fixité de ses formules, est une langue éminemment doctrinale. L'Église en a fait la langue de sa liturgie et l'instrument de son enseignement philosophique et théologique ; c'est pourquoi elle impose l'étude des anciens dans les maisons qu'elle dirige.{paq|p. 305-306} Au Petit Séminaire de Québec, le cours de philosophie se donnait en latin.{q63|Classes de philosophie}`,
+  `<span class="sc red">IV. Il est la source de notre langue.</span> — « La langue française est fille des langues classiques. » C'est dans les humanités que notre langue se retrempe, s'enrichit de termes nouveaux et se défend contre les tours étrangers.{paq|p. 308}`,
+  `<span class="sc red">V. L'Église en recommande la garde.</span> — Léon XIII demandait aux petits séminaires de se garder des méthodes qui réduisent l'étude de la langue latine et suppriment les exercices de prose et de poésie, et de conserver ces anciennes méthodes « avec une intelligente et patriotique sollicitude ».{paq|p. 298-299}`
+ ],
+ prog:{
+  elements:`Grammaire latine ; traduction de l'<i>Epitome historiae sacrae</i>.{s19|Matière de l'enseignement} Au Petit Séminaire de Québec, en septième : grammaire de Lhomond, les éléments et le commencement de la syntaxe ; thèmes et versions ; traduction de l'<i>Epitome</i>, avec cahiers d'analyse et de corrigé.{q63|Septième}`,
+  syntaxe:`Grammaire latine ; Cicéron, Phèdre, Cornélius Népos.{s19|Matière de l'enseignement} À Québec, en sixième : syntaxe et commencement de la méthode ; thèmes tirés du <i>Disciple de Lhomond</i> ; le <i>De viris</i> et Phèdre ; versions du <i>Selectae e profanis</i> ; on récite le <i>De viris</i> et les fables de Phèdre avec les fables correspondantes de La Fontaine.{q63|Sixième}`,
+  methode:`Grammaire latine ; Cicéron, Ovide, César.{s19|Matière de l'enseignement} À Québec, en cinquième : syntaxe revue et méthode terminée ; Cornélius Népos, César, Ovide, les églogues de Virgile ; récitation de César ou d'Ovide.{q63|Cinquième} La méthode est la « manière de rendre en latin les gallicismes ».{m00|II}`,
+  versification:`Prosodie latine ; Cicéron, Virgile, Salluste.{s19|Matière de l'enseignement} À Québec, en quatrième : la grammaire revue ; prosodie de Quicherat ; vers latins ; César, Virgile, Quinte-Curce ; récitation de passages choisis de Virgile.{q63|Quatrième}`,
+  "belles-lettres":`Cicéron, Tite-Live, Horace, Virgile.{s19|Matière de l'enseignement} Le Petit Séminaire de Québec partageait alors cette étape en deux classes : en troisième, Virgile, Salluste, Cicéron, avec des vers et des exercices de composition ; en seconde, Virgile, Horace (épîtres, satires, art poétique) et Tite-Live.{q63|Troisième, Seconde}`,
+  rhetorique:`Cicéron, Tacite, Horace.{s19|Matière de l'enseignement} À Québec : thèmes de rhétorique ; compositions en prose et en vers ; les <i>Conciones latinae</i>, Cicéron, Tacite, Horace (odes et épodes) ; récitation d'Horace.{q63|Rhétorique} Le style, dit le <i>Ratio</i>, doit être pris presque du seul Cicéron.{rat|Règles du professeur de rhétorique, 1}`,
+  philo1:`La philosophie elle-même s'enseigne en latin : au Petit Séminaire de Montréal, la première année « se fait en latin » ;{m00|II} à Québec, les dissertations et les exercices d'argumentation se font dans cette langue.{q63|Classes de philosophie}`,
+  philo2:`On continue de traduire les saints Pères.{b75|Cours classique, 6e année}`
+ },
+ auteurs:[
+  ["Premiers livres","l'<i>Epitome historiae sacrae</i> et le <i>De viris illustribus urbis Romae</i> de Lhomond ; le <i>Selectae e profanis scriptoribus historiae</i>.{q63|Septième, Sixième, Cinquième}"],
+  ["Prosateurs","Phèdre, Cornélius Népos, César, Quinte-Curce, Salluste, Tite-Live, Tacite.{q63|Sixième à Rhétorique}"],
+  ["Poètes","Ovide ; Virgile (églogues et <i>Énéide</i>) ; Horace (épîtres, satires, art poétique, odes et épodes).{q63|Cinquième à Rhétorique}"],
+  ["Cicéron","les <i>Catilinaires</i>, les discours <i>Pour Marcellus</i>, <i>Pour la loi Manilia</i>, <i>Pour Milon</i>, <i>Pour Muréna</i>, <i>Pour Ligarius</i>, <i>Pour le poète Archias</i>, <i>Pour Déjotarus</i>, les dialogues <i>De l'amitié</i> et <i>De la vieillesse</i>, le traité <i>Des devoirs</i>.{q63|Rhétorique, note}"],
+  ["Les Pères","les saints Pères latins, que l'on traduit jusqu'en philosophie.{b75|Cours classique}"]
+ ]
+},
+grec:{
+ lead:"Le grec suit le latin avec quelques années de retard. On le commence par la grammaire et les racines ; on finit par Homère, Démosthène et Platon.",
+ why:[
+  `<span class="sc red">I. Sans le grec, point d'érudition.</span> — « Cette langue est si importante, écrit le P. de Jouvancy, qu'on ne peut se dire érudit si on ne la possède parfaitement. » C'est elle qui donne les plus vives lumières pour l'intelligence des auteurs, et l'on ne juge qu'en aveugle si on l'ignore.{jouv|p. 2}`,
+  `<span class="sc red">II. Il ouvre l'Écriture et les Pères.</span> — Sans le grec, on ne pourrait saisir le véritable sens des saintes Écritures, ni défendre la religion contre ceux qui en altèrent les textes ; les traductions ne rendent pas toujours la force et la propriété du texte. « Il vaut mieux alors puiser une eau pure à la source même. »{jouv|p. 2}`,
+  `<span class="sc red">III. Il enrichit le français.</span> — Directement ou par l'intermédiaire du latin, le grec a fourni à notre langue un apport considérable.{paq|p. 308} C'est pourquoi l'on apprenait en classe les <i>Racines grecques</i> de Lancelot,{q63|Quatrième à Seconde} et, en rhétorique, l'étude des mots tirés du grec.{b75|Cours classique, 4e année}`,
+  `<span class="sc red">IV. Il vient après le latin.</span> — Le latin est d'une utilité plus générale ; aussi l'Église lui fait-elle, dans ses collèges, une place plus large qu'au grec.{paq|p. 307, note}`
+ ],
+ prog:{
+  syntaxe:`Grammaire grecque ; Ésope.{s19|Matière de l'enseignement} Au collège Sainte-Marie, le grec commence dès la syntaxe.`,
+  methode:`Grammaire grecque ; l'Évangile selon saint Luc ; Lucien.{s19|Matière de l'enseignement}`,
+  versification:`Grammaire grecque ; les Pères grecs ; Xénophon.{s19|Matière de l'enseignement} Au Petit Séminaire de Québec, c'est en quatrième que le grec commençait : éléments de la grammaire de Congnet, racines de Lancelot de A jusqu'à K, Ésope et l'Évangile, versions et thèmes.{q63|Quatrième}`,
+  "belles-lettres":`Les Pères grecs ; Plutarque, <i>Vies parallèles</i> ; Homère.{s19|Matière de l'enseignement} À Québec, en troisième : la syntaxe ; les racines de K jusqu'à P ; les Actes des Apôtres, Lucien, Xénophon, Hérodote, Homère. En seconde : les racines terminées ; saint Grégoire de Nazianze, Xénophon, Hérodote, Homère, Plutarque, Euripide.{q63|Troisième, Seconde}`,
+  rhetorique:`Démosthène ; Sophocle.{s19|Matière de l'enseignement} À Québec : saint Basile, saint Jean Chrysostome, Homère, Démosthène, Plutarque, Platon, Sophocle, Eschyle, Thucydide.{q63|Rhétorique} Le <i>Ratio</i> réserve à la rhétorique « une connaissance plus pleine des auteurs et des dialectes ».{rat|Règles du professeur de rhétorique}`,
+  philo1:`Au Petit Séminaire de Montréal, vers 1800, on enseignait en philosophie les éléments de la langue grecque, assez pour entendre le Nouveau Testament.{m00|II}`
+ },
+ auteurs:[
+  ["Premiers auteurs","Ésope ; l'Évangile selon saint Luc et les Actes des Apôtres ; Lucien, <i>Dialogues des morts</i>.{q39|Troisième}"],
+  ["Historiens","Xénophon (la <i>Cyropédie</i>), Hérodote, Thucydide, Plutarque.{q39|Seconde}{q63|Troisième à Rhétorique}"],
+  ["Poètes","Homère (l'<i>Iliade</i>), Sophocle, Eschyle, Euripide.{q39|Rhétorique}{q63|Seconde, Rhétorique}"],
+  ["Orateurs et philosophes","Démosthène ; Platon.{q63|Rhétorique}"],
+  ["Pères grecs","saint Basile, saint Grégoire de Nazianze, saint Jean Chrysostome.{q63|Seconde, Rhétorique}"]
+ ]
+},
+francais:{
+ lead:"Le français s'apprend par la grammaire, par la traduction et par l'imitation des grands écrivains.",
+ why:[
+  `<span class="sc red">I. Il faut savoir sa langue par principes.</span> — Les Romains donnaient à l'étude de leur langue un soin regardé comme le premier, après celui des mœurs. « Il s'en faut bien, dit Rollin, que nous apportions le même soin pour nous perfectionner dans la langue française. Il y a peu de personnes qui la sachent par principes. »{rol1|p. 107-108}`,
+  `<span class="sc red">II. La traduction forme le style.</span> — Le maître traduira les auteurs latins avec le plus d'élégance possible ; en comparant les deux langues, l'élève apprend ce qui est propre à chacune. Les devoirs écrits en français seront exempts de toute faute, et le langage de chaque jour toujours correct.{jouv|p. 18-19}`,
+  `<span class="sc red">III. Il prépare à parler en public.</span> — Les maîtres jésuites firent à la langue française une plus large part qu'on ne l'avait fait jusque-là ; ils habituèrent leurs élèves à parler en public, à déclamer, à donner même des représentations.{bell|p. 6} Les séances de classe servent encore à apprendre aux élèves à vaincre leur timidité et à se présenter convenablement en public.{s19|Académie, séances de classe}`
+ ],
+ prog:{
+  elements:`Grammaire française ; explication des auteurs français ; fables de La Fontaine.{s19|Matière de l'enseignement} À Québec, en septième : grammaire de Lhomond avec des exercices d'analyse grammaticale.{q63|Septième}`,
+  syntaxe:`Grammaire française ; explication des auteurs ; fables de La Fontaine.{s19|Matière de l'enseignement} À Québec, en sixième : éléments de la grammaire de Chapsal.{q63|Sixième}`,
+  methode:`Grammaire ; explication des auteurs ; modèles français ; La Fontaine.{s19|Matière de l'enseignement} À Québec, en cinquième : syntaxe de Chapsal, avec l'analyse grammaticale et logique.{q63|Cinquième}`,
+  versification:`Préceptes de littérature du P. Mestre ; grammaire française ; modèles français.{s19|Matière de l'enseignement}`,
+  "belles-lettres":`Préceptes de littérature ; analyse des auteurs français.{s19|Matière de l'enseignement} À Québec, en troisième : <i>Style et composition</i> de Lefranc ; descriptions, narrations, lettres ; étude raisonnée d'un auteur. En seconde : la poétique de Lefranc ; l'<i>Art poétique</i> de Boileau, une tragédie de Racine ou de Corneille.{q63|Troisième, Seconde} Au Petit Séminaire de Montréal, c'est en seconde que l'on « commence à s'exercer dans l'art d'écrire », par des narrations, des fables, des lettres et des descriptions.{m00|II}`,
+  rhetorique:`Préceptes de rhétorique ; oraisons funèbres de Bossuet ; analyse des auteurs français.{s19|Matière de l'enseignement} À Québec : le cours de rhétorique de Lefranc ; exercices de déclamation ; discours, dialogues, amplifications ; les oraisons funèbres de Bossuet, le discours de Buffon sur le style, la lettre de Fénelon à l'Académie française et ses dialogues sur l'éloquence.{q63|Rhétorique}`,
+  philo1:`Dissertations philosophiques.{q63|Classes de philosophie}{b75|Cours classique, 5e année}`
+ },
+ auteurs:[
+  ["Fabulistes","La Fontaine ; Fénelon.{q63|Classe préparatoire, Sixième}"],
+  ["Poètes","Boileau, l'<i>Art poétique</i> ; les tragédies de Corneille et de Racine.{q63|Seconde}"],
+  ["Orateurs","Bossuet, les <i>Oraisons funèbres</i>.{q63|Rhétorique}{s19|Rhétorique}"],
+  ["Critiques","Buffon, <i>Discours sur le style</i> ; Fénelon, <i>Lettre à l'Académie</i> et <i>Dialogues sur l'éloquence</i>.{q63|Rhétorique}"],
+  ["Manuels","les grammaires de Lhomond et de Chapsal ; les traités de Lefranc ; les <i>Principes de littérature</i> de Batteux.{q63|Septième à Rhétorique}{m00|II}"]
+ ]
+},
+histoire:{
+ lead:"L'histoire accompagne la langue. On commence par l'histoire sainte, on suit l'ordre des temps, et l'on finit par l'histoire du Canada.",
+ why:[
+  `<span class="sc red">I. L'histoire est la lumière des temps.</span> — Elle a toujours été regardée « comme la lumière des temps, la dépositaire des événements, le témoin fidèle de la vérité, la source des bons conseils et de la prudence, la règle de la conduite et des mœurs ».{rol2|p. 159}`,
+  `<span class="sc red">II. Sans elle on demeure enfant.</span> — Renfermés dans notre siècle et dans notre pays, nous demeurons, sans l'histoire, « dans une espèce d'enfance ». Elle nous met en commerce avec les grands hommes de tous les âges, et nous procure en peu de temps « une prudence anticipée ». On peut dire qu'elle est « l'école commune du genre humain ».{rol2|p. 159-160}`,
+  `<span class="sc red">III. Il faut l'apprendre dès l'enfance.</span> — « Autant il est honteux d'ignorer ce qui s'est passé avant notre naissance, autant il est nécessaire de connaître l'histoire, cette école des temps anciens. On doit donc l'étudier dès les premières années. » On y joindra la chronologie et la géographie : « séparer l'histoire de la chronologie, c'est la priver de l'un de ses yeux ».{jouv|p. 61-62}`,
+  `<span class="sc red">IV. Elle sert l'éloquence.</span> — En rhétorique, le <i>Ratio</i> veut que l'érudition se tire de l'histoire et des mœurs des peuples.{rat|Règles du professeur de rhétorique, 1}`
+ ],
+ prog:{
+  elements:`Histoire sainte ; histoire du Canada ; géographie.{s19|Matière de l'enseignement} À Québec, en septième : histoire sainte et notions élémentaires de géographie.{q63|Septième}`,
+  syntaxe:`Histoire de l'Antiquité ; géographie.{s19|Matière de l'enseignement} À Québec, en sixième : géographie de l'Europe, notions d'histoire ancienne et moderne, petite mythologie.{q63|Sixième}`,
+  methode:`Histoire du moyen âge ; géographie.{s19|Matière de l'enseignement} À Québec, en cinquième : histoire de la Grèce, géographie de l'Asie, de l'Afrique et de l'Océanie.{q63|Cinquième}`,
+  versification:`Histoire moderne ; géographie.{s19|Matière de l'enseignement} À Québec, en quatrième : histoire moderne et géographie des deux Amériques.{q63|Quatrième} Au Petit Séminaire de Montréal, on apprenait dans cette classe un abrégé de mythologie « pour l'intelligence des poètes ».{m00|II}`,
+  "belles-lettres":`Histoire contemporaine.{s19|Matière de l'enseignement} À Québec : histoire du moyen âge en troisième, histoire moderne en seconde.{q63|Troisième, Seconde} En 1839, les élèves de seconde y rédigeaient eux-mêmes une histoire du Canada.{q39|Seconde}`,
+  rhetorique:`Histoire du Canada.{s19|Matière de l'enseignement}{q63|Rhétorique}`,
+  philo2:`Histoire de l'Église ; histoire de la philosophie ; revue de l'histoire universelle d'après Bossuet.{b75|Cours classique, 5e et 6e années}`
+ },
+ auteurs:[
+  ["Histoire sainte","l'<i>Epitome historiae sacrae</i> de Lhomond, qui sert à la fois de premier livre de latin.{q63|Septième}"],
+  ["Histoire romaine","le <i>De viris illustribus urbis Romae</i>, puis César, Salluste, Tite-Live et Tacite.{q63|Sixième à Rhétorique}"],
+  ["Histoire grecque","Xénophon, Hérodote, Thucydide, Plutarque.{q63|Troisième à Rhétorique}"],
+  ["Manuels","les abrégés de Drioux et de Moeller ; plus tard ceux de Gagnol.{q63|Cinquième, Quatrième}{s19|Matière de l'enseignement}"],
+  ["Histoire universelle","Bossuet, <i>Discours sur l'histoire universelle</i>.{b75|Cours classique, 6e année}"]
+ ]
+},
+philo:{
+ lead:"Les deux dernières années sont consacrées à la philosophie et aux sciences. On y apprend à juger, à raisonner et à penser par soi-même.",
+ why:[
+  `<span class="sc red">I. Elle élève l'esprit au-dessus des sens.</span> — Les études philosophiques « arrachent le jeune homme au monde sensible ». Elles le mettent en face de la vérité pure. « C'est sur ces hauteurs que l'esprit apprend à juger, à réfléchir, à raisonner, à se replier sur ses propres pensées. »{paq|p. 295}`,
+  `<span class="sc red">II. Elle couronne la culture.</span> — La philosophie constitue, aux yeux de l'Église, « l'élément le plus important de la haute culture intellectuelle ».{paq|p. 298} Le <i>Ratio</i> la regarde comme une préparation à la théologie, et veut que le maître éveille surtout ses auditeurs à la connaissance de leur Créateur.{r06|Règles du professeur de philosophie, 1}`,
+  `<span class="sc red">III. Elle règle les mœurs et garde la foi.</span> — Bien conduite, cette étude, dit Rollin, peut « régler les mœurs, perfectionner la raison et le jugement, orner l'esprit d'une infinité de connaissances », et prémunir les jeunes gens « contre les faux et dangereux raisonnements de l'incrédulité ».{rol3|p. 160-161}`,
+  `<span class="sc red">IV. Elle rend l'homme maître de son jugement.</span> — « C'est en ces classes que les jeunes gens fortifient leur jugement, apprennent à raisonner et à penser par eux-mêmes, pour ne pas être le jouet de toutes les opinions courantes. »{s19|Cours classique}`
+ ],
+ prog:{
+  philo1:`Logique et métaphysique ; apologétique chrétienne ; compléments d'algèbre, trigonométrie ; chimie ; histoire naturelle.{s19|Matière de l'enseignement} Au Petit Séminaire de Montréal, la logique enseignait les opérations de l'âme pour connaître la vérité et réfuter l'erreur ; la métaphysique, les preuves de l'existence de Dieu, ses attributs, la spiritualité et l'immortalité de l'âme ; la morale, les devoirs de l'homme envers Dieu, envers lui-même, envers ses semblables et envers la patrie.{m00|II}`,
+  philo2:`Théodicée et morale ; apologétique ; mécanique, physique, cosmographie.{s19|Matière de l'enseignement} À Québec, les élèves des deux années suivaient à l'Université Laval les cours de la Faculté des arts : philosophie intellectuelle et morale, dissertations et argumentation en latin, algèbre, géométrie, trigonométrie ; puis physique, chimie, botanique, géologie, minéralogie et zoologie.{q63|Classes de philosophie} En 1839, quelques élèves de philosophie s'y appliquaient même à l'étude de l'hébreu.{q39|Philosophie}`
+ },
+ auteurs:[
+  ["Maîtres","Aristote, dont le maître ne s'écartera pas sans raison ;{r06|Règles du professeur de philosophie, 2} saint Thomas d'Aquin, dont Léon XIII recommande la doctrine.{paq|p. 298}"],
+  ["Manuels parus à Québec","les <i>Institutiones philosophicae</i> de M. Jérôme Demers (1835), premier traité de philosophie imprimé au pays, et les <i>Elementa philosophiae christianae</i> de Mgr Lortie (1917)."],
+  ["Manuels de l'époque","la logique, la métaphysique et la morale du P. Jouin ; l'apologétique du P. Devivier.{s19|Matière de l'enseignement}{b75|Cours classique}"],
+  ["Sciences","la physique de Ganot, de Péclet ; la chimie de Troost ou de Desmarest.{b75|Cours classique}{q39|Philosophie}{s19|Matière de l'enseignement}"]
+ ]
+}};
+
+/* ---------- Raison d'être de chaque classe ---------- */
+const CLSX={
+ elements:{ratio:"Infima grammatica",
+  raison:[`Cette première classe pose les fondements. Le <i>Ratio</i> en fixe ainsi le degré : « la parfaite connaissance des rudiments ». On y commence par la déclinaison des noms et la conjugaison des verbes, puis l'on passe aux règles générales et communes de la syntaxe.{rat|Règles du professeur de la grammaire inférieure, 1}`,
+   `Il importe d'aller lentement. Chez l'enfant, dit Mgr Dupanloup, la mémoire, l'imagination, le jugement et le raisonnement « se développent doucement, graduellement, selon l'ordre tracé par le Créateur » ; précipiter cette œuvre, c'est ruiner ces facultés.{dup|p. 519}`,
+   `Pour y être admis, il fallait savoir lire et écrire, et avoir déjà étudié les éléments des grammaires française et anglaise.{q63|Septième, note}`]},
+ syntaxe:{ratio:"Media grammatica",
+  raison:[`La seconde classe donne « une connaissance de toute la grammaire, mais moins pleine » : les genres et les flexions des noms, les prétérits et les supins des verbes ; le temps qui reste est donné à la syntaxe.{rat|Règles du professeur de la grammaire moyenne, 1}`,
+   `L'élève passe ainsi des mots à la phrase. Il commence à lire des auteurs suivis : le <i>De viris</i>, Phèdre, Cornélius Népos, et il en apprend des passages par cœur.{q63|Sixième}`]},
+ methode:{ratio:"Suprema grammatica",
+  raison:[`La troisième classe achève la grammaire. Le <i>Ratio</i> en fait le degré de « la connaissance achevée de la grammaire » : on y reprend la syntaxe depuis le commencement, en y ajoutant toutes les exceptions et tous les idiotismes, la construction figurée et l'art de la mesure des vers.{rat|Règles du professeur de la grammaire supérieure, 1}`,
+   `Le nom de la classe vient de la <i>méthode</i>, c'est-à-dire de la « manière de rendre en latin les gallicismes ».{m00|II} À la fin de l'année, la méthode est « terminée ».{q63|Cinquième}`]},
+ versification:{ratio:"Ars metrica (fin de la grammaire supérieure)",
+  raison:[`Le <i>Ratio</i> place l'art de la mesure des vers à la fin de la grammaire.{rat|Règles du professeur de la grammaire supérieure, 1} Les collèges du pays en ont fait une classe à part, qui ouvre les humanités.`,
+   `On y apprend la prosodie latine et la versification, avec un abrégé de mythologie « pour l'intelligence des poètes » ; on explique Virgile et Ovide, et l'on orne la mémoire des fables de La Fontaine.{m00|II} À Québec, en quatrième, on composait les premiers vers latins.{q63|Quatrième}`]},
+ "belles-lettres":{ratio:"Humanitas",
+  raison:[`Au sortir de la grammaire, la classe d'humanités doit « préparer comme le terrain de l'éloquence ». Elle le fait de trois manières : par la connaissance de la langue, par quelque érudition, et par une courte exposition des préceptes de la rhétorique.{rat|Règles du professeur d'humanités, 1}`,
+   `La connaissance de la langue consiste surtout dans la propriété des termes et l'abondance ; on l'acquiert en expliquant chaque jour Cicéron parmi les orateurs, César, Salluste, Tite-Live et Quinte-Curce parmi les historiens, Virgile et Horace parmi les poètes.{rat|Règles du professeur d'humanités, 1}`,
+   `C'est là que l'on commence à s'exercer dans l'art d'écrire.{m00|II}`]},
+ rhetorique:{ratio:"Rhetorica",
+  raison:[`La rhétorique couronne les lettres. « Elle forme à l'éloquence parfaite, qui comprend les deux plus grandes facultés, l'oratoire et la poétique » ; la première place est toujours donnée à l'oratoire.{rat|Règles du professeur de rhétorique, 1}`,
+   `Elle consiste en trois choses : les préceptes de l'art de parler, le style et l'érudition. Pour les préceptes, on prend Cicéron, avec Quintilien et Aristote ; le style se tire presque du seul Cicéron.{rat|Règles du professeur de rhétorique, 1}`,
+   `À la fin de l'année, les jeunes rhétoriciens s'exerçaient à déclamer en public à la distribution des prix ;{m00|II} à Québec, la classe de rhétorique donnait aussi ses soirées dramatiques et musicales.{soir|5 avril 1899}`]},
+ philo1:{ratio:"Logica",
+  raison:[`Après la rhétorique viennent deux années consacrées à la philosophie, aux mathématiques et aux sciences naturelles.{s19|Cours classique} La première a pour objet la logique et la métaphysique.{s19|Matière de l'enseignement}`,
+   `La logique explique « les différentes opérations de l'âme pour connaître la vérité et réfuter l'erreur ; les sources de nos erreurs et les moyens d'y remédier ».{m00|II}`]},
+ philo2:{ratio:"Physica, Ethica",
+  raison:[`La seconde année est donnée à la théodicée, à la morale et aux sciences physiques.{s19|Matière de l'enseignement} La morale enseigne quelles qualités sont nécessaires à nos actions pour être bonnes, et quels sont les devoirs de l'homme envers Dieu, envers lui-même, envers ses semblables, envers la société et envers la patrie.{m00|II}`,
+   `Le cours se termine par les examens du baccalauréat. Depuis 1889, par un privilège de Léon XIII, les élèves diplômés du collège Sainte-Marie ont droit au titre de bachelier, qui leur ouvre l'étude de toutes les professions.{s19|début}`]}
+};
+
+/* ---------- Pages du collège ---------- */
+const PGX={
+but:{titre:"Du but des études",lead:"Ce que le collège se propose de faire de l'enfant qu'on lui confie.",
+ body:`<h2>Les trois objets de l'éducation</h2>
+ <p>L'instruction de la jeunesse a trois grands objets : la science, les mœurs, la religion. On songe d'abord à cultiver l'esprit des jeunes gens et à l'orner de toutes les connaissances dont ils sont capables ; ensuite, à régler leur cœur par des principes d'honneur et de probité, pour en faire de bons citoyens ; enfin, à achever l'ouvrage en formant en eux l'homme chrétien.{rol1|p. 1}</p>
+ <p class="def">« La fin de toutes les études est de rendre l'homme meilleur. » Les bons maîtres « préfèrent l'honnête homme à l'homme savant », et songent moins à rendre les jeunes gens habiles qu'à les rendre « vertueux, bons fils, bons pères, bons maîtres, bons amis, bons citoyens ».{rol1|p. 9}</p>
+ <h2>Former des hommes</h2>
+ <p>Le collège prépare la jeunesse au sacerdoce et aux carrières libérales. Mais les maîtres croiraient faire bien peu s'ils ne procuraient à leurs élèves que le léger bagage de science nécessaire aux grades universitaires : ils se proposent par-dessus tout de former « des jeunes gens d'étude, de piété, de devoir et d'initiative ». L'<i>Esto vir</i> de David est leur mot d'ordre.{s19|début}</p>
+ <p>L'enseignement secondaire n'est donc pas l'apprentissage d'un métier. « L'enseignement professionnel est une chose et l'enseignement secondaire en est une autre », disait Brunetière. Avant de faire des médecins, des avocats, des négociants ou des industriels, il importe de former des hommes, de développer dans l'adolescent, « par un travail suivi, gradué, progressif », les facultés dont son esprit porte le germe.{paq|p. 303-304}</p>
+ <p>Un constructeur de navires disait au directeur d'un collège : « Je ne vous demande pas d'enseigner mon art en classe ; préparez-moi des jeunes gens intelligents, je me charge du reste. »{paq|p. 304}</p>
+ <h2>Une gymnastique de l'esprit</h2>
+ <p>Comme la gymnastique du corps, la gymnastique intellectuelle assujettit toutes les facultés de l'âme. Beaucoup de ses exercices paraissent inutiles, et l'élève en gardera à peine le souvenir ; « mais l'esprit éveillé, mais la mémoire fécondée, mais le jugement rectifié, mais l'imagination accrue, avivée et disciplinée resteront. Sur le sillon refermé flottent les épis mûrs. »{paq|p. 305}</p>
+ <p>Les sciences sont de puissants foyers d'instruction ; elles ne sont pas, à proprement parler, des instruments d'éducation. Accumulées sans mesure, elles feraient de l'esprit ce que Mgr Dupanloup appelait « un bazar mnémonique ».{paq|p. 302-303}</p>
+ <h2>La clef de la science</h2>
+ <p>Les jeunes gens qui auront bien profité de ce cours ne seront pas des savants en sortant du collège ; mais « ils emporteront avec eux la clef de la science, c'est-à-dire la manière d'étudier ». Et, sentant ce qui leur manque, ils seront modestes.{m00|II}</p>
+ <p>Huit ou dix années, c'est beaucoup sans doute. « Mais enfin est-ce trop pour l'œuvre qu'il s'agit d'accomplir ? … En un mot, est-ce trop pour faire un homme ? »{dup|p. 518}</p>
+ <h2>La doctrine de Mgr Paquet</h2>
+ <p>Mgr Louis-Adolphe Paquet (1859-1942), professeur de théologie à l'Université Laval, a exposé cette doctrine dans le chapitre de <a href="#bibliotheque" data-b="paq"><i>L'Église et l'éducation</i></a> intitulé <i>L'Église et la culture classique</i>. En voici la suite.</p>
+ <p><span class="sc red">I.</span> L'esprit est un champ que l'enseignement élémentaire prépare et que la haute éducation cultive. <span class="sc red">II.</span> Littérature et philosophie sont « les principaux instruments de la formation classique ».{paq|p. 295} <span class="sc red">III.</span> L'Église n'a jamais mis de côté l'étude des lettres grecques et latines ; elle en a sauvé les trésors.{paq|p. 296} <span class="sc red">IV.</span> Elle a recueilli Platon et Aristote dans la philosophie chrétienne.{paq|p. 297-298} <span class="sc red">V.</span> Léon XIII demande qu'on garde la philosophie de saint Thomas et les anciennes méthodes littéraires.{paq|p. 298-299} <span class="sc red">VI.</span> Trois systèmes nouveaux prétendent remplacer la méthode antique : les humanités modernes, le système scientifique et le système électif.{paq|p. 299-302} <span class="sc red">VII.</span> L'éducation est une œuvre d'autorité : elle apprend au jeune homme à lutter contre les obstacles.{paq|p. 301} <span class="sc red">VIII.</span> Les langues anciennes forment et instruisent ; le français en est issu.{paq|p. 305-308} <span class="sc red">IX.</span> La culture latine convient au caractère du Canadien français.{paq|p. 308}</p>
+ <p class="note">Mgr Paquet écrit en 1909, avec le vocabulaire et les convictions de son temps, notamment sur l'élite et sur la « race latine ».</p>`},
+vie:{titre:"La vie au collège",lead:"L'ordre de la journée, la piété, les sociétés, les jeux et les congés.",
+ body:`<h2>L'année</h2>
+ <p>L'année scolaire commence d'ordinaire le premier mercredi de septembre et finit dans la dernière dizaine de juin.{s19|Avis} Au collège Bourget, la rentrée se faisait le premier jeudi de septembre et la sortie le premier jeudi de juillet.{b75|Conditions} Au Petit Séminaire de Montréal, vers 1800, les vacances allaient du quinze août au premier octobre, et les élèves les passaient dans leurs familles.{m00|III}</p>
+ <p>On distingue trois sortes d'élèves : les pensionnaires ; les demi-pensionnaires, qui passent au collège toute la journée, de la classe du matin jusqu'au souper ; les externes, qui n'y viennent que pour les classes et les offices.{s19|Conditions pécuniaires} « Pour conserver l'égalité qui doit régner entre tous les élèves d'une même maison », tous portent un habit uniforme.{m00|III}</p>
+ <h2>L'ordre de la journée</h2>
+ <p>Le règlement fixe la suite des exercices : classes, études, prières, récréations, lever et coucher. Hier, aujourd'hui et demain se ressemblent ; « autrement, ce serait l'anarchie, ou en tout cas un temps presque complètement perdu ».{gos|p. 39-40}</p>
+ <p>Voici l'ordre que suivait le Petit Séminaire de Montréal :{m00|II-III}</p>
+ <ul class="plain"><li>les classes se font le matin de huit heures à dix, et le soir de deux heures à quatre ;</li>
+ <li>outre les classes, cinq heures d'étude, en quatre parties, dans une salle commune, en silence, chacun à sa place marquée, sous l'œil d'un maître qui aplanit aux plus jeunes les difficultés trop épineuses ;</li>
+ <li>un quart d'heure de récréation après chaque classe, une heure après le dîner, autant après le souper ;</li>
+ <li>huit heures et demie de sommeil, et neuf heures le lendemain des jours de congé ;</li>
+ <li>chaque semaine d'hiver, un demi-jour de congé et une promenade ; l'été, un jour entier passé à la campagne, dans une maison bâtie sur le penchant de la montagne.</li></ul>
+ <h2>La piété</h2>
+ <p>L'instruction religieuse occupe le premier rang. On enseigne aux plus jeunes la lettre du catéchisme ; on y ajoute ensuite la liturgie et l'Évangile ; les classes supérieures reçoivent un cours de dogme, de morale et d'apologétique, afin de pouvoir rendre raison de leur croyance.{s19|Enseignement religieux} Au Petit Séminaire de Québec, chaque classe avait une heure d'instruction par semaine, et les élèves en faisaient une rédaction dont ils rendaient compte la semaine suivante.{q63|Enseignement religieux}</p>
+ <p>Les élèves forment des congrégations de la Sainte Vierge ; ceux qu'on juge dignes de servir à l'autel entrent dans la congrégation de Saint-Jean-Berchmans ; la conférence de Saint-Vincent-de-Paul les initie à la pratique de la charité envers les pauvres.{s19|Associations pieuses} Chaque année, une retraite est prêchée aux écoliers.{gos|p. 40}</p>
+ <h2>Les lettres hors de la classe</h2>
+ <p>L'Académie a pour but d'exercer à l'art de parler et d'écrire. Chaque classe doit donner sa séance devant les autorités du collège : on y fait la revue des matières du programme, et l'on apprend à vaincre sa timidité.{s19|Académie, séances de classe} Au collège Bourget, les élèves les plus avancés se réunissaient tous les jeudis pour s'exercer à la déclamation et à la discussion ; leurs essais paraissaient dans un petit journal, <i>L'Oiseau-Mouche</i>.{b75|Cercle littéraire}</p>
+ <p>Trois bibliothèques étaient ouvertes toute l'année aux élèves du Petit Séminaire de Québec, l'une pour la philosophie, les deux autres pour les classes de grammaire, d'humanités et de rhétorique.{q63|Bibliothèques}</p>
+ <p>Tous les élèves y recevaient deux leçons de musique vocale par semaine ; le dessin et la musique instrumentale étaient facultatifs.{q63|Dessin et musique} À Rigaud, on enseignait le plain-chant pour les offices, et le chœur des orphéonistes comptait trente voix.{b75|Plain-chant, Musique vocale}</p>
+ <h2>Les jeux et les promenades</h2>
+ <p>Le développement du corps doit s'allier à la formation de l'esprit et du cœur : les maîtres veulent réaliser l'idéal des anciens, <i>mens sana in corpore sano</i>, sans donner dans les excès athlétiques. Des comités élus par les élèves organisent les parties de crosse, de balle-au-camp, de gouret et de ballon.{s19|Exercices physiques}</p>
+ <p>Au Petit Séminaire de Québec, la grande excursion de l'année se faisait au Petit-Cap. En 1867, on partit de Québec à quatre heures du matin sur le vapeur <i>Saint-Georges</i> ; après la messe et le déjeuner, on alla aux chutes, on fit l'ascension du cap Tourmente, on courut et l'on joua jusqu'au soir.{gos|p. 190-191} Philippe Aubert de Gaspé se souvenait des écoliers partis dès l'aurore pour le lac de la montagne, la ligne à la main, et de la grande croix noire au bord de l'eau, où l'on s'agenouillait pour chanter l'<i>O Crux, ave</i>.{gasp|p. 173-174}</p>
+ <p>Les jeux mêmes formaient l'esprit : les pensionnaires de Québec, menés aux séances de la Chambre d'assemblée, tinrent un jour leur propre parlement, où le jeune Papineau, âgé de treize à quatorze ans, parla près d'une demi-heure.{gasp|p. 246-247}</p>
+ <h2>La discipline</h2>
+ <p>L'esprit qui règle les rapports des élèves avec leurs maîtres est « l'esprit des bonnes familles chrétiennes ». Les maîtres unissent la douceur à la fermeté et emploient de préférence la persuasion ; les élèves doivent agir « non par crainte des punitions, mais par esprit de devoir ».{s19|Discipline et esprit du collège}</p>
+ <p>On réussit beaucoup mieux auprès des enfants par la crainte du déshonneur que par la crainte des châtiments ; la louange et le blâme entretiennent l'émulation.{jouv|p. 87} Au Petit Séminaire de Montréal, on donnait chaque semaine les places selon le nombre des fautes, et celui qui avait été le plus souvent le premier remportait le prix d'excellence.{m00|II}</p>
+ <h2>Les examens et les prix</h2>
+ <p>Pour exciter l'émulation, il y avait trois examens généraux, à l'Épiphanie, à Pâques et à la fin de l'année. L'année se terminait par la distribution solennelle des prix. Pour éviter toute partialité, les compositions de prix se faisaient sous les yeux d'un maître étranger à la classe, et les noms restaient cachetés jusqu'à ce que les prix fussent décidés.{m00|II}</p>`},
+fruits:{titre:"Des fruits de l'éducation classique",lead:"Les avantages qu'elle donne, les vertus qu'elle forme et les dispositions qu'elle demande.",
+ body:`<h2>Les avantages</h2>
+ <p><span class="sc red">I. L'élévation de l'esprit.</span> — L'esprit se nourrit des vérités que l'étude lui fournit ; il grandit avec les grands hommes dont il lit les ouvrages, et fait d'heureux efforts pour s'élever avec eux au-dessus de lui-même.{rol1|p. 3-4}</p>
+ <p><span class="sc red">II. La justesse.</span> — L'étude donne à nos pensées et à nos raisonnements de la justesse et de l'exactitude ; elle nous accoutume à mettre de l'ordre dans tout ce que nous avons à dire ou à écrire.{rol1|p. 4}</p>
+ <p><span class="sc red">III. La capacité pour les affaires.</span> — L'utilité de l'étude ne se borne pas à la science ; elle donne aussi de la capacité pour les affaires et pour les emplois.{rol1|p. 4-5} Dans les carrières agricoles, commerciales et industrielles mêmes, une solide instruction générale est un principe de force et un gage de supériorité. Le directeur de l'École polytechnique de Montréal l'attestait des ingénieurs.{paq|p. 304}</p>
+ <p><span class="sc red">IV. L'habitude du travail.</span> — Quand l'étude ne servirait qu'à acquérir l'habitude du travail, « à arrêter et à fixer la légèreté de l'esprit », ce serait déjà un très grand avantage.{rol1|p. 7}</p>
+ <p><span class="sc red">V. La politesse.</span> — On reconnaît l'élève des Pères « à l'urbanité des formes, à l'élégance des manières ».{bell|p. 4} Chateaubriand disait des jésuites que leurs élèves se croyaient avec eux « dans une illustre académie ».{bell|p. 3}</p>
+ <p><span class="sc red">VI. L'indépendance du jugement.</span> — Les jeunes gens apprennent en philosophie à penser par eux-mêmes, « pour ne pas être le jouet de toutes les opinions courantes ».{s19|Cours classique}</p>
+ <h2>Les vertus</h2>
+ <p>Les maîtres « estiment peu les sciences si elles ne conduisent à la vertu ; ils comptent pour rien la plus vaste érudition si elle est sans probité ».{rol1|p. 9} Le collège veut cultiver dans le cœur des enfants « le germe des vertus qui doivent les rendre plus tard de bons chrétiens et de braves citoyens ».{b75|début}</p>
+ <p>Le travail fortifie le caractère en même temps qu'il élève l'esprit. Il laisse dans l'âme de l'enfant appliqué « des impressions profondes d'honneur, de courage, d'humilité, de patience, de loyauté ».{dup|p. 542}</p>
+ <p>Un élève qui ne suit que les cours pour lesquels il a du goût peut apprendre une infinité de belles choses ; « il n'apprendra jamais cette chose grande entre toutes : faire son devoir ».{paq|p. 301}</p>
+ <p>Le succès même doit être porté avec modestie : après avoir reçu ses prix, l'enfant va déposer ses couronnes au pied de l'autel, et tous chantent ensemble le <i>Te Deum</i>.{dup|p. 600}</p>
+ <h2>Les dispositions requises</h2>
+ <p><span class="sc red">L'application.</span> — Le succès dans les études classiques « requiert une application soutenue, jointe à la plus constante assiduité ». On exige des élèves de l'énergie au travail et une grande ponctualité.{s19|Discipline et esprit du collège}</p>
+ <p><span class="sc red">L'effort plutôt que la facilité.</span> — « Les esprits les plus faciles ne sont pas les meilleurs. » Mgr Dupanloup leur préfère les esprits appliqués, comme ces terres fortes qu'il faut labourer profondément, et qui rendent au centuple ce qu'elles ont reçu.{dup|p. 541-542}</p>
+ <p><span class="sc red">La volonté d'apprendre.</span> — Il faut que les enfants veuillent devenir instruits ; on obtient cette volonté par l'honneur et par l'émulation.{jouv|p. 86-87}</p>
+ <p><span class="sc red">Les bonnes mœurs.</span> — « Sans mœurs, il n'est guère possible qu'un jeune homme étudie ; or point de science sans étude. »{m00|III}</p>
+ <p><span class="sc red">La persévérance.</span> — Le travail doit passer de bonne heure à l'état d'habitude, et devenir comme une seconde nature ; autrement, la nature paresseuse reprend le dessus.{dup|p. 540}</p>`},
+pedagogie:{titre:"La méthode d'enseignement",lead:"Comment se fait la classe, d'après le Ratio et l'usage des collèges.",
+ body:`<p>Le <i>Ratio</i> ne se borne pas à fixer les matières ; il règle la manière de faire la classe et la distribution du temps.{rat|Règles des classes inférieures}</p>
+ <p><span class="sc red">La récitation.</span> — Au début de la classe, les élèves récitent de mémoire l'auteur latin et la grammaire à des décurions, choisis parmi eux, qui recueillent aussi les devoirs écrits.{rat|Règles du professeur de la grammaire supérieure, 2}</p>
+ <p><span class="sc red">La prélection.</span> — Le maître explique l'auteur. Il ne parle pas à l'improviste, mais dit ce qu'il a préparé et écrit chez lui ; il a lu d'avance tout le livre ou tout le discours qu'il explique.{rat|Règles communes des classes inférieures, 27} Le P. de Jouvancy en donne des modèles pour la rhétorique et pour les basses classes.{jouv|IIe partie, ch. II, art. 4}</p>
+ <p><span class="sc red">La répétition.</span> — La prélection de la veille est répétée ; les leçons de la semaine sont reprises le samedi.{rat|Règles communes des classes inférieures, 25-26}</p>
+ <p><span class="sc red">La correction.</span> — Au Petit Séminaire de Montréal, chaque devoir était corrigé par le maître dans sa chambre, toutes les fautes marquées à leur place, puis comptées en tête de la copie ; en classe, le maître faisait une correction générale « en rendant raison de tout », et chaque élève corrigeait ensuite sa copie.{m00|II}</p>
+ <p><span class="sc red">L'émulation.</span> — La classe peut se partager en deux camps, dont chacun a ses magistrats, et chaque élève son rival ; les noms des magistratures sont pris de la république grecque ou romaine. Une classe peut aussi être mise aux prises avec la classe voisine.{rat|Règles communes des classes inférieures, 34-35} « Il lui faut un rival qui soit prêt à le reprendre, à le presser, à le combattre. »{jouv|p. 87}</p>
+ <p><span class="sc red">Les exercices publics.</span> — Les élèves qui se sont distingués paraissent dans un exercice public où tous les citoyens sont invités, et répondent sur les matières de l'année. On enhardit ainsi les jeunes gens à parler en public.{m00|II}</p>
+ <h2>La prélection pas à pas</h2>
+ <p>La prélection est la forme propre de l'enseignement des jésuites.{sch|p. 457} Le P. de Jouvancy décrit l'ordre ordinaire de la classe : on récite un passage déjà expliqué, on fait une nouvelle prélection, on corrige les copies et l'on traduit un auteur latin en français ; dans les classes inférieures, on y ajoute la concertation.{jouv|p. 93} L'explication elle-même se divise en cinq ou six parties :{jouv|p. 95}</p>
+ <ol><li>le sujet du passage ;</li><li>l'exposition de chaque pensée, surtout si elle est obscure, concise ou embarrassée ;</li><li>l'érudition : l'histoire, les mœurs des peuples ;</li><li>dans les classes supérieures, ce qui se rapporte à la rhétorique ou à la poétique ;</li><li>la latinité ;</li><li>enfin ce qui est de nature à « former leurs mœurs » et à « réchauffer leur piété ».</li></ol>
+ <p>Le P. de Jouvancy prend pour modèle l'exorde de la seconde <i>Philippique</i> de Cicéron.{jouv|p. 100}</p>
+ <p><span class="sc red">Un enseignement actif.</span> — On se figure volontiers l'élève d'autrefois immobile, à écouter et à réciter. Le P. Schwickerath dit tout le contraire. Le maître montre comment se manient les outils de l'esprit ; puis l'élève doit les prendre en main et les manier lui-même. C'est ainsi seulement, et non à écouter les leçons d'un maître, que l'esprit se forme. Les exercices sont quatre : la prélection, les leçons de mémoire, les compositions, les concertations.{sch|p. 457}</p>`},
+origines:{titre:"Les origines du cours",lead:"Le cours classique du Canada procède du plan d'études de la Compagnie de Jésus. Les noms des classes ont changé ; l'ordre et l'esprit sont demeurés.",
+ body:`<h2>Le plan des jésuites</h2>
+ <p><span class="sc red">1548. Messine.</span> — Le P. Jérôme Nadal, nommé recteur du nouveau collège de Messine, y écrit son traité <i>De studiis Societatis Jesu</i>, le premier plan d'études de la Compagnie que l'on connaisse.{sch|p. 108}</p>
+ <p><span class="sc red">1586. Le premier essai.</span> — Le P. Claude Aquaviva, général de la Compagnie, envoie aux provinces le rapport d'une commission de six pères, et ordonne qu'en chaque province cinq hommes au moins, d'une science et d'une expérience éminentes, l'examinent et renvoient leurs remarques à Rome.{sch|p. 109-110}</p>
+ <p><span class="sc red">1591. Le second essai.</span> — Un nouveau plan, revu par le général et ses assistants, est envoyé aux provinces sous le titre de <i>Ratio atque institutio studiorum</i>.{sch|p. 111}</p>
+ <p><span class="sc red">1599. Le Ratio Studiorum.</span> — Après qu'on eut consulté la théorie et la pratique, le plan définitif paraît à Naples.{sch|p. 111} Il règle les collèges de la Compagnie jusqu'à la suppression de l'ordre, en 1773.{sch|ch. V}</p>
+ <p><span class="sc red">1814 et 1832. Le Ratio revu.</span> — Pie VII rétablit la Compagnie en 1814, avec le pouvoir d'instruire la jeunesse et de diriger des collèges.{sch|p. 190} En 1832 paraît le <i>Ratio</i> revu. Rien n'y est changé dans l'essentiel ; mais l'on doit désormais donner plus de soin à la langue maternelle, et plus de temps aux mathématiques, aux sciences, à l'histoire et à la géographie.{sch|p. 191-192}</p>
+ <h2>Les collèges du pays</h2>
+ <p><span class="sc red">1635. Le collège de Québec.</span> — Un an avant la fondation de l'université Harvard, le collège des jésuites de Québec est légalement constitué.{bell|p. 7-8} En 1666, on y soutient des thèses publiques de philosophie et de physique, où l'intendant lui-même argumente ; en 1668, il compte plus de cent élèves, et les études y sont suivies comme dans les maisons des jésuites de France.{bell|p. 8}</p>
+ <p><span class="sc red">1668. Le Petit Séminaire de Québec.</span> — Fondé par Mgr de Laval, il ouvre ses portes le 9 octobre 1668.{act|p. 225}</p>
+ <p><span class="sc red">1765. Le Séminaire devient collège.</span> — Après la Conquête, le cours classique paraît destiné à une mort prochaine. En prévision de ce malheur, le Séminaire de Québec se transforme en collège et ouvre ses premières classes en 1765 ; les dernières classes des jésuites disparaissent en 1767 ou 1768.{sou|p. 8}</p>
+ <p><span class="sc red">1767. Le collège de Montréal.</span> — Le collège ou Petit Séminaire de Montréal s'ouvre « aux jours les plus difficiles de la colonie ».{act|p. 226}</p>
+ <p><span class="sc red">1835. Les premiers manuels.</span> — M. Jérôme Demers fait imprimer à Québec ses <i>Institutiones philosophicae</i>,{dem|page de titre} et paraît à Montréal un <i>Cours abrégé de rhétorique</i> à l'usage du collège de cette ville.{quib|page de titre}</p>
+ <p><span class="sc red">1848. Le collège Sainte-Marie.</span> — À l'appel de Mgr Bourget, les jésuites, revenus au pays, ouvrent à Montréal le collège Sainte-Marie, le 20 septembre 1848. Il compte treize élèves le premier jour, cinquante-six à la fin de l'année.{bell|p. 12}</p>
+ <h2>L'université et le baccalauréat</h2>
+ <p><span class="sc red">1852. L'Université Laval.</span> — Le Séminaire de Québec fonde l'Université Laval, dont la charte royale est signée le 8 décembre 1852.{lav|notice historique} Les collèges qui s'y affilient doivent mettre leurs élèves en état de subir les épreuves du baccalauréat : l'examen des lettres après la rhétorique, l'examen des sciences et de la philosophie après les deux années de philosophie.{lav|Collèges affiliés}</p>
+ <p><span class="sc red">1889. Sainte-Marie.</span> — Par un privilège de Léon XIII, les élèves diplômés du collège Sainte-Marie reçoivent le droit au titre de bachelier.{s19|début}</p>
+ <p><span class="sc red">1891 et 1906. Les congrès.</span> — En 1891, les maisons d'enseignement secondaire réunies à Québec partagent les matières du baccalauréat en matières collégiales et universitaires. Au congrès de 1906, les supérieurs décident d'inscrire au programme du baccalauréat l'enseignement religieux et l'histoire de la littérature canadienne.{act|p. 5-7}</p>
+ <p><span class="sc red">1967. La fin du cours.</span> — La loi qui crée les collèges d'enseignement général et professionnel ouvre les cégeps, qui prennent la place du cours classique.{loi|}</p>
+ <h2>Concordance des classes</h2>
+ <p>Le <i>Ratio</i> compte cinq classes de lettres. Son cours de philosophie, donné en entier, comprend trois années : la logique ; la physique et l'astronomie ; la métaphysique, la psychologie et la morale.{sch|p. 131} Le cours canadien compte six classes de lettres et deux années de philosophie.{s19|Matière de l'enseignement} La concordance qui suit est établie d'après le contenu des programmes ; elle n'est qu'approchée.</p>
+ @@CONC@@`}
+
+,auteurs:{titre:"Les grands auteurs",lead:"Comment on lisait Homère et Virgile, Cicéron et Démosthène, Fénelon et Bossuet. On les lisait pour le goût, pour l'éloquence et pour les mœurs, et toujours avec discernement.",
+ body:`<h2>Homère et Virgile</h2>
+ <p>« Il y a peu d'auteurs dans l'antiquité profane dont l'étude puisse être plus utile aux jeunes gens que celle d'Homère. » On en tire un double profit, dit Rollin : la poésie d'Homère forme le goût, et l'on y apprend les coutumes, les mœurs et la religion des anciens.{rol1|p. 301} Au Petit Séminaire de Québec, on lisait l'<i>Iliade</i> en rhétorique en 1839 ;{q39|Rhétorique} en 1863, Homère paraît en seconde et en rhétorique ;{q63|Seconde, Rhétorique} au collège Sainte-Marie, en 1919, on le lit en Belles-Lettres.{s19|Matière de l'enseignement}</p>
+ <p><span class="sc red">Juger sans trancher.</span> — Rollin ne fait pas lire Homère comme une idole. Il veut d'abord que l'élève se garde de « prononcer d'un ton de maître » sur des ouvrages que les siècles ont jugés.{rol1|p. 302} Il faut convenir de bonne foi qu'il se rencontre dans Homère des endroits faibles et des harangues trop longues.{rol1|p. 304} Mais bien des défauts qu'on lui prête viennent de ses traducteurs, ou de notre prévention pour les usages de notre siècle.{rol1|p. 305} En classe, où le temps manque, on n'en explique que des endroits choisis.{rol1|p. 309}</p>
+ <p><span class="sc red">Homère et Virgile.</span> — Sur la préférence, il est plus sage de garder « une espèce de neutralité ».{rol1|p. 307} Quintilien reconnaît dans Homère plus de génie et de naturel, dans Virgile plus d'art et d'étude. L'exercice le plus fécond est de comparer les beaux endroits de Virgile avec ceux d'Homère, d'après lesquels ils sont copiés.{rol1|p. 308}</p>
+ <p><span class="sc red">Les dieux d'Homère.</span> — Le maître chrétien ne cache pas la difficulté. Les dieux d'Homère se querellent, mentent et se livrent aux vices des hommes ; rien ne montre mieux « de quels égarements l'esprit humain est capable » lorsqu'il s'est éloigné de la véritable religion.{rol1|p. 348} Cicéron déjà reprochait à Homère d'avoir donné aux dieux les défauts des hommes, au lieu de donner aux hommes les vertus des dieux.{rol1|p. 243} Homère, du reste, n'avait pas inventé ces fables : il peignait les dieux tels que son temps les croyait.{rol1|p. 244} Lu de la sorte, le poème devient une leçon : il fait sentir, par contraste, le prix de la révélation.</p>
+ <h2>Cicéron et Démosthène</h2>
+ <p>Cicéron est l'auteur de toutes les classes. Au collège Sainte-Marie, on le lit dès les Éléments latins et jusqu'en rhétorique ;{s19|Matière de l'enseignement} au collège Bourget, à Rigaud, on finit par le <i>Pro Milone</i>.{b75|Cours classique, 4e année} Démosthène l'accompagne en rhétorique.{q63|Rhétorique}{s19|Matière de l'enseignement}</p>
+ <p>Rollin rapproche les deux orateurs en rassemblant le jugement des maîtres. Selon Quintilien, l'un est plus précis, l'autre plus abondant : « Il n'y a rien à retrancher à l'un, rien à ajouter à l'autre. »{rol2|p. 28} Le nom de Cicéron, dit-il encore, est moins le nom d'un homme « que celui de l'éloquence même ».{rol2|p. 29} Pour le P. Rapin, Démosthène est plus pressant, Cicéron plus touchant : le Grec frappe l'esprit, le Romain va au cœur.{rol2|p. 30}</p>
+ <p class="def">« Je ne crains pas de dire que Démosthène me paraît supérieur à Cicéron. […] L'art y est merveilleux, mais on l'entrevoit. […] Démosthène paraît sortir de soi, et ne voir que la patrie. » — Fénelon.{rol2|p. 31}</p>
+ <p>Rollin trouve ce sentiment fondé dans le bon sens. Il conseille pourtant aux jeunes gens de prendre pour modèle « le fonds solide de Démosthène, orné et embelli par les grâces de Cicéron ».{rol2|p. 31-32} La leçon dépasse l'éloquence : l'orateur le plus grand est celui qui s'oublie pour sa cause.</p>
+ <h2>Fénelon et Bossuet</h2>
+ <p>Les deux évêques du Grand Siècle sont à la fois des auteurs qu'on explique et des maîtres dont on suit le jugement. Au Petit Séminaire de Québec, en 1863, les fables de Fénelon servent aux premières classes ; en rhétorique, on étudie les oraisons funèbres de Bossuet, la <i>Lettre à l'Académie française</i> et les <i>Dialogues sur l'éloquence</i> de Fénelon.{q63|Classe préparatoire, Rhétorique} À Sainte-Marie, en 1919, les <i>Oraisons funèbres</i> sont encore au programme de rhétorique.{s19|Matière de l'enseignement} À Rigaud, en philosophie, on revoit l'histoire universelle d'après Bossuet.{b75|Cours classique, 6e année}</p>
+ <p>Mgr Dupanloup tient Fénelon pour un oracle « dans la grande science de l'éducation ».{dup|p. 3} Il en cite la règle de l'historien : « Le bon historien n'est d'aucun temps ni d'aucun pays ; quoiqu'il aime sa patrie, il ne la flatte jamais en rien. »{dup|p. 52} Il veut qu'on nourrisse les élèves de Bossuet et de Fénelon, afin de rendre leur langue et leur esprit classiques.{dup|p. 264} « Qui donc a jamais remarqué que la lecture du Traité de l'Existence de Dieu, par Fénelon, et de la Connaissance de Dieu et de soi-même, par Bossuet, ait été funeste à la jeunesse ? »{dup|p. 313}</p>`},
+manuels:{titre:"Les manuels",lead:"Les manuels changent d'une maison et d'une génération à l'autre ; les auteurs anciens demeurent.",
+ body:`<p>On compare ici trois programmes complets : celui du Petit Séminaire de Québec en 1863,{q63|passim} celui du collège Bourget, à Rigaud, en 1875,{b75|Cours classique} et celui du collège Sainte-Marie de Montréal en 1919.{s19|Matière de l'enseignement} Un tiret veut dire que le programme ne nomme pas de manuel, non que la matière manquait.</p>
+ <div class="scroll"><table class="rtab" style="min-width:620px"><thead><tr><th>Matière</th><th>Québec, 1863</th><th>Rigaud, 1875</th><th>Sainte-Marie, 1919</th></tr></thead><tbody>
+ <tr><th scope="row">Grammaire latine</th><td>Lhomond, avec les notes de Villemeureux</td><td>Lhomond</td><td>Ragon</td></tr>
+ <tr><th scope="row">Grammaire grecque</th><td class="m">—</td><td>Cognet ; <i>Enchiridion</i></td><td>Ragon</td></tr>
+ <tr><th scope="row">Grammaire française</th><td>Lhomond, puis Chapsal</td><td class="m">—</td><td>Frères de l'Instruction chrétienne</td></tr>
+ <tr><th scope="row">Style, poétique, rhétorique</th><td>Lefranc</td><td>Drioux ; Verniolles</td><td>Le P. Mestre</td></tr>
+ <tr><th scope="row">Prosodie latine</th><td class="m">—</td><td>Versification de Montréal</td><td>Lejard</td></tr>
+ <tr><th scope="row">Histoire</th><td>Moeller ou Drioux</td><td>Drioux</td><td>Gagnol</td></tr>
+ <tr><th scope="row">Philosophie</th><td class="m">—</td><td>Jouin</td><td>Le P. Jouin</td></tr>
+ <tr><th scope="row">Religion</th><td class="m">—</td><td>Gaume</td><td>Randanne ; Dutilhet ; le P. Devivier</td></tr>
+ <tr><th scope="row">Anglais</th><td class="m">—</td><td>Sadlier</td><td>Leclair et Sévrette</td></tr>
+ </tbody></table></div>
+ <h2>Ce que montre le tableau</h2>
+ <p><span class="sc red">I. Les auteurs demeurent.</span> — En 1863 comme en 1919, on lit Cicéron, Virgile, Horace, Homère et les Pères grecs ; seuls les manuels ont changé.{q63|Seconde, Rhétorique}{s19|Matière de l'enseignement}</p>
+ <p><span class="sc red">II. Le cours s'enracine au pays.</span> — À Rigaud, on étudie dès la deuxième année la constitution de la Puissance du Canada ;{b75|Cours classique, 2e année} à Sainte-Marie, l'histoire du Canada dès les Éléments latins.{s19|Matière de l'enseignement}</p>
+ <p><span class="sc red">III. Les manuels ne valent que par le maître.</span> — L'abbé Gosselin se souvient du catéchisme de Gaume, « une mine qu'il suffisait de savoir exploiter pour intéresser » ; avec un maître sans entrain, pourtant, « les élèves s'ennuyaient à mourir ».{gos|p. 143} Au congrès de 1914, les maîtres débattent librement des manuels de religion : on reproche à celui de Mgr Cauly de faire une part très large aux auteurs anticatholiques, à celui du P. Devivier d'être long, difficile et sans ordre.{act|p. 55}</p>`}
+,critiques:{titre:"Le cours classique devant ses critiques",lead:"Le cours classique a eu ses critiques, au dedans comme au dehors, bien avant le rapport Parent. On rapporte ici leurs reproches dans leurs propres mots, ce qu'ils ont de juste, et ce qu'on peut y répondre.",
+ body:`<p class="def">Cette page fait exception à la règle du site : elle cite aussi un document postérieur à 1960, le rapport Parent, pour le discuter. Chaque reproche est donné tel que son auteur l'écrit ; la part de vérité est reconnue ; la réponse s'appuie sur les sources d'époque, et le raisonnement est donné pour ce qu'il est.</p>
+ <h2>Les critiques d'avant 1960</h2>
+ <p><span class="sc red">I. Trop d'auteurs païens (1866).</span> — La critique la plus vive est d'abord venue de prêtres. Dans la querelle des classiques, l'auteur de <i>La Méthode chrétienne</i> reproche aux collèges de condamner la jeunesse, « pendant 7 années entières », à se nourrir exclusivement d'auteurs païens, et d'appeler « barbarismes » le latin des Pères et de l'Écriture.{rec|p. 6} — <i>Ce qu'il a de juste :</i> les auteurs profanes tenaient bien la plus grande place, et Rollin lui-même reconnaît que les fables d'Homère ont paré des vices.{rol1|p. 243} — <i>Ce qu'on peut répondre :</i> consulté par l'évêque de Québec, le Saint-Office répond en 1867 qu'il n'y a pas lieu d'écarter ces livres ; apprendre l'éloquence tant chez les Pères que chez les païens les plus célèbres, purgés de toute souillure, est « non-seulement toléré par l'Église, mais entièrement permis ».{rec|p. 21} Les programmes, du reste, faisaient lire les Pères : les Pères grecs à Québec,{q63|Seconde, Rhétorique} les saints Pères en chaque année à Rigaud.{b75|Cours classique}</p>
+ <p><span class="sc red">II. Ignorance des sciences et des langues (1868).</span> — Arthur Buies, le pamphlétaire libéral, met au défi qu'on lui montre un jeune homme sortant des collèges qui sache « tant soit peu d'histoire, de géographie, de géologie, de mathématiques, de chimie, d'anglais » ; il demande même « où est le collégien qui sait le français ».{bui|p. 9-10} Pendant cinq mois au journal <i>Le Pays</i>, dit-il, il n'a pu trouver un seul ancien collégien capable de traduire décemment un document anglais.{bui|p. 82} On passerait au collège « les deux-tiers de la vie en prières, l'autre tiers à apprendre les racines grecques ».{bui|p. 138} — <i>Ce qu'il a de juste :</i> le reproche du côté des sciences reviendra chez des hommes bien moins hostiles, Bouchette en 1906 et le rapport Parent en 1964 ; il ne faut donc pas l'écarter comme une simple injure. — <i>Ce qu'on peut répondre :</i> Buies écrit en polémiste, et son « deux-tiers de la vie en prières » est une caricature. Les programmes du temps enseignaient la physique, l'astronomie et la chimie.{b75|Cours classique}{q39|Philosophie} Mais un programme écrit ne prouve pas ce que l'élève savait vraiment ; sur ce point, on manque de témoins impartiaux, et il faut le dire.</p>
+ <p><span class="sc red">III. Le pédantisme des jeunes diplômés (1866).</span> — Un ancien élève, Philippe Aubert de Gaspé, écrit dans ses <i>Mémoires</i> : le jeune homme qui sort de nos collèges « se croit ordinairement un grand sire, et n'est presque toujours, sauf respect, qu'un orgueilleux pédant ».{gasp|p. 301} — <i>Ce qu'on peut répondre :</i> les maîtres connaissaient ce défaut et le combattaient ; Rollin veut que les jeunes gens se gardent de « prononcer d'un ton de maître ».{rol1|p. 302} Le vice est celui de l'âge, non de la doctrine ; mais Gaspé dit que les collèges ne l'ont pas toujours corrigé.</p>
+ <p><span class="sc red">IV. Un enseignement trop peu pratique (1906).</span> — Errol Bouchette, qui veut l'essor économique des Canadiens français, l'écrit sans détour : « Que les collèges classiques manquent de certains éléments pratiques qu'il serait facile de leur donner, nul ne le conteste. »{bou|p. 77} Il admet que la critique sévère des collèges classiques « n'est pas dépourvue de vérité ».{bou|p. 155} — <i>Ce qu'il en conclut :</i> le même Bouchette ajoute qu'ils ont formé « des hommes supérieurs », et que les détruire « ce serait enlever au Canada-français son principal élément de supériorité ».{bou|p. 77} Il demande une réforme, non une abolition : laisser subsister l'institution ancienne, et « humaniser la science » en l'enseignant avec la même méthode philosophique que les lettres.{bou|p. 156}</p>
+ <h2>Le rapport Parent (1964)</h2>
+ <p>Le rapport de la commission présidée par Mgr Alphonse-Marie Parent est le plus grave des jugements portés sur le cours. Voici ses six principaux reproches.</p>
+ <h2>« Un moule unique »</h2>
+ <p><span class="sc red">Le reproche.</span> — « Le moule unique des études classiques traditionnelles serait désormais insuffisant. »{par|§ 44} Maintenant que chacun doit aller à l'école jusqu'à quinze ans, le cours classique « ne peut plus être la seule forme d'enseignement secondaire ».{par|§ 75}</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Le cours classique s'adressait à une minorité.{par|§ 261} Une école ouverte à tous ne pouvait se réduire à lui.</p>
+ <p><span class="sc red">Ce qu'on peut répondre.</span> — Le cours ne prétendait pas être l'école de tous. Il voulait, avant de faire des médecins ou des négociants, « former des hommes ».{paq|p. 303-304} Or le rapport lui-même demande à l'éducateur de chercher un humanisme moderne « sans négliger de puiser dans la tradition »,{par|§ 2} et veut que chacun puisse s'épanouir dans « l'humanisme complet ».{par|§ 259} La vraie question n'était donc pas d'abolir la formation générale, mais de l'étendre à un plus grand nombre.</p>
+ <h2>« Une formation trop exclusivement générale »</h2>
+ <p><span class="sc red">Le reproche.</span> — L'ancien cours offrait à une minorité « une longue formation trop exclusivement générale ».{par|§ 261} En sciences et en sciences humaines, le bachelier « retardait de deux ans » sur le finissant du <i>high school</i>.{par|§ 33}</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Le retard est un fait. Le futur chimiste ou économiste commençait sa spécialité plus tard que son voisin de langue anglaise.</p>
+ <p><span class="sc red">Ce qu'on peut répondre.</span> — Ce retard était voulu. Le système des jésuites visait d'abord l'exercice général de l'esprit ;{sch|p. 456} « l'enseignement professionnel est une chose et l'enseignement secondaire en est une autre ».{paq|p. 303} Le rapport reconnaît d'ailleurs que les collèges classiques avaient déjà commencé à diversifier leur enseignement par des options, « dans leur volonté de s'adapter aux nécessités contemporaines ».{par|§ 74}</p>
+ <h2>« L'homme de la Renaissance »</h2>
+ <p><span class="sc red">Le reproche.</span> — L'homme de la Renaissance, « connaissant tous les Grecs et les Latins, connaissant peu l'univers des sciences », pouvait se croire universel ; on ne le peut plus aujourd'hui.{par|§ 77}</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Nul ne peut plus tout savoir, et un collège ne peut tout enseigner.</p>
+ <p><span class="sc red">Ce qu'on peut répondre.</span> — Le cours classique du pays n'enfermait pas l'élève chez les Grecs et les Latins : à Sainte-Marie, il comprenait l'histoire, la géographie, les mathématiques, l'anglais, et deux années de philosophie et de sciences.{s19|Cours classique} Dès 1832, le <i>Ratio</i> revu donnait plus de temps aux mathématiques et aux sciences.{sch|p. 191-192} Quant à la prétention, Rollin apprenait au contraire à l'élève à ne pas « prononcer d'un ton de maître ».{rol1|p. 302} Le rapport lui-même conclut que le secondaire, « tout comme autrefois », enseignera « un certain ensemble assez complet de connaissances ».{par|§ 77}</p>
+ <h2>Le prestige des humanités</h2>
+ <p><span class="sc red">Le reproche.</span> — L'opinion publique « donne tout le prestige aux humanités » et regarde le cours technique comme un pis-aller ; bien des parents rougiraient de voir leur enfant s'y engager.{par|§ 12}</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Ce préjugé était réel, et il a nui à bien des enfants.</p>
+ <p><span class="sc red">Ce qu'on peut répondre.</span> — Le rapport attribue ce préjugé au « jeu de l'opinion publique », non à l'enseignement des collèges.{par|§ 12} Les maîtres eux-mêmes ne promettaient pas un rang. Ils voulaient former « des jeunes gens d'étude, de piété, de devoir et d'initiative ».{s19|début} En 1914, ils déploraient que tant de jeunes gens préfèrent « des situations de tout repos » à l'effort intellectuel.{act|p. 165}</p>
+ <h2>Des collèges trop nombreux et trop petits</h2>
+ <p><span class="sc red">Le reproche.</span> — Une centaine de collèges classiques donnent l'enseignement « collégial » ; cette dispersion est un « gaspillage d'énergies et de ressources ».{par|§ 260}</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Un petit collège pouvait difficilement réunir les professeurs, les bibliothèques et les laboratoires nécessaires. Les autorités des collèges le reconnaissaient elles-mêmes.{par|§ 266}</p>
+ <p><span class="sc red">Ce qu'on peut répondre.</span> — C'est un reproche de moyens, non de principe. Le rapport convient d'ailleurs que beaucoup de collèges « ont heureusement répondu » au besoin des familles des campagnes et des petites villes.{par|§ 260}</p>
+ <h2>L'abandon des études</h2>
+ <p><span class="sc red">Le reproche.</span> — Dans les collèges classiques affiliés à l'Université de Montréal, environ 25 % des élèves abandonnent pendant les quatre années « collégiales », malgré la sélection faite auparavant.{par|§ 352}</p>
+ <p><span class="sc red">Ce qu'il a de juste.</span> — Un élève sur quatre n'achevait pas son cours.</p>
+ <p><span class="sc red">Ce qu'on peut répondre.</span> — Le même paragraphe donne les termes de comparaison : 14 % en Grande-Bretagne, et jusqu'à 40 et même 50 % en France et aux États-Unis, dans l'enseignement supérieur.{par|§ 352} Le chiffre des collèges n'a donc rien d'exceptionnel.</p>
+ <h2>Ce qui ressort de cet examen</h2>
+ <p>Les critiques se rangent en deux familles. Les unes visent le principe : trop de païens pour les uns, trop de lettres et pas assez de science pour les autres. Les autres visent l'exécution : des maîtres ou des manuels médiocres, des collèges trop petits, des diplômés pédants. Sur le principe, l'Église a tranché en faveur des auteurs anciens, et même Bouchette et le rapport Parent, dans les passages relevés ici, ne demandent pas qu'on abolisse les humanités : ils refusent qu'elles soient la seule voie, et veulent y joindre la science. Sur l'exécution, les reproches étaient souvent fondés. Les maîtres eux-mêmes, au congrès de 1914, parlaient déjà ouvertement des faiblesses de leurs maisons.{act|p. 21, 55, 165} Ce que le cours classique enseignait de meilleur, la lecture des grands auteurs, la prélection, l'effort, la formation de l'homme avant celle du spécialiste, n'est pas, dans ces passages, ce que le rapport lui reproche.</p>`}
+};
+
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=i=>document.getElementById(i);
+const R=["I","II","III","IV","V","VI","VII","VIII"];
+const lvById=Object.fromEntries(LV.map(l=>[l.id,l]));
+const SUBJ={latin:"Latin",grec:"Grec",francais:"Français",histoire:"Histoire",philo:"Philosophie"};
+const SUBMATCH={latin:["latin"],grec:["grec"],francais:["francais"],histoire:["histoire"],philo:["philo"]};
+/* ouvrages ajoutés au catalogue : les programmes et prospectus cités */
+[
+ {id:"s19",t:"Prospectus du Collège Sainte-Marie",a:"Collège Sainte-Marie",y:1919,ty:"officiel",m:["histoire"],lv:[],p:"Montréal",u:SRC.s19.u,d:"Le but du collège, l'enseignement, les associations, les jeux, la discipline, et la matière de l'enseignement de chaque classe, des Éléments latins à la Philosophie."},
+ {id:"q63",t:"Programme des études du Petit Séminaire de Québec",a:"Petit Séminaire de Québec",y:1863,ty:"officiel",m:["latin","grec","francais","histoire","philo"],lv:[],p:"Québec, A. Côté",u:SRC.q63.u,d:"Le programme de chaque classe, de la septième à la philosophie, avec les auteurs à traduire."},
+ {id:"q39",t:"Programme abrégé du cours d'études du Petit Séminaire de Québec, 1838-1839",a:"Petit Séminaire de Québec",y:1839,ty:"officiel",m:["latin","grec","histoire","philo"],lv:[],p:"Québec",u:SRC.q39.u,d:"Le programme d'une année, classe par classe, avec les sciences de la philosophie."},
+ {id:"m00",t:"Prospectus de l'éducation que reçoivent les jeunes gens au Petit Séminaire de Montréal",a:"Petit Séminaire de Montréal",y:1800,ty:"officiel",m:["latin","philo","histoire"],lv:[],p:"Montréal, vers 1800",u:SRC.m00.u,d:"Les classes, l'ordre de la journée, les examens, les prix, la discipline et le régime du pensionnat."},
+ {id:"b75",t:"Collège Bourget à Rigaud : prospectus",a:"Clercs de Saint-Viateur",y:1875,ty:"officiel",m:["latin","grec","francais","histoire","philo"],lv:[],p:"Rigaud",u:SRC.b75.u,d:"Le cours commercial et le cours classique en six années, le cercle littéraire et la musique."},
+ {id:"gos",t:"Les étapes d'une classe au Petit Séminaire de Québec, 1859-1868",a:"L'abbé David Gosselin",y:1908,ty:"temoin",m:["histoire"],lv:[],p:"Québec, H. Chassé",u:SRC.gos.u,d:"La chronique d'une classe, de la septième à la philosophie : les maîtres, les fêtes, les retraites et les excursions."},
+ {id:"bell",t:"L'enseignement des Jésuites au Canada : le Collège Sainte-Marie de Montréal",a:"Revue canadienne",y:1891,ty:"temoin",m:["histoire"],lv:[],p:"Montréal",u:SRC.bell.u,d:"Histoire du collège de Québec et du collège Sainte-Marie, et éloge de la méthode des jésuites."},
+ {id:"rol2",t:"Traité des études, tome II",a:"Charles Rollin",y:1881,ty:"doctrine",m:["histoire"],lv:[],p:"Paris, Didot",u:SRC.rol2.u,d:"De la rhétorique et de l'histoire."},
+ {id:"rol3",t:"Traité des études, tome III",a:"Charles Rollin",y:1881,ty:"doctrine",m:["philo"],lv:[],p:"Paris, Didot",u:SRC.rol3.u,d:"De la philosophie et du gouvernement intérieur des classes."}
+].forEach(b=>{b.lg="fr";B.push(b)});
+const bById=Object.fromEntries(B.map(b=>[b.id,b]));
+LV.forEach(l=>{if(CLSX[l.id])l.rl=CLSX[l.id].ratio});
+const plate=k=>{k=IK(k);const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${esc(m.t)}, par ${esc(m.a)}, ${esc(m.d)}.</figcaption>`:""};
+document.querySelectorAll("[data-plate]").forEach(f=>f.innerHTML=plate(f.dataset.plate));
+$("nbook").textContent=B.length+" ouvrages";
+
+
+$("nbook").textContent=B.length+" ouvrages";
+
+/* notes */
+function Notes(){const list=[],map={};return{
+ put(html){return html.replace(/\{(\w+)\|([^}]*)\}/g,(m,k,loc)=>{const key=k+"|"+loc;let n=map[key];if(!n){list.push([k,loc]);n=map[key]=list.length}return `<sup class="fn"><a href="${location.hash||"#"}" data-to="n-${n}" id="r-${n}">${n}</a></sup>`})},
+ html(){return list.length?`<h2 id="m-notes">Notes et sources</h2><ol class="notes">${list.map(([k,loc],i)=>`<li id="n-${i+1}">${SRC[k].u?`<a href="${esc(SRC[k].u)}" rel="noopener"><i>${esc(SRC[k].t)}</i></a>`:`<i>${esc(SRC[k].t)}</i>`}${loc?", "+esc(loc):""}.</li>`).join("")}</ol>`:""}}}
+
+/* table des matières */
+const CPAGES=[["but","Du but des études","Ce que le collège se propose"],["programme","Le programme des huit classes","D'après le collège Sainte-Marie et le Petit Séminaire de Québec"],["vie","La vie au collège","L'année, la journée, la piété, les sociétés, les jeux"],["fruits","Des fruits de l'éducation classique","Les avantages, les vertus, les dispositions requises"],["pedagogie","La méthode d'enseignement","Prélection, répétition, correction, émulation"],["auteurs","Les grands auteurs","Homère et Virgile, Cicéron et Démosthène, Fénelon et Bossuet"],["manuels","Les manuels","Québec 1863, Rigaud 1875, Sainte-Marie 1919"],["critiques","Le cours classique devant ses critiques","Le rapport Parent, ses reproches et ce qu'on peut y répondre"],["origines","Les origines du cours","De Rome à Québec"]];
+const tocM=()=>{
+ $("tocM").innerHTML=Object.entries(SUBJ).map(([k,v],i)=>`<li><a href="#${k}"><b>${R[i]}. ${v}</b></a><span class="dots"></span><span class="pg">programme</span><span class="sub">${esc(MATX[k].lead.split(/[.:;]/)[0])}</span></li>`).join("")};
+tocM();
+$("tocC").innerHTML=$("tocC2").innerHTML=CPAGES.map(([h,t,s],i)=>`<li><a href="#${h}"><b>${R[i]}. ${t}</b></a><span class="dots"></span><span class="pg">${R[i]}</span><span class="sub">${s}</span></li>`).join("");
+$("clsList").innerHTML=LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l.n)}</b></a><span class="dots"></span><span class="pg"><i>${esc(l.rl)}</i></span></li>`).join("");
+
+/* concordance des classes */
+const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","— (art métrique)"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Cursus philosophicus"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Cursus philosophicus"]};
+const concTable=()=>`<div class="scroll"><table class="rtab" style="min-width:560px"><thead><tr><th>Collège Sainte-Marie, 1919</th><th>Petit Séminaire de Québec, 1863</th><th>Petit Séminaire de Montréal, vers 1800</th><th><i>Ratio</i></th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th><td>${CONC[l.id][0]}</td><td>${CONC[l.id][1]}</td><td><i>${CONC[l.id][2]}</i></td></tr>`).join("")}</tbody></table></div>`;
+$("credits").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${esc(m.t)}, par ${esc(m.a)}, ${esc(m.d)}. ${esc(m.l)}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
+
+
+
+/* programme */
+const S19={elements:{latin:"Grammaire latine (Ragon) ; Épitome ; Cicéron",grec:"—",francais:"Grammaire ; explication des auteurs ; La Fontaine",histoire:"Histoire sainte ; histoire du Canada ; géographie",autres:"Grand catéchisme ; arithmétique ; anglais"},
+ syntaxe:{latin:"Grammaire ; Cicéron, Phèdre, Cornélius Népos",grec:"Grammaire grecque (Ragon) ; Ésope",francais:"Grammaire ; explication des auteurs ; La Fontaine",histoire:"Histoire de l'Antiquité (Gagnol) ; géographie",autres:"Grand catéchisme ; arithmétique ; anglais"},
+ methode:{latin:"Grammaire ; Cicéron, Ovide, César",grec:"Évangile selon saint Luc ; Lucien",francais:"Grammaire ; modèles français ; La Fontaine",histoire:"Histoire du moyen âge ; géographie",autres:"Catéchisme liturgique ; algèbre ; anglais"},
+ versification:{latin:"Prosodie (Lejard) ; Cicéron, Virgile, Salluste",grec:"Pères grecs ; Xénophon",francais:"Préceptes de littérature (Mestre) ; modèles",histoire:"Histoire moderne ; géographie",autres:"Apologétique ; algèbre ; comptabilité ; anglais"},
+ "belles-lettres":{latin:"Cicéron, Tite-Live, Horace, Virgile",grec:"Pères grecs ; Plutarque ; Homère",francais:"Préceptes de littérature ; analyse des auteurs",histoire:"Histoire contemporaine",autres:"Apologétique ; géométrie ; anglais"},
+ rhetorique:{latin:"Cicéron, Tacite, Horace",grec:"Démosthène ; Sophocle",francais:"Préceptes de rhétorique ; Bossuet",histoire:"Histoire du Canada",autres:"Apologétique ; géométrie ; anglais"},
+ philo1:{latin:"—",grec:"—",francais:"—",histoire:"—",autres:"Logique et métaphysique (Jouin) ; apologétique ; algèbre, trigonométrie ; chimie ; histoire naturelle"},
+ philo2:{latin:"—",grec:"—",francais:"—",histoire:"—",autres:"Théodicée et morale (Jouin) ; apologétique ; mécanique, physique, cosmographie"}};
+function renderProg(){const N=Notes();
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a></div><div class="kick">II</div><h1>Le programme des huit classes</h1><p class="lead">Ce que l'on étudie dans chaque classe, d'après le programme du collège Sainte-Marie de Montréal.</p>`;
+ h+=N.put(`<p>Le cours d'études, tout en restant vraiment classique, est adapté aux exigences du pays : outre les lettres latines, grecques et françaises, il comprend l'histoire, la géographie, les mathématiques et l'anglais. Après la rhétorique suivent deux années consacrées à la philosophie, aux mathématiques et aux sciences naturelles.{s19|Cours classique} Le tableau suivant donne la matière de l'enseignement de chaque classe.{s19|Matière de l'enseignement}</p>`);
+ h+=`<div class="scroll"><table class="rtab" style="min-width:820px"><thead><tr><th>Classe</th><th>Latin</th><th>Grec</th><th>Français</th><th>Histoire</th><th>Philosophie, religion, sciences, anglais</th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th>${["latin","grec","francais","histoire","autres"].map(k=>{const v=S19[l.id][k];return v==="—"?'<td class="m">—</td>':`<td>${esc(v)}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
+ h+=`<h2>Concordance des classes</h2>`+N.put(`<p>Les noms des classes ont changé avec le temps. Le Petit Séminaire de Québec les comptait encore à la française, de la septième à la rhétorique, et partageait en deux années ce que d'autres maisons nommaient les belles-lettres ;{q63|passim} le Petit Séminaire de Montréal commençait en sixième.{m00|II} Le <i>Ratio</i> ne compte que cinq classes de lettres, suivies du cours de philosophie.{rat|Règles des professeurs} La concordance qui suit est établie d'après le contenu des programmes ; elle n'est qu'approchée.</p>`)+concTable();
+ h+=`<p class="small center">Les programmes de chaque matière, avec ceux de 1800, de 1839 et de 1863, se trouvent dans les pages des matières : <a href="#latin">latin</a>, <a href="#grec">grec</a>, <a href="#francais">français</a>, <a href="#histoire">histoire</a>, <a href="#philo">philosophie</a>.</p>`;
+ h+=N.html()+`<div class="pager"><a href="#but">← Du but des études</a><a href="#vie">La vie au collège →</a></div>`;
+ $("progpage").innerHTML=h}
+
+/* bibliothèque */
+const bookRow=b=>`<div class="book" id="b-${b.id}"><div class="h"><span class="y">${b.y}</span><span><a class="ti" href="${esc(b.u)}" rel="noopener">${esc(b.t)}</a></span></div><div class="by">${esc(b.a)}${b.p?", "+esc(b.p):""}${b.w?` · <span class="red">${esc(b.w)}</span>`:""}</div>${b.c?`<div class="ct">${esc(b.c)}</div>`:""}<p>${esc(b.d)}</p></div>`;
+const opt=(s,o)=>s.insertAdjacentHTML("beforeend",o.map(([v,t])=>`<option value="${esc(v)}">${esc(t)}</option>`).join(""));
+opt($("ft"),Object.entries(TY));opt($("fm"),Object.entries(MT));opt($("fl"),LV.map(l=>[l.id,l.n]));
+const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const F=["fq","ft","fm","fl"];
+function renderBooks(){const q=norm($("fq").value.trim()),t=$("ft").value,m=$("fm").value,l=$("fl").value;
+ const r=B.filter(b=>(!t||b.ty===t)&&(!m||b.m.includes(m))&&(!l||b.lv.includes(l))&&(!q||norm([b.t,b.a,b.d,b.p,b.c].join(" ")).includes(q))).sort((a,b)=>a.y-b.y);
+ $("cnt").textContent=r.length+(r.length>1?" ouvrages":" ouvrage");$("books").innerHTML=r.map(bookRow).join("")||'<p class="center muted">Aucun ouvrage ne répond à ces critères.</p>'}
+F.forEach(i=>$(i).addEventListener("input",renderBooks));renderBooks();
+$("genea").innerHTML=GEN.map(g=>`<h3>${esc(g.h)}</h3><ul class="plain">${g.items.map(([k,t])=>`<li><a href="#bibliotheque" data-b="${k}">${esc(t)}</a> <span class="small">(${bById[k].y})</span></li>`).join("")}</ul>`).join("");
+let pending=null;
+const jump=()=>{if(!pending)return;const el=$("b-"+pending);pending=null;if(el){el.scrollIntoView({block:"center"});el.classList.add("hl");setTimeout(()=>el.classList.remove("hl"),2200)}};
+
+
+/* pages de matière */
+function renderMat(k){const N=Notes(),M=MATX[k],keys=Object.keys(SUBJ),i=keys.indexOf(k),bs=B.filter(b=>b.m.includes(SUBMATCH[k][0])).sort((a,b)=>a.y-b.y);
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · Première partie</div><div class="kick">${R[i]}</div><h1>${SUBJ[k]}</h1><p class="lead">${esc(M.lead)}</p>`;
+ h+=`<p class="inline-toc"><a href="#${k}" data-to="m-why">Pourquoi on l'étudie</a> · <a href="#${k}" data-to="m-prog">Le programme</a> · <a href="#${k}" data-to="m-aut">Les auteurs</a> · <a href="#${k}" data-to="m-liv">Les livres</a> · <a href="#${k}" data-to="m-notes">Sources</a></p>`;
+ h+=`<h2 id="m-why">Pourquoi on l'étudie</h2>`+M.why.map(p=>`<p>${N.put(p)}</p>`).join("");
+ h+=`<h2 id="m-prog">Le programme, classe par classe</h2>`+LV.map(l=>M.prog[l.id]?`<p class="prog-c"><a class="cl" href="#${l.id}" style="text-decoration:none">${esc(l.n)}.</a> — ${N.put(M.prog[l.id])}</p>`:"").join("");
+ h+=`<h2 id="m-aut">Les auteurs et les ouvrages</h2>`+M.auteurs.map(([a,b])=>`<p><span class="sc red">${a}.</span> — ${N.put(b)}</p>`).join("");
+ h+=`<h2 id="m-liv">Les livres</h2>${bs.map(bookRow).join("")||'<p class="center muted">Aucun livre encore.</p>'}`;
+ h+=N.html()+`<div class="pager">${keys[i-1]?`<a href="#${keys[i-1]}">← ${SUBJ[keys[i-1]]}</a>`:'<a href="#accueil">← Table des matières</a>'}${keys[i+1]?`<a href="#${keys[i+1]}">${SUBJ[keys[i+1]]} →</a>`:'<a href="#college">Le collège →</a>'}</div>`;
+ $("mat").innerHTML=h;}
+
+/* fiches de classe */
+function renderLevel(id){const N=Notes(),i=LV.findIndex(l=>l.id===id),l=LV[i],C=CLSX[id],bs=B.filter(b=>b.lv.includes(id)).sort((a,b)=>a.y-b.y);
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a> · <a href="#programme">Programme</a></div><div class="kick">Classe ${R[i]}</div><h1>${esc(l.n)}</h1><p class="lead"><i>${esc(C.ratio)}</i> dans le <i>Ratio</i> · ${esc(CONC[id][0])} au Petit Séminaire de Québec (1863)</p>`;
+ h+=`<h2>Raison d'être de la classe</h2>`+C.raison.map(p=>`<p>${N.put(p)}</p>`).join("");
+ h+=`<h2>Ce qu'on y étudie</h2>`+Object.entries(SUBJ).map(([k,v])=>MATX[k].prog[id]?`<p class="prog-c"><a class="cl" href="#${k}" style="text-decoration:none">${v}.</a> — ${N.put(MATX[k].prog[id])}</p>`:"").join("");
+ if(bs.length)h+=`<h2>Livres de la classe</h2>${bs.map(bookRow).join("")}`;
+ h+=N.html()+`<div class="pager">${LV[i-1]?`<a href="#${LV[i-1].id}">← ${esc(LV[i-1].n)}</a>`:'<a href="#programme">← Programme</a>'}${LV[i+1]?`<a href="#${LV[i+1].id}">${esc(LV[i+1].n)} →</a>`:'<a href="#college">Le collège →</a>'}</div>`;
+ $("classe").innerHTML=h;}
+
+/* pages rédigées */
+function renderText(key){const N=Notes(),P=PGX[key],j=CPAGES.findIndex(c=>c[0]===key),pv=CPAGES[j-1],nx=CPAGES[j+1];
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a></div><div class="kick">${R[j]}</div><h1>${P.titre}</h1><p class="lead">${P.lead}</p>`;
+ const heads=[...P.body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m=>m[1]);
+ if(heads.length>2)h+=`<p class="inline-toc">${heads.map((x,n)=>`<a href="#${key}" data-to="t-${n}">${x}</a>`).join(" · ")}</p>`;
+ let n=0;h+=N.put(P.body.replace(/<h2>/g,()=>`<h2 id="t-${n++}">`)).replace("@@CONC@@",concTable());
+ if(key==="origines")h+=`<figure class="plate">${plate("college")}</figure>`;
+ if(key==="vie")h+=`<figure class="plate">${plate("college")}</figure>`;
+ if(key==="but")h+=`<figure class="plate">${plate("thomas")}</figure>`;
+ h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:'<a href="#college">← Le collège</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
+ $("texte").innerHTML=h;}
+
+/* recherche */
+const IDX=[...Object.entries(SUBJ).map(([k,v])=>({k:"Matière",t:v,h:"#"+k})),...LV.map(l=>({k:"Classe",t:l.n,h:"#"+l.id})),...CPAGES.map(([h,x])=>({k:"Page",t:x,h:"#"+h})),...B.map(b=>({k:"Ouvrage",t:b.t+" ("+b.a+", "+b.y+")",h:"#bibliotheque",b:b.id}))];
+let sel=0;
+function srender(){const q=norm($("sq").value.trim()),hits=q?IDX.filter(x=>norm(x.t).includes(q)).slice(0,14):IDX.slice(0,8);sel=0;$("sres").innerHTML=hits.map((x,i)=>`<a href="${x.h}" ${x.b?`data-b="${x.b}"`:""} class="${i?"":"on"}"><span>${esc(x.k)}</span>${esc(x.t)}</a>`).join("")||'<p class="muted">Aucun résultat.</p>'}
+const openS=()=>{$("sov").hidden=false;$("sq").value="";srender();$("sq").focus()},closeS=()=>{$("sov").hidden=true;$("openS").focus()};
+$("openS").onclick=openS;$("sq").addEventListener("input",srender);
+$("sov").addEventListener("click",e=>{if(e.target.id==="sov")closeS();if(e.target.closest(".sres a"))$("sov").hidden=true});
+document.addEventListener("keydown",e=>{if(!$("sov").hidden){if(e.key==="Escape")closeS();else if(/Arrow(Down|Up)/.test(e.key)){e.preventDefault();const as=[...$("sres").querySelectorAll("a")];if(!as.length)return;as[sel].classList.remove("on");sel=(sel+(e.key==="ArrowDown"?1:-1)+as.length)%as.length;as[sel].classList.add("on")}else if(e.key==="Enter"){const a=$("sres").querySelectorAll("a")[sel];if(a){e.preventDefault();a.click()}}return}
+ if(e.key==="/"&&!/input|select|textarea/i.test(document.activeElement.tagName)){e.preventDefault();openS()}});
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-b]");if(a){F.forEach(i=>$(i).value="");renderBooks();pending=a.dataset.b;if(location.hash==="#bibliotheque"){e.preventDefault();jump()}}
+ const t=e.target.closest("a[data-to]");if(t){e.preventDefault();$(t.dataset.to)?.scrollIntoView({behavior:"smooth",block:"start"})}});
+
+/* routage */
+const views=[...document.querySelectorAll("[data-view]")];
+const NAVOF={college:"college",programme:"college",origines:"college",bibliotheque:"bibliotheque",credits:"",accueil:""};
+const TT={college:"Le collège",programme:"Le programme",origines:"Les origines du cours",bibliotheque:"Bibliothèque",credits:"Planches et crédits"};
+window.ROUTE=function(){let h=location.hash.slice(1)||"accueil";if(h==="table")return;
+ const AL={cours:"latin",paquet:"but",doctrine:"but",matieres:"latin"};if(AL[h]){location.replace("#"+AL[h]);return}
+ let v=h,nav=NAVOF[h]??"",title=TT[h];
+ if(SUBJ[h]){v="matiere";nav=h;renderMat(h);title=SUBJ[h]}
+ else if(lvById[h]){v="classe";nav="college";renderLevel(h);title=lvById[h].n}
+ else if(PGX[h]){v="texte";nav="college";renderText(h);title=PGX[h].titre}
+ else if(h==="programme"){renderProg()}
+ else if(!views.some(s=>s.dataset.view===h)){v="accueil";nav=""}
+ if(v==="accueil")tocM();
+ views.forEach(s=>s.hidden=s.dataset.view!==v);
+ document.querySelectorAll("nav.top a").forEach(a=>a.getAttribute("href")==="#"+nav?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ document.title=title?title+" · Le cours classique":"Le cours classique";
+ window.scrollTo(0,0);if(v==="bibliotheque")requestAnimationFrame(jump);};
+}
+</script>
+<script>addEventListener("hashchange",window.ROUTE);window.ROUTE();</script>
+</body>
+</html>

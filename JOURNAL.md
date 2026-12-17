@@ -1,0 +1,20 @@
+# Journal des changements
+
+- 2026-12 (début) : premier prototype ; bibliothèque de 43 ouvrages ; doctrine de Mgr Paquet.
+- 2026-12 : refonte professionnelle, images (Wikimedia Commons), cours de latin d'après Petitmangin (leçons 1 à 3).
+- 2026-12-16 : apparence de vieux livre crème ; page d'accueil en page de titre ; une section par matière.
+- 2026-12-16 : contenu réécrit d'après les sources : programme réel de chaque matière et de chaque classe, raison d'être des classes, but des études, vie au collège, fruits et dispositions ; notes numérotées partout.
+- 2026-12-16 : leçons de latin retirées du site (archivées).
+- 2026-12-16 : page des origines annotée (Schwickerath, Annuaire Laval, Souvenir 1918, Actes 1915) ; correction du congrès de 1906 ; trois numéros de page corrigés ; 26 notices de la bibliothèque réécrites.
+- 2026-12-17 : dossier du projet préparé : registre des sources, relevé des citations (232 notes), script de vérification (70 extraits retrouvés sur 70).
+- 2026-12-17 : pages « Les grands auteurs » (Homère et Virgile, Cicéron et Démosthène, Fénelon et Bossuet) et « Les manuels » (Québec 1863, Rigaud 1875, Sainte-Marie 1919) ; section « La prélection pas à pas » ajoutée à la méthode. 45 lignes ajoutées au relevé ; 115 extraits retrouvés sur 115. Dossier de recherche : https://claude.ai/artifact/4mmWxaHQnREmdRuhqYJSJD
+- 2026-12-17 : décision de Philippe : on répondra aux critiques des années 1960 (rapport Parent, frère Untel) honnêtement et par raisonnement ; ces sources postérieures à 1960 sont admises pour être citées et discutées, jamais comme preuves de l'histoire du cours.
+- 2026-12-17 : page « Le cours classique devant ses critiques » : six reproches du rapport Parent (t. II, 1964), cités par paragraphe, avec la part de vérité et la réponse d'après les sources. Clé « par » ajoutée au registre (texte local par.txt). 132 extraits retrouvés sur 132. Les Insolences du frère Untel : non consultées (prêt restreint sur archive.org, texte sous droits).
+- 2026-12-17 : page des critiques élargie aux critiques d'avant 1960 : la querelle des classiques païens (1866-1867, réponse du Saint-Office), Buies (La Lanterne), Aubert de Gaspé (le pédantisme), Bouchette (1906). Trois sources ajoutées (rec, bui, bou). 147 extraits retrouvés sur 147.
+
+
+## 17 déc. 2026 — Hiérarchie des sources
+- INSTRUCTIONS.md : saint Thomas d'Aquin, le Ratio Studiorum et Lionel Groulx placés au sommet comme maîtres à penser ; ils se citent d'après leur texte, jamais de mémoire. Textes de saint Thomas et de Groulx encore à verser dans sources/textes.
+
+## 17 déc. 2026 — Dépôt GitHub
+- Dossier versé dans le dépôt GitHub RexBergy/cours-classique (public, pour GitHub Pages). Les leçons de latin (archives/lecons-latin) restent hors du dépôt, dans l'archive zip.

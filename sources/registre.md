@@ -1,0 +1,46 @@
+# Registre des sources
+
+Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR) est dans sources/textes/<clé>.txt quand il existe.
+
+| Clé | Ouvrage | Lien | Texte local | Pagination dans l’OCR |
+|---|---|---|---|---|
+| s19 | Prospectus du Collège Sainte-Marie, Montréal, 1919 | https://archive.org/details/cihm_79267 | oui | Par section du prospectus (« Matière de l’enseignement », « Discipline… »). |
+| q63 | Programme des études du Petit Séminaire de Québec, Québec, A. Côté, 1863 | https://archive.org/details/cihm_47543 | oui | Par classe (« Septième »… « Classes de philosophie »). |
+| q39 | Programme abrégé du cours d'études du Petit Séminaire de Québec pour l'année 1838-1839 | https://archive.org/details/cihm_47505 | oui | Par classe. |
+| m00 | Prospectus de l'éducation que reçoivent les jeunes gens au Petit Séminaire de Montréal [vers 1800] | https://archive.org/details/cihm_51395 | oui | Par partie (I maîtres, II études, III pensionnat). |
+| b75 | Collège Bourget à Rigaud : prospectus, 1875 | https://archive.org/details/cihm_54201 | oui | Par section. |
+| rat | Ratio atque institutio studiorum Societatis Jesu, édition revue de 1832 | https://archive.org/details/bub_gb_oVUEtNxvIH8C | oui | Par règle (« Règles du professeur de rhétorique, 1 »). OCR très imparfait. |
+| r06 | Ratio atque institutio studiorum Societatis Iesu, édition de 1606 | https://archive.org/details/bub_gb_6mcuvbXlgXEC | oui | Par règle. OCR très imparfait. |
+| paq | Mgr L.-A. Paquet, L'Église et l'éducation, Québec, 1909, ch. XI | https://archive.org/details/cihm_75442 | oui | En-têtes « — N — » fiables. |
+| rol1 | Rollin, Traité des études, éd. Letronne, Paris, Didot, 1881, t. I | https://archive.org/details/traitedesetudes01rolluoft | oui | En-têtes « TRAITÉ DES ÉTUDES. N » ; chiffres souvent déformés (10» = 108). |
+| rol2 | Rollin, Traité des études, éd. de 1881, t. II | https://archive.org/details/traitedesetudes02rolluoft | oui | Idem t. I. |
+| rol3 | Rollin, Traité des études, éd. de 1881, t. III | https://archive.org/details/traitedesetudes03rolluoft | oui | Idem t. I. |
+| jouv | Le P. de Jouvancy, De la manière d'apprendre et d'enseigner, trad. H. Ferté, Paris, 1892 | https://archive.org/details/per_british-and-continental-rhetoric-and-elocution_ferte-h-par_1892 | oui | Pages paires « N MANIÈRE D’APPRENDRE », impaires « TITRE. N » ; le 2 est souvent lu 9. |
+| dup | Mgr Dupanloup, De la haute éducation intellectuelle, t. II, Paris, 1866 | https://archive.org/details/delahauteeducati02dupauoft | oui | En-têtes « N LIVRE… » / « CH. … N ». |
+| gos | L'abbé D. Gosselin, Les étapes d'une classe au Petit Séminaire de Québec, 1859-1868, Québec, 1908 | https://archive.org/details/lestapesdunecl00gossuoft | oui | En-têtes « — N — » ; i9i = 191, 4C = 40. |
+| gasp | Ph. Aubert de Gaspé, Mémoires, Québec, 1885 | https://archive.org/details/memoires00aube | oui | En-têtes « N MÉMOIRES ». |
+| bell | L'enseignement des Jésuites au Canada : le Collège Sainte-Marie de Montréal, extrait de la Revue canadienne, 1891 | https://archive.org/details/lenseignementdes00bell | oui | En-têtes « — N — ». |
+| sch | R. Schwickerath, S. J., Jesuit Education: Its History and Principles, Saint-Louis, Herder, 1903 | https://archive.org/details/jesuiteducationi00schwrich | oui | En-têtes « N JESUIT EDUCATION. » / « TITRE. N ». |
+| lav | Annuaire de l'Université Laval pour l'année académique 1888-1889 | https://archive.org/details/annuairedeluniv01lavagoog | oui | Par section (notice historique, « Collèges affiliés »). |
+| sou | Souvenir des fêtes jubilaires de la Congrégation au Petit Séminaire de Québec, 1767-1917, Québec, 1918 | https://archive.org/details/souvenirdesftesj00unse | oui | En-têtes « — N — ». |
+| act | Actes du Congrès de l'enseignement secondaire tenu au Séminaire de Québec en 1914, Québec, 1915 | https://archive.org/details/actesducongrsdel00cong | oui | Numéro « — N — » en pied de page : le texte qui précède est sur la page N. |
+| dem | J. Demers, Institutiones philosophicae ad usum studiosae juventutis, Québec, 1835 | https://www.canadiana.ca/view/oocihm.34760 | non | Non utilisé avec pagination. |
+| quib | Cours abrégé de rhétorique, à l'usage du Collège de Montréal, Montréal, 1835 | https://www.canadiana.ca/view/oocihm.40121 | non | Non utilisé avec pagination. |
+| loi | Loi des collèges d'enseignement général et professionnel, Statuts de Québec, 1966-1967, chap. 71 | — | non | Non utilisé avec pagination. |
+| soir | Petit Séminaire de Québec : soirée dramatique et musicale donnée par les élèves de rhétorique, 1899 | https://www.canadiana.ca/view/oocihm.35442 | non | Non utilisé avec pagination. |
+| par | Rapport Parent, t. II, Les structures pédagogiques, 1964 (éd. numérique des Classiques des sciences sociales) | http://classiques.uqam.ca/contemporains/quebec_commission_parent/quebec_commission_parent.html | oui | Par paragraphe numéroté (§). Seule source postérieure à 1960 : citée pour être discutée (page « critiques »). |
+| rec | Recueil de documents sur la discussion des classiques chrétiens et païens au Canada (Annales de philosophie chrétienne, août 1867) | https://archive.org/details/cihm_04963 | oui | Pages paires « N LA QUESTION… », impaires « TELLE QU'ELLE EXISTE AU CANADA. N ». |
+| bui | Arthur Buies, La Lanterne, éd. de Montréal, 1884 | https://archive.org/details/lalanterne00buie | oui | Numéro de page seul en tête de page ; « p. 9-10 » : en-tête 9 non lu. |
+| bou | Errol Bouchette, L'indépendance économique du Canada français, 1906 | https://archive.org/details/lindependanceeco0000bouc | oui | Numéro de page en tête. |
+
+## Textes locaux hors notes
+
+- fou.txt : Fouillée, *Les études classiques et la démocratie*, 1898 (cité par Paquet).
+- roch.txt : Rochemonteix, *Un collège de jésuites aux XVIIe et XVIIIe siècles*, un volume (cité par Paquet).
+
+## Sources écartées ou non consultées
+
+- Mgr Camille Roy, *Nos problèmes d’enseignement* (1935) : pages BAnQ inaccessibles ; aucune affirmation n’en est tirée.
+- Mgr Paquet, *Discours et allocutions* (1915) : non lu.
+- Programme des couvents du Bon-Pasteur de Québec (cihm_47958) : enseignement primaire, hors sujet.
+- Loi des cégeps (1967) : aucune copie numérisée libre trouvée ; seule note sans lien.
