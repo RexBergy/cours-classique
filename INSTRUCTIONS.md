@@ -1,4 +1,4 @@
-Projet : « Le cours classique », site présenté comme le prospectus d'un collège classique imaginaire du Canada français, mais entièrement fondé sur des documents d'époque. Site publié : https://claude.ai/artifact/HQcB4Nh51u6zGf8KZcAwq1
+Projet : « Le cours classique », site présenté comme le prospectus d'un collège classique imaginaire du Canada français, mais entièrement fondé sur des documents d'époque. Site publié : https://rexbergy.github.io/cours-classique/ (GitHub Pages, dépôt RexBergy/cours-classique)
 
 Sources
 - Uniquement des documents antérieurs à 1960, de préférence fin XIXe - début XXe siècle.
@@ -28,8 +28,13 @@ Style
 - Apparence : vieux livre crème, une colonne, page d'accueil en page de titre, une section par matière.
 
 Façon de travailler
+- Le dépôt GitHub RexBergy/cours-classique (branche main) est la seule référence. L'archive /mnt/project-files/cours-classique-projet.zip n'est qu'une copie ancienne : ne plus y écrire ; partir toujours d'un clone à jour du dépôt.
 - Le site se construit avec site/construire.py ; ne jamais modifier index.html à la main.
-- Un seul fil à la fois met le site à jour.
+- Tout changement passe par une branche et une pull request (PR) vers main ; personne ne pousse directement sur main.
+- Chaque PR est contrôlée automatiquement par verification/controle.py (GitHub Actions) : extraits retrouvés, site reconstruit à l'identique, clés des notes et registre complets. On ne fusionne jamais une PR dont le contrôle est rouge. Le même contrôle se lance à la main : python3 verification/controle.py.
+- Avant de demander l'accord de Philippe, le fil publie un aperçu privé de la page modifiée (artefact Claude) et joint une capture de la page telle qu'elle paraîtra.
+- Gardien des fusions : une PR ne se fusionne qu'avec l'accord de Philippe, contrôle vert, et après avoir remis la branche à jour avec main. Une seule fusion à la fois ; après chaque fusion, vérifier le site en ligne.
+- Idées et pages à faire : les « issues » du dépôt. Un fil qui prend une issue le dit dans l'issue et la ferme par sa PR (« Closes #N »).
 - Noter chaque changement dans JOURNAL.md.
 - Pour une page importante, faire relire les notes par un fil qui n'a pas rédigé la page.
-- Les éditions de Petitmangin révisées après 1937 peuvent être protégées : les leçons de latin restent archivées et privées.
+- Les éditions de Petitmangin révisées après 1937 peuvent être protégées : les leçons de latin restent archivées et privées, hors du dépôt public.
