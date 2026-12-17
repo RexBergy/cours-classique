@@ -441,9 +441,10 @@ const jump=()=>{if(!pending)return;const el=$("b-"+pending);pending=null;if(el){
 /* pages de matière */
 function renderMat(k){const N=Notes(),M=MATX[k],keys=Object.keys(SUBJ),i=keys.indexOf(k),bs=B.filter(b=>b.m.includes(SUBMATCH[k][0])).sort((a,b)=>a.y-b.y);
  let h=`<div class="crumb"><a href="#accueil">Table</a> · Première partie</div><div class="kick">${R[i]}</div><h1>${SUBJ[k]}</h1><p class="lead">${esc(M.lead)}</p>`;PLN=0;h+=fig(PLX.mat[k],"top");
- h+=`<p class="inline-toc"><a href="#${k}" data-to="m-why">Pourquoi on l'étudie</a> · <a href="#${k}" data-to="m-prog">Le programme</a> · <a href="#${k}" data-to="m-aut">Les auteurs</a> · <a href="#${k}" data-to="m-liv">Les livres</a> · <a href="#${k}" data-to="m-notes">Sources</a></p>`;
+ h+=`<p class="inline-toc"><a href="#${k}" data-to="m-why">Pourquoi on l'étudie</a> · <a href="#${k}" data-to="m-prog">Le programme</a> · ${M.bac?`<a href="#${k}" data-to="m-exam">L'examen</a> · `:""}<a href="#${k}" data-to="m-aut">Les auteurs</a> · <a href="#${k}" data-to="m-liv">Les livres</a> · <a href="#${k}" data-to="m-notes">Sources</a></p>`;
  h+=`<h2 id="m-why">Pourquoi on l'étudie</h2>`+M.why.map(p=>`<p>${N.put(p)}</p>`).join("");
  h+=`<h2 id="m-prog">Le programme, classe par classe</h2>`+LV.map(l=>M.prog[l.id]?`<p class="prog-c"><a class="cl" href="#${l.id}" style="text-decoration:none">${esc(l.n)}.</a> — ${N.put(M.prog[l.id])}</p>`:"").join("");
+ if(M.bac)h+=`<h2 id="m-exam">À l'examen du baccalauréat (Laval, 1888)</h2><p>${N.put(M.bac)}</p>`;
  h+=`<h2 id="m-aut">Les auteurs et les ouvrages</h2>`+M.auteurs.map(([a,b])=>`<p><span class="sc red">${a}.</span> — ${N.put(b)}</p>`).join("");
  h+=`<h2 id="m-liv">Les livres</h2>${bs.map(bookRow).join("")||'<p class="center muted">Aucun livre encore.</p>'}`;
  h+=N.html()+`<div class="pager">${keys[i-1]?`<a href="#${keys[i-1]}">← ${SUBJ[keys[i-1]]}</a>`:'<a href="#accueil">← Table des matières</a>'}${keys[i+1]?`<a href="#${keys[i+1]}">${SUBJ[keys[i+1]]} →</a>`:'<a href="#college">Le collège →</a>'}</div>`;
