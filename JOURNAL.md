@@ -18,3 +18,7 @@
 
 ## 17 déc. 2026 — Dépôt GitHub
 - Dossier versé dans le dépôt GitHub RexBergy/cours-classique (public, pour GitHub Pages). Les leçons de latin (archives/lecons-latin) restent hors du dépôt, dans l'archive zip.
+
+## 17 déc. 2026 — Dépôt GitHub
+- Dossier versé dans le dépôt GitHub RexBergy/cours-classique (public, pour GitHub Pages). Les leçons de latin (archives/lecons-latin) restent hors du dépôt, dans l'archive zip.
+- Version embellie approuvée par Philippe (18 h 44 UTC) et versée dans le dépôt.
