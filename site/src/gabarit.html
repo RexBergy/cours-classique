@@ -180,6 +180,29 @@ details summary{cursor:pointer;font-style:italic;color:var(--red);min-height:40p
 .sres a.on{background:var(--wash)}
 footer{border-top:1px solid var(--rule);text-align:center;font-size:16px;color:var(--soft);padding:28px 20px 40px}
 footer a{text-decoration:none;margin:0 8px}
+/* paragraphes numérotés */
+p.np{position:relative}
+.pn{position:absolute;left:-2.4em;top:.42em;width:1.9em;text-align:right;font-size:13px;line-height:1;color:var(--soft);text-decoration:none;font-variant-numeric:lining-nums;opacity:.8}
+.pn:hover,p.np:target .pn{color:var(--red);opacity:1}
+p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
+@media(max-width:700px){.page:not(.wide){padding-left:30px}.pn{left:-2.1em;width:1.6em;font-size:11.5px}}
+.sn{display:none}
+@media(min-width:700px){.page:not(.wide) p.np{text-align:justify;hyphens:auto;-webkit-hyphens:auto}}
+/* grand écran : une colonne de lecture, notes et planches dans les marges, comme aux livres anciens */
+@media(min-width:1240px){
+ .page:not(.wide){padding-left:40px;padding-right:40px}
+ .page:not(.wide) p>.sn{display:block;float:right;clear:right;width:230px;margin:.25em -262px .6em 0;font-size:14.5px;line-height:1.4;color:var(--soft);text-align:left;hyphens:manual;text-indent:0}
+ .page:not(.wide) p>.sn b{font-weight:400;color:var(--red);margin-right:.2em}
+ .page:not(.wide) .side{float:left;clear:left;width:226px;margin:6px 0 18px -266px}
+ .page:not(.wide) .side img{max-height:none;width:100%;outline-offset:4px}
+ .page:not(.wide) .side figcaption{font-size:14px;text-align:left;margin-top:10px}
+ .page:not(.wide) .pair.side{display:block}
+ .page:not(.wide) .pair.side .plate{margin:0 0 18px}
+ .page:not(.wide) .pair.side .plate img{height:auto}
+ .page:not(.wide) h2{clear:none}
+ .plate.top img{max-height:440px}
+ .pn{left:-3em;width:2.2em}
+}
 </style>
 </head>
 <body>
@@ -331,8 +354,10 @@ LV.forEach(l=>{if(CLSX[l.id])l.rl=CLSX[l.id].ratio});
 const cap=m=>`${esc(m.t)}. — ${esc(m.a.charAt(0).toUpperCase()+m.a.slice(1))}, ${esc(m.d)}.`;
 const plate=k=>{k=IK(k);const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy"${m.pos?` style="object-position:${m.pos}"`:""}><figcaption>${cap(m)}</figcaption>`:""};
 let PLN=0;
-const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair">${k.map(x=>fig(x)).join("")}</div>`;const kk=IK(k),m=IMG[kk];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
-const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[«A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
+const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const kk=IK(k),m=IMG[kk];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
+/* numéros de paragraphe, dans la marge de gauche ; #page-pN cite un paragraphe */
+const numerote=(root,key)=>{let n=0;root.querySelectorAll("p").forEach(p=>{if((p.className&&p.className!=="dc")||p.closest("figure,table,.book,.notes,.colophon,.pager,.chiffres,.note,details,.lead"))return;n++;p.classList.add("np");p.id=key+"-p"+n;p.insertAdjacentHTML("afterbegin",`<a class="pn" href="#${key}-p${n}" title="Paragraphe ${n} : lien à citer" aria-label="Paragraphe ${n}">${n}</a>`)})};
+const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
 document.querySelectorAll("[data-plate]").forEach(f=>f.innerHTML=plate(f.dataset.plate));
 document.querySelectorAll("[data-fronti]").forEach(f=>{const m=IMG[f.dataset.fronti];f.innerHTML=`<img src="${m.f}" alt="${esc(m.t)}"><figcaption>${cap(m)}</figcaption>`});
 /* le seuil : quatre chiffres et six portes */
@@ -350,7 +375,7 @@ $("nbook").textContent=B.length+" ouvrages";
 
 /* notes */
 function Notes(){const list=[],map={};return{
- put(html){return html.replace(/\{(\w+)\|([^}]*)\}/g,(m,k,loc)=>{const key=k+"|"+loc;let n=map[key];if(!n){list.push([k,loc]);n=map[key]=list.length}return `<sup class="fn"><a href="${location.hash||"#"}" data-to="n-${n}" id="r-${n}">${n}</a></sup>`})},
+ put(html){return html.replace(/\{(\w+)\|([^}]*)\}/g,(m,k,loc)=>{const key=k+"|"+loc;let n=map[key];if(!n){list.push([k,loc]);n=map[key]=list.length}return `<sup class="fn"><a href="${location.hash||"#"}" data-to="n-${n}" id="r-${n}">${n}</a></sup><span class="sn"><b>${n}</b> <i>${esc(SRC[k].t)}</i>${loc?", "+esc(loc):""}.</span>`})},
  html(){return list.length?`<h2 id="m-notes">Notes et sources</h2><ol class="notes">${list.map(([k,loc],i)=>`<li id="n-${i+1}">${SRC[k].u?`<a href="${esc(SRC[k].u)}" rel="noopener"><i>${esc(SRC[k].t)}</i></a>`:`<i>${esc(SRC[k].t)}</i>`}${loc?", "+esc(loc):""}.</li>`).join("")}</ol>`:""}}}
 
 /* table des matières */
@@ -365,7 +390,7 @@ $("clsList").innerHTML=LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l
 const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","— (art métrique)"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Cursus philosophicus"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Cursus philosophicus"]};
 const concTable=()=>`<div class="scroll"><table class="rtab" style="min-width:560px"><thead><tr><th>Collège Sainte-Marie, 1919</th><th>Petit Séminaire de Québec, 1863</th><th>Petit Séminaire de Montréal, vers 1800</th><th><i>Ratio</i></th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th><td>${CONC[l.id][0]}</td><td>${CONC[l.id][1]}</td><td><i>${CONC[l.id][2]}</i></td></tr>`).join("")}</tbody></table></div>`;
 $("planches").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${cap(m)} ${esc(m.l)}. ${esc(m.lic||"")}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
-{const N=Notes();$("beau").innerHTML=`<div class="colophon">`+N.put(`<p class="sc red center" style="margin-bottom:.4em">De la beauté de ces pages</p><p>Saint Thomas d'Aquin enseigne que trois choses sont requises à la beauté : « premièrement l'intégrité ou perfection, car les choses tronquées sont laides par là même ; puis la proportion due, ou harmonie ; et enfin la clarté » (nous traduisons).<em> Ad pulchritudinem tria requiruntur : primo quidem integritas sive perfectio […] et debita proportio sive consonantia ; et iterum claritas.</em>{tho|Ia, q. 39, a. 8}</p><p class="small">On a voulu que ce livre y réponde. L'intégrité : chaque page a sa planche, son texte et ses notes, et rien n'y est avancé sans autorité. La proportion : une seule colonne, d'une largeur propre à la lecture, et des titres dont les grandeurs s'accordent entre elles. La clarté enfin, que doivent procurer le papier, l'encre, le rouge des rubriques et l'or discret des fleurons, sans jamais distraire le lecteur de sa lecture.</p>`)+N.html().replace(/<h2[^>]*>Notes et sources<\/h2>/,"")+`</div>`}
+{const N=Notes();$("beau").innerHTML=`<div class="colophon">`+N.put(`<p class="sc red center" style="margin-bottom:.4em">De la beauté de ces pages</p><p>Saint Thomas d'Aquin enseigne que trois choses sont requises à la beauté : « premièrement l'intégrité ou perfection, car les choses tronquées sont laides par là même ; puis la proportion due, ou harmonie ; et enfin la clarté » (nous traduisons).<em> Ad pulchritudinem tria requiruntur : primo quidem integritas sive perfectio […] et debita proportio sive consonantia ; et iterum claritas.</em>{tho|Ia, q. 39, a. 8}</p><p class="small">On a voulu que ce livre y réponde. L'intégrité : chaque page a sa planche, son texte et ses notes, et rien n'y est avancé sans autorité. La proportion : une seule colonne, d'une largeur propre à la lecture, et des titres dont les grandeurs s'accordent entre elles ; sur grand écran, les notes et les planches passent dans les marges, comme aux livres anciens. Pour l'étude, les paragraphes sont numérotés dans la marge de gauche : le numéro donne l'adresse du passage, qu'on peut copier pour le citer. La clarté enfin, que doivent procurer le papier, l'encre, le rouge des rubriques et l'or discret des fleurons, sans jamais distraire le lecteur de sa lecture.</p>`)+N.html().replace(/<h2[^>]*>Notes et sources<\/h2>/,"")+`</div>`}
 
 
 
@@ -439,7 +464,7 @@ function renderText(key){const N=Notes(),P=PGX[key],AP=key==="pourquoi",j=CPAGES
  const heads=[...P.body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m=>m[1]);
  if(heads.length>2)h+=`<p class="inline-toc">${heads.map((x,n)=>`<a href="#${key}" data-to="t-${n}">${x}</a>`).join(" · ")}</p>`;
  const PX=PLX.txt[key]||{};PLN=0;h+=fig(PX.top,"top");
- let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i])})).replace("@@CONC@@",concTable());
+ let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i],"side")})).replace("@@CONC@@",concTable());
  if(key==="auteurs")h+=autTable(N);
  h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:AP?'<a href="#accueil">← Page de titre</a>':'<a href="#college">← Le collège</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
  $("texte").innerHTML=h;}
@@ -461,6 +486,7 @@ const views=[...document.querySelectorAll("[data-view]")];
 const NAVOF={college:"college",programme:"college",origines:"college",bibliotheque:"bibliotheque",credits:"",accueil:""};
 const TT={college:"Le collège",programme:"Le programme",origines:"Les origines du cours",bibliotheque:"Bibliothèque",credits:"Planches et crédits"};
 window.ROUTE=function(){let h=location.hash.slice(1)||"accueil";if(h==="table")return;
+ let para=null;{const m=h.match(/^(.+)-p(\d+)$/);if(m&&(SUBJ[m[1]]||lvById[m[1]]||PGX[m[1]])){para=h;h=m[1]}}
  const AL={cours:"latin",paquet:"but",doctrine:"but",matieres:"latin"};if(AL[h]){location.replace("#"+AL[h]);return}
  let v=h,nav=NAVOF[h]??"",title=TT[h];
  if(SUBJ[h]){v="matiere";nav=h;renderMat(h);title=SUBJ[h]}
@@ -472,8 +498,8 @@ window.ROUTE=function(){let h=location.hash.slice(1)||"accueil";if(h==="table")r
  views.forEach(s=>s.hidden=s.dataset.view!==v);
  document.querySelectorAll("nav.top a").forEach(a=>a.getAttribute("href")==="#"+nav?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  document.title=title?title+" · Le cours classique":"Le cours classique";
- const sec=views.find(s=>s.dataset.view===v);if(sec&&v!=="accueil")dropcap(sec);
- window.scrollTo(0,0);if(v==="bibliotheque")requestAnimationFrame(jump);};
+ const sec=views.find(s=>s.dataset.view===v);if(sec&&v!=="accueil"){dropcap(sec);if(v==="matiere"||v==="classe"||v==="texte")numerote(sec,h)}
+ window.scrollTo(0,0);if(para){const el=$(para);if(el){el.scrollIntoView({block:"start"});el.classList.add("hl");setTimeout(()=>el.classList.remove("hl"),2400)}}if(v==="bibliotheque")requestAnimationFrame(jump);};
 }
 </script>
 <script>addEventListener("hashchange",window.ROUTE);window.ROUTE();</script>
