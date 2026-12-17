@@ -68,7 +68,7 @@ const B=[
  {id:"lh08",t:"Éléments de grammaire latine",a:"C.-F. Lhomond, annotés par F. Deltour",y:1908,ty:"manuel",m:["latin"],lv:["elements","syntaxe","methode"],p:"Paris, Delalain",u:"https://archive.org/details/lmentsdegram00lhom",d:"La même grammaire, revue et complétée au commencement du XXe siècle ; claire et progressive."},
  {id:"lhfr",t:"Éléments de la grammaire française de Lhomond",a:"C.-F. Lhomond, éd. N. Lacasse",y:1873,ty:"manuel",m:["francais"],lv:["elements","syntaxe"],p:"Québec, C. Darveau",u:"https://archive.org/details/cihm_08372",d:"Grammaire française élémentaire, éditée à Québec. Le Petit Séminaire de Québec l'enseignait en septième."},
  {id:"epit",t:"Epitome historiae sacrae",a:"C.-F. Lhomond",y:1856,ty:"auteur",m:["latin"],lv:["elements"],u:"https://archive.org/details/lhomond-c.-epitome-historiae-sacrae-1856",d:"L'histoire sainte en latin très simple : le premier livre que traduisaient les élèves de la première classe.",w:"En latin"},
- {id:"vir",t:"Urbis Romae viri illustres",a:"C.-F. Lhomond, éd. J. C. Rolfe",y:1892,ty:"auteur",m:["latin"],lv:["syntaxe","methode"],p:"Boston, Allyn and Bacon",u:"https://archive.org/details/urbisromaeviriil00lhom",d:"Le De viris de Lhomond : vies des grands Romains en latin facile. On le traduisait en syntaxe.",w:"Notes en anglais"},
+ {id:"vir",t:"De viris illustribus urbis Romae, a Romulo ad Augustum, ad usum sextae scholae",a:"C.-F. Lhomond",y:1809,ty:"auteur",m:["latin"],lv:["syntaxe","methode"],p:"Québec, John Neilson",u:"https://archive.org/details/cihm_51871",d:"Le De viris de Lhomond : vies des grands Romains en latin facile. On le traduisait en syntaxe. Édition imprimée à Québec pour la classe de sixième.",w:"En latin"},
  {id:"bula",t:"Méthode pour étudier la langue latine",a:"J.-L. Burnouf",y:1851,ty:"manuel",m:["latin"],lv:["methode","versification","belles-lettres"],p:"Paris",u:"https://archive.org/details/mthodepourtudier00burn",d:"Grammaire latine complète de J.-L. Burnouf, en français."},
  {id:"bugr",t:"Méthode pour étudier la langue grecque",a:"J.-L. Burnouf",y:1868,ty:"manuel",m:["grec"],lv:["syntaxe","methode","versification","belles-lettres","rhetorique"],p:"Paris",u:"https://archive.org/details/mthodepourtudie00burn",d:"Grammaire grecque de J.-L. Burnouf, en français."},
  {id:"grad",t:"Gradus ad Parnassum, ou Nouveau dictionnaire poétique latin-français",a:"François Noël, d'après le P. Vanière",y:1852,ty:"manuel",m:["latin"],lv:["versification","belles-lettres"],p:"Bruxelles",u:"https://archive.org/details/gradusadparnassu00noel",d:"Le dictionnaire du versificateur : quantité des syllabes, épithètes, synonymes et expressions poétiques. Il descend du dictionnaire poétique du jésuite Vanière."},
@@ -130,7 +130,7 @@ const PLX={
  cls:{elements:"classe",syntaxe:"smarie1919",methode:"classe",versification:"virgile","belles-lettres":"homere",rhetorique:"ciceron",philo1:"thomas",philo2:"hero"},
  txt:{but:{top:"hero",4:"thomas"},vie:{top:"sortie",4:"smarie1919"},fruits:{top:"csm"},pedagogie:{top:"classe"},
   origines:{top:"laval",0:"franquelin",1:"pseminaire",2:"college"},auteurs:{0:"homere",1:["ciceron","demosthene"],2:["fenelon","bossuet"]},
-  manuels:{top:"shyacinthe"},pourquoi:{top:"hero",1:"groulx",2:"thomas"},critiques:{}}
+  manuels:{top:"shyacinthe"},pourquoi:{top:"hero",1:"groulx",2:"thomas"},critiques:{},maitre:{top:"thomas",4:"groulx"}}
 };
 
 /* Tableau des auteurs à traduire, Petit Séminaire de Québec, 1863 (clé q63, par classe) */
