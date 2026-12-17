@@ -4,6 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le cours classique</title>
+<meta name="description" content="Site consacré au cours classique du Canada français, présenté comme le prospectus d'un collège imaginaire, mais entièrement fondé sur des documents d'époque. Chaque affirmation renvoie à sa source.">
+<link rel="canonical" href="https://rexbergy.github.io/cours-classique/site/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Le cours classique">
+<meta property="og:title" content="Le cours classique">
+<meta property="og:description" content="Site consacré au cours classique du Canada français, présenté comme le prospectus d'un collège imaginaire, mais entièrement fondé sur des documents d'époque. Chaque affirmation renvoie à sa source.">
+<meta property="og:url" content="https://rexbergy.github.io/cours-classique/site/">
+<meta property="og:image" content="https://rexbergy.github.io/cours-classique/site/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'École d'Athènes, fresque de Raphaël (1509-1511), détail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f0e1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='.9em' font-size='90' text-anchor='middle' fill='%238f1d1d'%3E%E2%9D%A7%3C/text%3E%3C/svg%3E">
 <meta name="claude:search" content="Site d'étude du cours classique, présenté comme un vieux livre : page de titre, table des matières, papier crème et caractères anciens. On y parcourt les matières (latin, grec, français, histoire, philosophie), le programme des huit classes du Ratio Studiorum et des collèges du Québec, et une bibliothèque d'ouvrages d'époque numérisés.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,9 +53,6 @@ h3{font-size:21px;font-variant:small-caps;letter-spacing:.03em;margin:1.4em 0 .4
 .crumb{font-size:16px;color:var(--soft);text-align:center;margin-bottom:22px}
 .crumb a{text-decoration:none}
 .note{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;font-size:17.5px;color:var(--soft)}
-.btn{display:inline-block;font:inherit;font-size:18px;font-variant:small-caps;letter-spacing:.05em;color:var(--red);background:none;border:1px solid var(--red);border-radius:2px;padding:6px 18px;min-height:44px;cursor:pointer;text-decoration:none}
-.btn:hover{background:var(--red);color:var(--paper)}
-.lnk{background:none;border:0;padding:4px 0;min-height:36px;font:inherit;font-size:16.5px;font-style:italic;color:var(--red);cursor:pointer}
 input,select{font:inherit;font-size:18px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--soft);border-radius:0;padding:6px 2px;min-height:42px}
 select{border:1px solid var(--rule);padding:4px 6px;background:var(--paper)}
 table{border-collapse:collapse}
@@ -352,9 +365,9 @@ const SUBMATCH={latin:["latin"],grec:["grec"],francais:["francais"],histoire:["h
 const bById=Object.fromEntries(B.map(b=>[b.id,b]));
 LV.forEach(l=>{if(CLSX[l.id])l.rl=CLSX[l.id].ratio});
 const cap=m=>`${esc(m.t)}. — ${esc(m.a.charAt(0).toUpperCase()+m.a.slice(1))}, ${esc(m.d)}.`;
-const plate=k=>{k=IK(k);const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy"${m.pos?` style="object-position:${m.pos}"`:""}><figcaption>${cap(m)}</figcaption>`:""};
+const plate=k=>{const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"${m.pos?` style="object-position:${m.pos}"`:""}><figcaption>${cap(m)}</figcaption>`:""};
 let PLN=0;
-const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const kk=IK(k),m=IMG[kk];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
+const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const m=IMG[k];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
 /* numéros de paragraphe, dans la marge de gauche ; #page-pN cite un paragraphe */
 const numerote=(root,key)=>{let n=0;root.querySelectorAll("p").forEach(p=>{if((p.className&&p.className!=="dc")||p.closest("figure,table,.book,.notes,.colophon,.pager,.chiffres,.note,details,.lead"))return;n++;p.classList.add("np");p.id=key+"-p"+n;p.insertAdjacentHTML("afterbegin",`<a class="pn" href="#${key}-p${n}" title="Paragraphe ${n} : lien à citer" aria-label="Paragraphe ${n}">${n}</a>`)})};
 const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
@@ -367,7 +380,7 @@ document.querySelectorAll("[data-fronti]").forEach(f=>{const m=IMG[f.dataset.fro
   ["37","heures d'examen écrit pour le baccalauréat, sans livres ni notes, sous un pseudonyme",s("lav","Annuaire de l'Université Laval, 1888-1889, p. 132")],
   ["⅔","des points exigés à chacun des deux examens pour être bachelier ès arts",s("lav","Ibid., p. 131-132")]];
  const po=[["latin","virgile","Latin"],["grec","homere","Grec"],["francais","fenelon","Français"],["histoire","franquelin","Histoire"],["philo","thomas","Philosophie"],["college","smarie1919","Le collège"]];
- $("seuil").innerHTML=`<h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Entrer au collège</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
+ $("seuil").innerHTML=`<h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Entrer au collège</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
 $("nbook").textContent=B.length+" ouvrages";
 
 
@@ -389,7 +402,7 @@ $("clsList").innerHTML=LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l
 /* concordance des classes */
 const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","— (art métrique)"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Cursus philosophicus"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Cursus philosophicus"]};
 const concTable=()=>`<div class="scroll"><table class="rtab" style="min-width:560px"><thead><tr><th>Collège Sainte-Marie, 1919</th><th>Petit Séminaire de Québec, 1863</th><th>Petit Séminaire de Montréal, vers 1800</th><th><i>Ratio</i></th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th><td>${CONC[l.id][0]}</td><td>${CONC[l.id][1]}</td><td><i>${CONC[l.id][2]}</i></td></tr>`).join("")}</tbody></table></div>`;
-$("planches").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${cap(m)} ${esc(m.l)}. ${esc(m.lic||"")}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
+$("planches").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"><figcaption>${cap(m)} ${esc(m.l)}. ${esc(m.lic||"")}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
 {const N=Notes();$("beau").innerHTML=`<div class="colophon">`+N.put(`<p class="sc red center" style="margin-bottom:.4em">De la beauté de ces pages</p><p>Saint Thomas d'Aquin enseigne que trois choses sont requises à la beauté : « premièrement l'intégrité ou perfection, car les choses tronquées sont laides par là même ; puis la proportion due, ou harmonie ; et enfin la clarté » (nous traduisons).<em> Ad pulchritudinem tria requiruntur : primo quidem integritas sive perfectio […] et debita proportio sive consonantia ; et iterum claritas.</em>{tho|Ia, q. 39, a. 8}</p><p class="small">On a voulu que ce livre y réponde. L'intégrité : chaque page a sa planche, son texte et ses notes, et rien n'y est avancé sans autorité. La proportion : une seule colonne, d'une largeur propre à la lecture, et des titres dont les grandeurs s'accordent entre elles ; sur grand écran, les notes et les planches passent dans les marges, comme aux livres anciens. Pour l'étude, les paragraphes sont numérotés dans la marge de gauche : le numéro donne l'adresse du passage, qu'on peut copier pour le citer. La clarté enfin, que doivent procurer le papier, l'encre, le rouge des rubriques et l'or discret des fleurons, sans jamais distraire le lecteur de sa lecture.</p>`)+N.html().replace(/<h2[^>]*>Notes et sources<\/h2>/,"")+`</div>`}
 
 

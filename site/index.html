@@ -4,6 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le cours classique</title>
+<meta name="description" content="Site consacré au cours classique du Canada français, présenté comme le prospectus d'un collège imaginaire, mais entièrement fondé sur des documents d'époque. Chaque affirmation renvoie à sa source.">
+<link rel="canonical" href="https://rexbergy.github.io/cours-classique/site/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Le cours classique">
+<meta property="og:title" content="Le cours classique">
+<meta property="og:description" content="Site consacré au cours classique du Canada français, présenté comme le prospectus d'un collège imaginaire, mais entièrement fondé sur des documents d'époque. Chaque affirmation renvoie à sa source.">
+<meta property="og:url" content="https://rexbergy.github.io/cours-classique/site/">
+<meta property="og:image" content="https://rexbergy.github.io/cours-classique/site/img/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="L'École d'Athènes, fresque de Raphaël (1509-1511), détail">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f6f0e1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1712" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='.9em' font-size='90' text-anchor='middle' fill='%238f1d1d'%3E%E2%9D%A7%3C/text%3E%3C/svg%3E">
 <meta name="claude:search" content="Site d'étude du cours classique, présenté comme un vieux livre : page de titre, table des matières, papier crème et caractères anciens. On y parcourt les matières (latin, grec, français, histoire, philosophie), le programme des huit classes du Ratio Studiorum et des collèges du Québec, et une bibliothèque d'ouvrages d'époque numérisés.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,9 +53,6 @@ h3{font-size:21px;font-variant:small-caps;letter-spacing:.03em;margin:1.4em 0 .4
 .crumb{font-size:16px;color:var(--soft);text-align:center;margin-bottom:22px}
 .crumb a{text-decoration:none}
 .note{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:12px 0;font-size:17.5px;color:var(--soft)}
-.btn{display:inline-block;font:inherit;font-size:18px;font-variant:small-caps;letter-spacing:.05em;color:var(--red);background:none;border:1px solid var(--red);border-radius:2px;padding:6px 18px;min-height:44px;cursor:pointer;text-decoration:none}
-.btn:hover{background:var(--red);color:var(--paper)}
-.lnk{background:none;border:0;padding:4px 0;min-height:36px;font:inherit;font-size:16.5px;font-style:italic;color:var(--red);cursor:pointer}
 input,select{font:inherit;font-size:18px;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--soft);border-radius:0;padding:6px 2px;min-height:42px}
 select{border:1px solid var(--rule);padding:4px 6px;background:var(--paper)}
 table{border-collapse:collapse}
@@ -318,38 +331,17 @@ const IMG={
  bossuet:{f:"img/bossuet.jpg",t:"Bossuet",a:"gravure de Drevet, d'après Hyacinthe Rigaud",d:"d'après le portrait de 1702",l:"Gravure (détail)",u:"https://commons.wikimedia.org/wiki/File:Visage_bossuet_drevet_d_apres_rigaud.jpg",lic:"Domaine public"},
  groulx:{f:"img/groulx.jpg",t:"L'abbé Lionel Groulx, professeur d'histoire à l'Université de Montréal",a:"Agence Rol",d:"20 janvier 1931",l:"Bibliothèque nationale de France, Estampes et photographie",u:"https://commons.wikimedia.org/wiki/File:20-1-31,_l'abbé_Lionel_Groulx,_professeur_d'histoire_à_l'université_de_Montréal_-_btv1b532384664.jpg",lic:"Domaine public"},
 };
-const ALIAS={arts:"classe",ignace:"hero",seminaire:"pseminaire"};
-const IK=k=>IMG[k]?k:ALIAS[k];
 const LV=[
- {id:"elements",n:"Éléments latins",ratio:"Grammaire inférieure",rl:"Infima grammatica",age:"12-13 ans",ex:"Déclinaisons et conjugaisons",img:"arts",
-  s:"On y apprend les formes : les cinq déclinaisons, les conjugaisons, les premiers mots. L'élève traduit des phrases très simples et l'histoire sainte en latin facile."},
- {id:"syntaxe",n:"Syntaxe",ratio:"Grammaire moyenne",rl:"Media grammatica",age:"13-14 ans",ex:"Règles d'accord et de construction",img:"arts",
-  s:"On passe des mots à la phrase : accords, cas, propositions. Les premières versions suivies sont tirées des vies des hommes illustres de Rome."},
- {id:"methode",n:"Méthode",ratio:"Grammaire supérieure",rl:"Suprema grammatica",age:"14-15 ans",ex:"Syntaxe complète, éléments de grec",img:"classe",
-  s:"On achève la grammaire latine et l'on avance dans le grec. On lit César et les fables de Phèdre ; les thèmes deviennent plus étendus."},
- {id:"versification",n:"Versification",ratio:"Humanités, première année",rl:"Humanitas",age:"15-16 ans",ex:"Prosodie et vers latins",img:"virgile",
-  s:"On apprend la quantité des syllabes et la mesure des vers. L'élève compose des vers latins à l'imitation d'Ovide et de Virgile, le Gradus à la main."},
- {id:"belles-lettres",n:"Belles-Lettres",ratio:"Humanités, seconde année",rl:"Humanitas",age:"16-17 ans",ex:"Narration, description, lettre",img:"homere",
-  s:"On lit les auteurs pour leurs beautés : Virgile, Horace, Tite-Live, Homère. On étudie les genres et l'on compose narrations, portraits et lettres."},
- {id:"rhetorique",n:"Rhétorique",ratio:"Rhétorique",rl:"Rhetorica",age:"17-18 ans",ex:"Le discours",img:"ciceron",
-  s:"C'est le couronnement des lettres : l'art de persuader. On y apprend les préceptes de Cicéron, d'Aristote et de Quintilien, on analyse les grands discours et l'on compose des discours latins et français."},
- {id:"philo1",n:"Philosophie I",ratio:"Logique",rl:"Logica",age:"18-19 ans",ex:"Logique et dispute",img:"thomas",
-  s:"On y étudie la logique, la critique et la métaphysique générale selon la doctrine de saint Thomas, longtemps enseignées en latin, avec les disputes du samedi."},
- {id:"philo2",n:"Philosophie II",ratio:"Physique et métaphysique",rl:"Physica, Metaphysica",age:"19-20 ans",ex:"Morale et sciences",img:"hero",
-  s:"On y étudie la psychologie, la théodicée et la morale, avec la physique et la chimie. Le cours se termine par l'examen du baccalauréat ès arts."}
+ {id:"elements",n:"Éléments latins"},
+ {id:"syntaxe",n:"Syntaxe"},
+ {id:"methode",n:"Méthode"},
+ {id:"versification",n:"Versification"},
+ {id:"belles-lettres",n:"Belles-Lettres"},
+ {id:"rhetorique",n:"Rhétorique"},
+ {id:"philo1",n:"Philosophie I"},
+ {id:"philo2",n:"Philosophie II"}
 ];
-const GRID={
- elements:{latin:"Déclinaisons, conjugaisons. Epitome historiae sacrae.",grec:"—",francais:"Grammaire de Lhomond ; dictées, analyse.",philo:"—"},
- syntaxe:{latin:"Accords et cas. De viris illustribus, Cornélius Népos.",grec:"Premiers éléments, dans certaines maisons.",francais:"Analyse logique ; narrations simples.",philo:"—"},
- methode:{latin:"Syntaxe complète. César, Phèdre.",grec:"Grammaire de Burnouf ; fables d'Ésope.",francais:"Lettres et récits ; morceaux choisis.",philo:"—"},
- versification:{latin:"Prosodie, vers latins. Ovide, Bucoliques.",grec:"Xénophon ; premiers chants d'Homère.",francais:"Versification française ; La Fontaine.",philo:"—"},
- "belles-lettres":{latin:"Énéide, Horace, Tite-Live.",grec:"Homère, Odyssée ; Plutarque.",francais:"Les genres ; Corneille, Racine, Boileau.",philo:"—"},
- rhetorique:{latin:"Cicéron, De oratore ; Quintilien ; Tacite.",grec:"Démosthène ; Platon.",francais:"Bossuet ; littérature canadienne.",philo:"—"},
- philo1:{latin:"Langue des cours et des disputes.",grec:"—",francais:"Dissertation philosophique.",philo:"Logique, critique, métaphysique générale."},
- philo2:{latin:"Thèses du baccalauréat en latin.",grec:"—",francais:"Dissertation philosophique.",philo:"Psychologie, théodicée, morale ; sciences."}
-};
 const MT={latin:"Latin",grec:"Grec",francais:"Français",philo:"Philosophie",histoire:"Histoire et doctrine",anglais:"Anglais",sciences:"Sciences"};
-const MSUB={latin:{img:"virgile",s:"Le latin est la colonne du cours : on le commence dès la première année et on ne le quitte plus."},grec:{img:"homere",s:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard."},francais:{img:"seminaire",s:"Le français se forme par la traduction et l'imitation des grands écrivains du XVIIe siècle."},philo:{img:"thomas",s:"Deux années de philosophie scolastique, selon la doctrine de saint Thomas."}};
 const TY={officiel:"Texte officiel",manuel:"Manuel",auteur:"Auteur expliqué",doctrine:"Doctrine de l'enseignement",temoin:"Histoire et témoignage"};
 const RATIO="Prescrit par le Ratio de 1599", PAQ="Cité par Mgr Paquet (1909)";
 const B=[
@@ -400,29 +392,6 @@ const B=[
 const LATIN=new Set(["r1606","r1832","pach","inst","alv","soar","gret","cand","diis","epit","vir","dem","zig","lo1","lo2","thes"]),EN=new Set(["fitz","hug","sch"]);
 B.forEach(b=>b.lg=EN.has(b.id)?"en":LATIN.has(b.id)?"la":"fr");
 const GEN=[{h:"Le Ratio de 1599 prescrit",items:[["alv","la grammaire latine du P. Alvarez"],["soar","la rhétorique du P. Soarez (« Cyprien »)"],["cic","Cicéron, dont le style doit être pris presque seul"]]},{h:"Les maîtres jésuites ont laissé",items:[["jouv","la méthode du professeur"],["cand","le manuel de rhétorique de l'élève"],["diis","la fable pour lire les poètes"],["grad","le dictionnaire du versificateur"],["gret","la grammaire grecque des collèges"]]},{h:"Mgr Paquet (1909) s'appuie sur",items:[["leo","Léon XIII, Depuis le jour"],["fou","Fouillée, Les études classiques et la démocratie"],["sch","Schwickerath, Jesuit Education"],["roch","Rochemonteix, Le collège de La Flèche"],["dup","Mgr Dupanloup"],["roll","Rollin, qu'il nomme d'après Rochemonteix"]]}];
-const DETAIL={
- rhetorique:{
-  intro:"La Rhétorique couronne les humanités. Pendant cinq années, l'élève a appris la langue, puis la poésie, puis le goût ; il apprend maintenant à s'en servir, en composant un discours qui instruise, qui plaise et qui touche. Le Ratio nomme cette fin <span class=\"lat\">eloquentia perfecta</span>, l'éloquence accomplie, qui unit la parole, la pensée et la vertu.",
-  def:"<b>La rhétorique</b> est l'art de bien dire, c'est-à-dire de parler de manière à persuader. Elle se divise en cinq parties : l'invention, qui trouve les arguments ; la disposition, qui les ordonne ; l'élocution, qui les exprime ; la mémoire, qui les retient ; l'action, qui les prononce. Instruire, plaire et toucher sont, selon Cicéron, les trois devoirs de l'orateur.",
-  goals:["Connaître les préceptes des cinq parties de la rhétorique","Analyser un discours modèle : plan, preuves, figures, mouvements","Composer un discours complet, en latin et en français","Prononcer en public : déclamations et académies"],
-  latin:["Cicéron : Catilinaires, Pro Archia, Pro Milone, De oratore","Quintilien : Institution oratoire, livres choisis","Tite-Live : discours des grands personnages","Horace : Odes et Art poétique"],
-  grec:["Démosthène : Philippiques, Sur la couronne","Homère : chants choisis","Platon : dialogues choisis","Les Pères grecs : saint Jean Chrysostome"],
-  fr:["Bossuet : Oraisons funèbres, Sermons","Corneille et Racine : tragédies","Boileau : Art poétique","Les orateurs et poètes canadiens, d'après M. Camille Roy"],
-  ex:["Le discours latin, à l'imitation de Cicéron","La dissertation littéraire en français","L'analyse d'un discours modèle","La traduction d'un passage de Démosthène","La déclamation devant la classe et les séances publiques"],
-  end:"Dans les collèges affiliés à l'Université Laval, puis à l'Université de Montréal, l'année se terminait par un premier examen universitaire, le baccalauréat de rhétorique. Les élèves donnaient aussi des séances publiques, dont le Petit Séminaire de Québec a conservé les programmes.",
-  qz:["Quelle est la fin de la classe de Rhétorique ?","Qu'est-ce que la rhétorique ?","En combien de parties se divise-t-elle ? Nommez-les.","Quels sont les trois devoirs de l'orateur ?","Quel manuel de rhétorique le Ratio fait-il suivre ?","Quels discours de Cicéron explique-t-on dans cette classe ?","Quel orateur grec lui est comparé ?","Quel est le modèle de l'éloquence française ?","Qu'appelle-t-on une académie ?","Par quel examen se terminait l'année ?"]
- }
-};
-const MD={
- latin:{
-  intro:"Le latin est comme la colonne du cours. On le commence dès la première année et on ne le quitte plus : il sert à apprendre la grammaire, puis la poésie, puis l'éloquence, puis la philosophie, enseignée elle-même en latin.",
-  why:"Traduire du latin, c'est apprendre à penser. La langue procède par flexions ; elle est concise, et chaque terminaison y compte. L'élève doit analyser avant de comprendre, puis chercher en français le mot propre. Cet exercice, répété huit années durant, forme l'exactitude de l'esprit ; c'est pourquoi Mgr Paquet loue le latin «\u00a0par son énergie, sa précision, son relief\u00a0».",
-  steps:{elements:"Les formes : déclinaisons, conjugaisons, premiers mots. On lit l'Epitome historiae sacrae, dans la grammaire de Lhomond, ou jadis dans l'abrégé d'Alvarez.",syntaxe:"Les accords et les cas ; les propositions. On lit le De viris illustribus et Cornélius Népos.",methode:"La syntaxe complète. On lit César et les fables de Phèdre ; la grammaire est celle de Burnouf.",versification:"La prosodie et la mesure des vers. On lit Ovide et les Bucoliques ; on compose les premiers vers latins, le Gradus à la main.",["belles-lettres"]:"La lecture littéraire. On lit l'Énéide, Horace, Tite-Live et les lettres de Cicéron.",rhetorique:"L'éloquence. On lit les discours de Cicéron, le De oratore, Quintilien et Tacite ; on compose des discours latins.",philo1:"Le latin devient langue de travail : cours, manuels et disputes de philosophie (Demers, Zigliara, Lortie).",philo2:"Même usage en morale et en métaphysique ; les thèses du baccalauréat sont rédigées en latin."},
-  exs:[["Le thème","On traduit du français en latin ; il oblige à posséder la grammaire de l'intérieur."],["La version","On traduit du latin en français ; elle oblige à comprendre, puis à bien écrire."],["Les vers latins","On compose des hexamètres ; ils obligent à connaître la quantité de chaque syllabe."],["La récitation","On apprend par cœur les règles et les grands textes."]],
-  qz:["Pourquoi le latin est-il appelé la colonne du cours ?","Par quel livre commence la lecture du latin ?","Quelle grammaire le Ratio impose-t-il ?","Qu'est-ce qu'un thème ? une version ?","À quoi sert le Gradus ad Parnassum ?","En quelle classe compose-t-on des vers latins ?","Quels auteurs lit-on en Belles-Lettres ?","Pourquoi le latin forme-t-il l'exactitude de l'esprit ?"]
- }
-};
-const MS={grec:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard : on apprend la grammaire (celle de Gretser jadis, celle de Burnouf ensuite), puis on lit Xénophon, Homère, Démosthène et Platon dans les éditions juxtalinéaires.",francais:"Le français se forme par la traduction et l'imitation. On y lit les classiques du XVIIe siècle et, à la fin du cours, les auteurs canadiens, d'après le manuel de M. Camille Roy.",philo:"On y consacre deux années de philosophie scolastique selon saint Thomas : logique, métaphysique, psychologie, théodicée et morale. Les manuels sont latins, de Demers (1835) à Lortie (1917) ; le français s'impose à partir des années 1940."};
 
 /* Planches : la gravure en tête de chaque page, et celles qui suivent un titre de section (indice du <h2>) */
 const PLX={
@@ -995,9 +964,9 @@ const SUBMATCH={latin:["latin"],grec:["grec"],francais:["francais"],histoire:["h
 const bById=Object.fromEntries(B.map(b=>[b.id,b]));
 LV.forEach(l=>{if(CLSX[l.id])l.rl=CLSX[l.id].ratio});
 const cap=m=>`${esc(m.t)}. — ${esc(m.a.charAt(0).toUpperCase()+m.a.slice(1))}, ${esc(m.d)}.`;
-const plate=k=>{k=IK(k);const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy"${m.pos?` style="object-position:${m.pos}"`:""}><figcaption>${cap(m)}</figcaption>`:""};
+const plate=k=>{const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"${m.pos?` style="object-position:${m.pos}"`:""}><figcaption>${cap(m)}</figcaption>`:""};
 let PLN=0;
-const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const kk=IK(k),m=IMG[kk];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
+const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const m=IMG[k];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
 /* numéros de paragraphe, dans la marge de gauche ; #page-pN cite un paragraphe */
 const numerote=(root,key)=>{let n=0;root.querySelectorAll("p").forEach(p=>{if((p.className&&p.className!=="dc")||p.closest("figure,table,.book,.notes,.colophon,.pager,.chiffres,.note,details,.lead"))return;n++;p.classList.add("np");p.id=key+"-p"+n;p.insertAdjacentHTML("afterbegin",`<a class="pn" href="#${key}-p${n}" title="Paragraphe ${n} : lien à citer" aria-label="Paragraphe ${n}">${n}</a>`)})};
 const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
@@ -1010,7 +979,7 @@ document.querySelectorAll("[data-fronti]").forEach(f=>{const m=IMG[f.dataset.fro
   ["37","heures d'examen écrit pour le baccalauréat, sans livres ni notes, sous un pseudonyme",s("lav","Annuaire de l'Université Laval, 1888-1889, p. 132")],
   ["⅔","des points exigés à chacun des deux examens pour être bachelier ès arts",s("lav","Ibid., p. 131-132")]];
  const po=[["latin","virgile","Latin"],["grec","homere","Grec"],["francais","fenelon","Français"],["histoire","franquelin","Histoire"],["philo","thomas","Philosophie"],["college","smarie1919","Le collège"]];
- $("seuil").innerHTML=`<h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Entrer au collège</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
+ $("seuil").innerHTML=`<h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Entrer au collège</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
 $("nbook").textContent=B.length+" ouvrages";
 
 
@@ -1032,7 +1001,7 @@ $("clsList").innerHTML=LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l
 /* concordance des classes */
 const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","— (art métrique)"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Cursus philosophicus"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Cursus philosophicus"]};
 const concTable=()=>`<div class="scroll"><table class="rtab" style="min-width:560px"><thead><tr><th>Collège Sainte-Marie, 1919</th><th>Petit Séminaire de Québec, 1863</th><th>Petit Séminaire de Montréal, vers 1800</th><th><i>Ratio</i></th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th><td>${CONC[l.id][0]}</td><td>${CONC[l.id][1]}</td><td><i>${CONC[l.id][2]}</i></td></tr>`).join("")}</tbody></table></div>`;
-$("planches").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${cap(m)} ${esc(m.l)}. ${esc(m.lic||"")}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
+$("planches").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"><figcaption>${cap(m)} ${esc(m.l)}. ${esc(m.lic||"")}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
 {const N=Notes();$("beau").innerHTML=`<div class="colophon">`+N.put(`<p class="sc red center" style="margin-bottom:.4em">De la beauté de ces pages</p><p>Saint Thomas d'Aquin enseigne que trois choses sont requises à la beauté : « premièrement l'intégrité ou perfection, car les choses tronquées sont laides par là même ; puis la proportion due, ou harmonie ; et enfin la clarté » (nous traduisons).<em> Ad pulchritudinem tria requiruntur : primo quidem integritas sive perfectio […] et debita proportio sive consonantia ; et iterum claritas.</em>{tho|Ia, q. 39, a. 8}</p><p class="small">On a voulu que ce livre y réponde. L'intégrité : chaque page a sa planche, son texte et ses notes, et rien n'y est avancé sans autorité. La proportion : une seule colonne, d'une largeur propre à la lecture, et des titres dont les grandeurs s'accordent entre elles ; sur grand écran, les notes et les planches passent dans les marges, comme aux livres anciens. Pour l'étude, les paragraphes sont numérotés dans la marge de gauche : le numéro donne l'adresse du passage, qu'on peut copier pour le citer. La clarté enfin, que doivent procurer le papier, l'encre, le rouge des rubriques et l'or discret des fleurons, sans jamais distraire le lecteur de sa lecture.</p>`)+N.html().replace(/<h2[^>]*>Notes et sources<\/h2>/,"")+`</div>`}
 
 
