@@ -15,10 +15,8 @@
 
 ## 17 déc. 2026 — Hiérarchie des sources
 - INSTRUCTIONS.md : saint Thomas d'Aquin, le Ratio Studiorum et Lionel Groulx placés au sommet comme maîtres à penser ; ils se citent d'après leur texte, jamais de mémoire. Textes de saint Thomas et de Groulx encore à verser dans sources/textes.
+- 2026-12-17 : embellissement (fil « Embellir le site ») : frontispice en regard de la page de titre ; « Le cours en quatre chiffres » et « Entrer au collège » sur l'accueil ; une planche numérotée en tête de chaque matière, classe et page, et après certains titres ; lettrines ; fleurons dorés. 13 images ajoutées (Wikimedia Commons, licence notée dans IMG.lic et sur la page des crédits). Tableaux : auteurs à traduire classe par classe (q63) sur #auteurs ; examen du baccalauréat ès arts (lav p. 131-132) sur #programme. Note « De la beauté de ces pages » (saint Thomas, Ia q. 39 a. 8, clé tho, texte latin Marietti 1926 versé dans sources/textes/tho.txt). 153 extraits retrouvés sur 153.
 
 ## 17 déc. 2026 — Dépôt GitHub
 - Dossier versé dans le dépôt GitHub RexBergy/cours-classique (public, pour GitHub Pages). Les leçons de latin (archives/lecons-latin) restent hors du dépôt, dans l'archive zip.
-
-## 17 déc. 2026 — Dépôt GitHub
-- Dossier versé dans le dépôt GitHub RexBergy/cours-classique (public, pour GitHub Pages). Les leçons de latin (archives/lecons-latin) restent hors du dépôt, dans l'archive zip.
-- Version embellie approuvée par Philippe (18 h 44 UTC) et versée dans le dépôt.
+- Version embellie approuvée par Philippe (17 déc., 13 h 44, heure de Québec) et versée dans le dépôt.

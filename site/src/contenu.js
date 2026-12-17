@@ -1,5 +1,6 @@
 /* ===== Contenu rédigé d'après les sources ; chaque note {clé|lieu} renvoie à SRC ===== */
 const SRC={
+ tho:{t:"Saint Thomas d'Aquin, Summa theologica, t. I, Turin, Marietti, 1926",u:"https://archive.org/details/sthomaeaquinatis0001thom"},
  s19:{t:"Prospectus du Collège Sainte-Marie, Montréal, 1919",u:"https://archive.org/details/cihm_79267"},
  q63:{t:"Programme des études du Petit Séminaire de Québec, Québec, A. Côté, 1863",u:"https://archive.org/details/cihm_47543"},
  q39:{t:"Programme abrégé du cours d'études du Petit Séminaire de Québec pour l'année 1838-1839",u:"https://archive.org/details/cihm_47505"},

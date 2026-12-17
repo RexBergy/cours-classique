@@ -1,0 +1,1778 @@
+Saint Thomas d'Aquin, Summa theologica, t. I (Prima pars), Turin, Marietti, 1926. Extrait : Ia, q. 39 (p. ~250-270). Texte OCR d'archive.org, identifiant sthomaeaquinatis0001thom.
+
+QUESTIO  XXXIX. 
+
+DE  PERSONIS  AD  ESSENTIAM  RELATIS, 
+IN  OCTO  ARTICULOS  DIVISA. 
+
+Post  ea  quae  de  personis  divinis  absolute  tra¬ 
+ctata  sunt,  considerandum  restat  de  persone- 
+iu  comparatione  ad  essentiam,  et  ad  propriis 
+tates,  et  ad  actus  notionales,  et  de  compara¬ 
+tione  ipsarum  ad  invicem.  —  Quantum  igitur 
+ad  primum  horum,  octo  quaeruntur:  1.  Utrum 
+essentia  in  divinis  sit  idem  quod  persona.  — 
+2.  Utrum  dicendum  sit  quod  tres  personae  sunt 
+unius  essentiae.  —  3.  Utrum  nomina  essentia¬ 
+lia  praedicanda  sint  de  personis  in  plurali, 
+vel  in  singulari.  —  4.  Utrum  adjectiva  notio- 
+nalia,  aut  verba,  vel  participia,  praadicari  pos- 
+Bint  de  nominibus  essentialibus  concretive  ac¬ 
+ceptis.  —  5  Utrum  praedicari  possint  de  no¬ 
+minibus  essentialibus  in  abstracto  acceptis. 
+
+—  6.  Utrum  nomina  personarum  praedicari 
+possint  de  nominibus  essentialibus  concretis. 
+
+—  7.  Utrum  essentialia  attributa  sint  appro- 
+priauda  personis.  — 8.  Quod  attributum  cuique 
+personae  debeat  appropriari. 
+
+ART.  I.  —  UTRUM  IN  DIVINI8  ESSENTIA 
+SIT  IDEM  QUOD  PERSONA 
+
+De  his  etiam  sup.  quaest.  m,  art.  3,  ut  et  Sent.  i, 
+dist.  34,  quaest.  i,  art.  1. 
+
+Ad  primum  sic  proceditur.  1.  Yidetur 
+quod  in  divinis  essentia  non  sit  idem 
+
+hominis,  quasi  ab  ipso  procedat,  sed  quod  ab 
+ipso  habeatur. 
+
+(7)  Ex  hoc  articulo  habes  quomodo  per  ra¬ 
+tionem  confundas  ex  una  parte  hsereticos  qui 
+substantias  ab  essentia  separarunt,  ut  mani- 
+chaeos  qui  duo  principia  admittebant,  arianos 
+qui  Patris  et  Filii  consubstantialitatem  negarunt, 
+Macedonium  et  Marathonium  qui  Spiritum  san¬ 
+ctum  creaturam  esse  asseruerunt,  tritheitas  qui 
+tres  deos  confitebantur  et  ex  alia  parte  hajreti- 
+cos  qui  personas  confundebant,  ut  Simonem, 
+
+
+QUJBST.  XXXIX,  ART.  I  255 
+
+
+quod  persona.  In  quibuscumque  enim 
+essentia  est  idem,  quod  persona,  seu 
+suppositum,  oportet  quod  sit  tantum 
+unum  suppositum  unius  naturae;  ut  pa¬ 
+tet  in  omnibus  substantiis  separatis  l. 
+Eoruin  enim  quae  sunt  idem  re,  unum 
+multiplicari  non  potest  quin  multipli¬ 
+cetur  et  reliquum.  Sed  in  divinis  est 
+una  essentia  et  tres  personae;  ut  ex 
+supra  dictis  patet  (quaest.  xxvni,  art.  3, 
+et  quaest.  xxx,  art.  2).  Ergo  essentia  non 
+est  idem  quod  persona. 
+
+2.  Praeterea,  affirmatio  et  negatio  non 
+verificantur  simul  de  eodem.  Sed  affir¬ 
+matio  et  negatio  verificantur  de  essen¬ 
+tia  et  persona ;  nam  persona  est  distin¬ 
+cta,  essentia  vero  non  est  distincta. 
+Ergo  persona  et  essentia  non  sunt  idem. 
+
+3.  Praeterea,  nihil  subjicitur  sibi  -ipsi. 
+Sed  persona  subjicitur  essentiae :  unde 
+suppositum  vel  hypostasis  nominatur. 
+Ergo  persona  non  est  idem  quodessentia. 
+
+Sed  contra  est,  quod  Augustinus  dicit5: 
+“  Cum  dicimus  personam  Patris,  non 
+aliud  dicimus  quam  substantiam  Patris.  „ 
+
+CONCLUSIO.  —  Cum  persona  sit  re¬ 
+latio  subsistens  in  divina  natura,  idem 
+realiter  est  quod  divina  essentia;  distin¬ 
+guuntur  tamen  personae  divinae  inter 
+se  realiter,  ratione  opipositae  realis  re¬ 
+lationis. 
+
+[Respondeo  dicendum  quod  conside¬ 
+rantibus  divinam  simplicitatem,  quaestio 
+ista  in  manifesto  habet  veritatem.  Osten¬ 
+sum  est  enim  supra  (quaest.  in,  art.  3) 
+quod  divina  simjfiicitas  hoc  requirit 
+quod  in  Deo  sit  idem  essentia  et  suppo¬ 
+situm;  quod  in  substantiis  intellectua¬ 
+libus  nihil  est  aliud  quam  persona.  Sed 
+difficultatem  videtur  ingerere,  quod, 
+multiplicatis  personis  divinis,  essentia 
+retinet  unitatem.  Et  quia,  ut  Boetius 
+dicit 3,  relatio  multiplicat  personarum 
+trinitatem,  posuerunt  aliqui  boc  modo 
+in  divinis  differre  essentiam,  et  perso¬ 
+nam,  quo  et  relationes  dicebant  esse 
+assistentes 4,  considerantes  in  relatio¬ 
+nibus  solum  quod  ad  alterum  sunt,  et 
+non  quod  res  sunt.  —  Sed,  sicut  sujora 
+
+Valentianum  ,  Praxeam  ,  Noetum  ,  Sabellium  , 
+Priscillianum  et  omnes  alios  qui  generatim  pa- 
+tripassiani  fuerunt  vocati,  quia  Patrem  incarna¬ 
+tum  et  passum  supponebant. 
+
+(1)  Nimirum  in  angelis  qui  substantiae  sepa¬ 
+ratae  dicuntur  et  unius  naturae  supposita  singula 
+esse,  quia  singuli  suam  speciem  constituunt; 
+Ut  infra  suo  loco  dicetur  (quaest.  l,  art.  4). 
+
+(2)  De  Trin.  lib.  vi,  cap.  7.  (3;  De  Trin.  lib.  i. 
+
+
+ostensum  est  (quaest.  xxvni,  art.  2),  sic¬ 
+ut  relationes  in  rebus  creatis  acciden- 
+taliter  insunt,  ita  in  Deo  sunt  ipsa  es¬ 
+sentia  divina.  Ex  quo  sequitur  quod  in 
+Deo  non  sit  aliud  essentia,  quam  per¬ 
+sona,  secundum  rem ;  et  tamen  quod 
+personae  realiter  ab  invicem  distinguan¬ 
+tur.  Persona  enim,  ut  dictum  est  supra 
+(quaest.  xxix,  art.  4),  signifi,cat  relationem 
+prout  est  subsistens  in  natura  divina  5. 
+Relatio  autem  ad  essentiam  comparata 
+non  differt  re,  sed  ratione  tantum.  Com¬ 
+parata  autem  ad  oppositam  relationem, 
+habet  virtute  oppositionis  realem  di¬ 
+stinctionem.  Et  sic  remanet  una  essen¬ 
+tia,  et  tres  personae. 
+
+Ad  primum  ergo  dicendum ,  quod  in 
+creaturis  non  potest  esse  distinctio  sup¬ 
+positorum  per  relationes,  sed  oportet 
+quod  sit  per  essentialia  principia  6;  quia 
+relationes  non  sunt  subsistentes  in  crea¬ 
+turis.  In  divinis  autem  relationes  sunt 
+subsistentes.  Et  ideo,  secundum  quod 
+habent  opposi tionem  ad  invicem,  pos¬ 
+sunt  distinguere  supposita.  Neque  ta¬ 
+men  distinguitur  essentia;  quia  relatio¬ 
+nes  ipsae  non  distinguuntur  ab  invicem, 
+secundum  quod  sunt  realiter  idem  cum 
+essentia. 
+
+Ad  secundum  dicendum,  quod  inquan- 
+tum  essentia  et  persona  in  divinis  dif¬ 
+ferunt  secundum  intelligentiae  rationem, 
+sequitur  quod  aliquid  possit  affirmari 
+de  uno  quod  negatur  de  altero ;  et  per 
+consequens  quod  supposito  uno  non 
+supponatur  alterum. 
+
+Ad  tertium  dicendum,  quod  rebus  di¬ 
+vinis  nomina  imponimus  secundum  mo¬ 
+dum  rerum  creatarum;  ut  supra  dictum 
+est  (quaest.  xnr,  art.  1  et  3).  Et  quia  na¬ 
+turae  rerum  creatarum  individuantur 
+per  materiam  quae  subjicitur  naturae 
+speciei,  inde  est  quod  individua  dicun¬ 
+tur  subjecta,  vel  supposita,  vel  hypo¬ 
+stases.  Et  propter  hoc  etiam  divinae 
+personae  supposita  vel  hypostases  no¬ 
+minantur  ;  non  quod  ibi  sit  aliqua  sup- 
+positio ,  vel  subjectio  secundum  rem, 
+
+(4)  Ita  Gilbertus  Porretanusut  supra  (q.  xxvni); 
+ubi  ojus  etiam  damnatio  in  concilio  Rhemensi 
+cum  ejusdem  palinodia  vel  erroris  confessione 
+ac  revocatione  notata  est. 
+
+(5)  Nihil  ergo  subsistens  in  natura  divina  nisi 
+ratione  personas  dici  potest;  nec  absoluta  ulla 
+subsistentia. 
+
+(6)  Por  hanc  scilicet  materiam,  et  per  hanc 
+formam ;  quae  sunt  constitutiva  principia  parti¬ 
+cularis  essentiae,  sive  individui  essentiam  parti¬ 
+cularem  includentis. 
+
+
+2ob  PARS  PRIMA 
+
+
+ART.  II.  —  UTRUM  SIT  DICENDUM 
+TRES  PERSONAS  ESSE  UNIUS  ESSENTIA  i 2. 
+
+Do  his  etiam  Sent.  i,  dist.  34,  quaest.  i,  art.  2. 
+
+Ad.  secundum  sic  proceditur.  1.  Vide¬ 
+tur  quod  non  sit  dicendum,  tres  perso¬ 
+nas  esse  unius  essentiae.  Dicit  enim 
+Hilarius  in  lib.  de  Synodis  3  quod  “  Pater 
+et  Filius  et  Spiritus  sanctus  sunt  qui¬ 
+dem  per  substantiam  tria;  per  conso¬ 
+nantiam  vero,  unum.  „  Sed  substantia 
+Dei  est  ejus  essentia.  Ergo  tres  personae 
+non  sunt  unius  essentiae. 
+
+2.  Praeterea,  non  est  affirmandum  ali¬ 
+quid  de  divinis  quod  auctoritate  Scri¬ 
+pturae  sacrae  non  est  expressum ,  ut 
+patet  per  Dionysium  s.  Sed  nunquam  in 
+Scriptura  sacra  exprimitur,  quod  Pater 
+et  Filius  et  Spiritus  sanctus  sunt  unius 
+essentiae.  Ergo  hoc  non  est  asserendum. 
+
+3.  Praeterea, -natura  divina  est  idem 
+quod  essentia.  Sufficeret  ergo  dicere 
+quod  tres  personae  sunt  unius  naturae. 
+
+4.  Praeterea,  non  consuevit  dici  quod 
+persona  sit  essentiae,  sed  magis  quod 
+essentia  sit  personae.  Ergo  neque  con¬ 
+venienter  videtur  dici  quod  tres  personae 
+sunt  unius  essentiae. 
+
+5.  Praeterea,  Augustinus  dicit  4  quod 
+“  non  dicimus  tres  personas  esse  ex  una 
+essentia,  ne  intelligatur  in  divinis  aliud 
+esse  essentia  et  persona.  „  Sed  sicut  prae¬ 
+positiones  sunt  transitivae,  ita  et  obli¬ 
+quae.  Ergo  pari  ratione  non  est  dicendum 
+quod  tres  personae  sunt  unius  essentiae. 
+
+6.  Praeterea,  id  quod  potest  esse  erro¬ 
+ris  occasio,  non  est  in  divinis  dicendum. 
+Sed  cum  dicuntur  tres  personae  unius 
+essentiae,  vel  substantiae,  datur  erroris 
+occasio.  Quia,  ut  Hilarius  dicit  5,  “  Una 
+substantia  Patris  et  Filii  praedicata,  aut 
+unum  qui  duas  nuncupationes  habet, 
+subsistentem  significat ;  aut  divisam 
+unam  substantiam  duas  imperfectas  fe¬ 
+cisse  substantias  ;  aut  tertiam  priorem 
+
+(1)  D.ogma  catholicum  sic  a  concilio  Constan- 
+tinopolitano  quinto  (cap.  1)  fuit  definitum  :  s» 
+quis  non  con/lletur  Patris  et  Filii  et  Spiritus  sancti 
+unam  esse  naturam ,  sive  essentiam,  unam  virtutem 
+et  potestatem ;  Trinitatem  consubstantialem,  unam 
+deitatem  in  tribus  subsistentiis  sive  personis  ado¬ 
+randam  ,  anathema  sit.  Abbas  Joachim  ,  qui  de 
+divinis  unitatem  non  veram  et  propriam,  sed 
+quasi  collectivam  et  similitudinariam  tantum 
+agnoverat,  a  concilio  Lateranensi,  extra  de  Sum. 
+Trin.  et  fide  cathol..  fuit  damnatus. 
+
+(2)  Exponendo  Antiochenae  Synodi  fidem,  sive 
+Symbolum  ibi  a  97  episcopis  qui  adfuerunt  ex¬ 
+
+positum.  (3)  De  div.  nom.  cap.  1. 
+
+(4)  De  Trin.  lib.  vn,  cap.  6. 
+
+(5)  In  lib.  de  Synodis  ad  can.27. 
+
+
+substantiam,  quae  a  duobus  et  usurpata 
+sit  et  assumpta.  ,  Non  est  ergo  dicen¬ 
+dum  tres  personas  esse  unius  substantiae. 
+
+Sed  contra  est,  quod  Augustinus  dicit 6 
+quod  hoc  nomen  Homousion  7,  quod  in 
+concilio  Nicaeno  adversus  arianos  fir¬ 
+matum  est,  idem  significat  quod  tres 
+personas  esse  unius  essentiae. 
+
+CONCLUSIO.  —  Essentia  divina,  cum 
+in  divinis  significetur  ut  forma,  erit 
+una  trium  personarum,  quae  tres  erunt 
+unius  essentiae. 
+
+Despondeo  dicendum  quod,  sicut  su¬ 
+pra  dictum  est  (quaest.  xm,  art.  1  et  2), 
+intellectus  noster  res  divinas  nominat, 
+non  secundum  modum  earum,  quia  sic 
+eas  cognoscere  non  potest,  sed  secun¬ 
+dum  modum  in  rehus  creatis  inventum. 
+Et  quia  in  rebus  sensibilibus,  a  quibus 
+intellectus  noster  scientiam  capit,  na¬ 
+tura  alicujus  speciei  per  materiam  in- 
+dividuatur 8,  et  sic  natura  se  habet  ut 
+forma,  individuum  autem  ut  suppositum 
+formae ;  propter  hoc  etiam  in  divinis, 
+quantum  ad  modum  significandi,  essen¬ 
+tia  significatur  ut  forma  trium  perso¬ 
+narum.  Dicimus  autem  in  rebus  creatis 
+formam  quamcumque  esse  ejus  cujus 
+est  forma ;  sicut  sanitatem  vel  pulchri¬ 
+tudinem  esse  hominis  alicujus.  Dem 
+autem  habentem  formam  non  dicimus 
+esse  formae,  nisi  cum  adjectione  alicujus 
+adjectivi  quod  designat  illam  formam ; 
+ut  cum  dicimus :  Ista  mulier  est  egre¬ 
+giae  formae;  iste  homo  est  perfectae  vir¬ 
+tutis.  Et  similiter  quia  in  divinis,  mul¬ 
+tiplicatis  personis ,  non  multiplicatur 
+essentia  9,  dicimus  unam  essentiam  esse 
+trium  personarum,  et  tres  personas  unius 
+essentiae ;  ut  intelligantur  isti  genitivi 
+construi  in  designatione  formae. 
+
+Ad  primum  ergo  dicendum,  qu6d  sub¬ 
+stantia  ibi  sumitur  pro  hypostasi,  et  non 
+pro  essentia  10. 
+
+(6)  In  lib.  iii  contra  Maximinum,  cap.  14. 
+
+(7)  Ex  graeca  voce  opox/mov  sive  bpoovaiov 
+quae  substantiae  identitatem  significat,  et  a  La¬ 
+tinis  per  consubstantialem  exprimitur  contra  hse- 
+resim  arianam  qu®  oAotovciov  tantum,  id  est 
+similem,  non  eumdem  in  substantia  blasphe¬ 
+mabat. 
+
+(8)  Per  materiam  signatam;  signata  autem 
+materia  appellatur,  quia  potius  hujus  quam  il¬ 
+lius  capax  est  quantitatis;  ad  quam  capacitatem' 
+per  dispositiones  antecedentes'  perducitur. 
+
+(9)  Vel  transposita  constructione;  In  divinis 
+non  multiplicatur  essentia,  multiplicatis  perso¬ 
+nis,  etc. 
+
+CIO)  Hinc  Hilarii  sensus  est.  Patrem,  Filium  et 
+
+
+QUiEST.  XXXIX, 
+
+Ad  secundum  dicendum,  quod  licet  tres 
+personas  esse  unius  essentiae,  non  inve¬ 
+niatur  m  sacra  Scriptura  per  haec  verba; 
+invenitur  tamen  quantum  ad  hunc  sen¬ 
+sum;  sicut  ibi  1 :  Ego  et  Pater  unum  su¬ 
+mus.  Et  J:  Ego  in  Patre,  et  Pater  in  me 
+est.  Et  per  multa  alia  haberi  potest  idem. 
+
+Ad  tertium  dicendum,  quod  quia  na¬ 
+tura  designat  principium  actus,  essentia 
+vero  ab  essendo  dicitur,  possunt  dici 
+aliqua  unius  naturae  quae  conveniunt  in 
+aliquo  actu,  sicut  omnia  calefacientia; 
+sed  unius  essentiae  dici  non  possunt, 
+nisi  quorum  est  unum  esse.  Et  ideo  ma¬ 
+gis  exprimitur  unitas  divina  per  hoc 
+quod  dicitur  quod  tres  personae  sunt 
+unius  essentiae,  quam  si  diceretur  quod 
+sunt  unius  naturae  3. 
+
+Ad  quartum-  dicendum,  quod  forma  ab¬ 
+solute  accepta  consuevit  significari  ut 
+ejus  cujus  est  forma,  ut  virtus  Petri.  E 
+converso  autem,  res  habens  formam  ali¬ 
+quam  non  consuevit  significari  ut  ejus, 
+nisi  cum  volumus  determinare  sive  de¬ 
+signare  formam.  Et  tunc  requiruntur 
+duo  genitivi ;  quorum  unus  significet 
+formam,  et  alius  determinationem  for¬ 
+mae;  ut  si  dicatur,  Petrus  est  magnce  mr- 
+tutis.  Yel  etiam  requiritur  unus  geniti¬ 
+vus  habens  vim  duorum  genitivorum ; 
+ut  cum  dicitur,  vir  sanguinum  est  iste,  id 
+est  effusor  multi  sanguinis.  Quia  igitur 
+essentia  divina  significatur  ut  forma 
+respectu  personae,  convenienter  essentia 
+personae  dicitur,  non  autem  e  converso, 
+nisi  aliquid  addatur  ad  designationem 
+essentiae,  ut  si  dicatur  quod  Pater  est 
+persona  divinae  essentiae  4,  vel  quod  tres 
+personae  sunt  unius  essentiae. 
+
+Ad  quintum  dicendum,  quod  haec  prae¬ 
+positio  ex,  vel  de,  non  designat  habitu¬ 
+dinem  causae  formalis,  sed  magis  habi¬ 
+tudinem  causae  efficientis,  vel  materia¬ 
+lis.  Quae  quidem  causae  in  omnibus  di¬ 
+stinguuntur  ab  his  quorum  sunt  causae. 
+Nihil  enim  est  sua  materia,  neque  ali¬ 
+quid  est  suum  principium  activum.  Ali¬ 
+quid  tamen  est  sua  forma;  ut  patet  in 
+omnibus  rebus  immaterialibus.  Et  ideo 
+
+Spiritum  sanctum  esse  tria  quaedam  secundum 
+hypostases,  sive  tria  supposita,  esse  vero  unum 
+per  consonantiam  naturae. 
+
+(1)  Joan.  x,  30.  (2)  Joan.  x,  38. 
+
+(3)  Hinc  etsi  recte  dici  possit,  tres  personas 
+
+unius  esse  naturae,  rectius  attamen  dicitur  quod 
+sint  unius  essentiae.  , 
+
+(4)  Non  est  simpliciter  dicendum  quod  sit 
+persona  essentiae. 
+
+(5)  In  lib.  de  Synodis,  versus  finem. 
+
+S.  Thom*  Summa  Theol.  —  Vol.  T. 
+
+
+ART.  II  ET  III  257 
+
+per  hoc  quod  dicimus  tres  personas  unius 
+essentiae,  significando  essentiam  in  habi¬ 
+tudine  formae  non  ostenditur  aliud  esse 
+essentia  quam  persona ;  quod  ostende¬ 
+retur,  si  diceremus  tres  personas  ex  eadem 
+essentia. 
+
+Ad  sextum  dicendum,  quod  sicut  Hila¬ 
+rius  dicit  5 :  “  Male  sanctis  rebus  prae¬ 
+judicatur,  si,  quia  non  sanctae  8  a  qui¬ 
+busdam  habentur,  esse  non  debeant. 
+Male  intelligitur  Homousion,  quid  ad 
+me  bene  intelligontem?  „  Et  supra:  “  Sit 
+ergo  una  substantia  ex  una  geniti  pro¬ 
+prietate;  non  sit  autem  ex  portione, 
+aut  ex  unione,  aut  ex  communione.  „ 
+
+ART.  III.  —  UTRUM  NOMINA  ESSENTIALIA 
+
+PRODICENTUR  SINGULARITER  DE  TRIBUS 
+
+PERSONIS  7. 
+
+De  his  etiam  Sent.  I,  ctist.  4,  art.  2  ad  5.  Et  super 
+Boetium,  De  Trin.  qusest.  i,  art.  4. 
+
+Ad  tertium  sic  proceditur.  1.  Videtur 
+quod  nomina  essentialia,  ut  hoc  nomen, 
+Deus,  non  praedicentur  singulariter  de 
+tribus  personis,  sed  pluraliter.  Sicut 
+enim  homo  significatur  ut  habens  hu¬ 
+manitatem,  ita  Deus  significatur  ut  ha¬ 
+bens  deitatem.  Sed  tres  personae  sunt 
+tres  habentes  deitatem.  Ergo  tres  xier- 
+sonae  snnt  tres  dii. 
+
+2.  Praeterea,  Gen.  i,  ubi  dicitur :  In 
+principio  Deus  creavit  caelum  et  terram , 
+hebraica  veritas  8  habet  Eloliim ;  quod 
+potest  interpretari  dii  sive  judices :  et 
+hoc  dicitur  propter  pluralitatem  perso¬ 
+narum.  Ergo  tres  personae  sunt  plures 
+dii,  et  non  unus  Deus. 
+
+3.  Praeterea,  hoc  nomen,  res,  cum  ab¬ 
+solute  dicatur,  videtur  ad  substantiam 
+pertinere.  Sed  hoc  nomen  pluraliter 
+praedicatur  de  tribus  personis.  Dicit 
+enim  Augustinus 0 :  u  Eos  quibus  fruen- 
+dum  est,  sunt  Pater  et  Eilius  et  Spiri¬ 
+tus  sanctus.  „  Ergo  et  alia  nomina  es¬ 
+sentialia  pluraliter  praedicari  possunt 
+de  tribus  personis. 
+
+4.  Praeterea,  sicut  hoc  nomen,  Deus, 
+significat  habentem  deitatem,  ita  hoo 
+nomen,  persona ,  significat  subsistentem 
+in  natura  aliqua  intellectuali.  Sed  dici- 
+
+(6)  Vel  non  sancte  habentur ,  id  est,  non  cum 
+ea  sanctitate  tractantur  qua  dign®  sunt ;  ut  ego 
+quidem  legi  malim. 
+
+(7)  Hic  docet  B.  Thomas  nomina  essentialia, 
+si  substantiva  sint,  praedicari  tantum  singulariter 
+de  personis  divinis ;  adjectiva  vero  pluraliter. 
+
+(8)  Vel  editio  hebraica,  quae  dicitur  hic  he¬ 
+braica  veritas,  quia  primitiva  est  sive  originalis 
+editio  ad  quam  aliae  omnes  componi  debent. 
+
+(9)  De  doct.  Christiana,  lib.  i,  cap.  5. 
+
+17 
+
+
+258  pars 
+
+mus  tres  personas.  Ergo  eadem  ratione 
+dicere  possumus  tres  Deos. 
+
+Sed  contra  est,  quod  dicitur  1 2 :  Audi, 
+Israel,  Dominus  Deus  tuus,  Deus  unus  est. 
+
+CONCLUSIO.  —  Nomina  essentialia 
+substantiva  in  divinis,  in  singulari  tan¬ 
+tum  praedicantur  de  personis ;  nomina 
+vero  adjectiva  in  plurali  tantum. 
+
+Respondeo  dicendum  quod  nominum 
+essentialium  s  quasdam  significant  essen¬ 
+tiam  substantive ,  quaedam  vero  adje¬ 
+ctive.  Ea  quidem  quae  substantive  es¬ 
+sentiam  significant,  praedicantur  de  tri¬ 
+bus  personis  singulariter  tantum,  et  non 
+pluraliter  :  quae  vero  adjective  essentiam 
+significant,  praedicantur  de  tribus  per¬ 
+sonis  in  plurali.  Cujus  ratio  est ,  quia 
+nomina  substantiva  significant  aliquid 
+per  modum  substantiae;  nomina  vero 
+adjectiva  significant  aliquid  per  modum 
+accidentis  quod  inhaeret  subjecto.  Sub¬ 
+stantia  autem  sicut  per  se  habet  esse, 
+ita  per  se  habet  unitatem  vel  multitu¬ 
+dinem.  Unde  et  singularitas  v  fi  plura¬ 
+litas  nominis  substantivi  attenditur  se¬ 
+cundum  formam  significatam  per  nomen  3. 
+Accidentia  autem  sicut  esse  habent  in 
+subjecto,  ita  ex  subjecto  suscipiunt  uni¬ 
+tatem  vel  multitudinem.  Et  ideo  in 
+adjectivis  attenditur  singularitas  et  plu¬ 
+ralitas  secundum  supposita.  In  creatu¬ 
+ris  autem  non  invenitur  una  forma  in 
+pluribus  suppositis,  nisi  unitate  ordinis, 
+ut  forma  multitudinis  ordinatae  4.  Unde 
+nomina  significantia  talem  formam,  si 
+sint  substantiva,  praedicantur  de  pluri¬ 
+bus  in  singulari ;  non  autem,  si  sint 
+adjectiva.  Dicimus  enim  quod  multi  ho¬ 
+mines  sunt  collegium,  vel  exercitus,  aut 
+populus :  dicimus  tamen  quod  plures 
+homines  sunt  collegiati.  In  divinis  au¬ 
+tem  essentia  divina  significatur  per 
+
+(1)  Deuter.  vi,  4. 
+
+(2)  Id  est  ad  essentiam  pertinentium  prout 
+abstractim  a  personis  intell igitur  vel  intelligi 
+potest;  qualia  sunt  illa  nomina  quas  tametsi 
+personae  plures  in  divinis  non  essent  ex  hypo- 
+thesi  impossibili  data,  Deo  nihilominus  conve¬ 
+nirent;  ut  esse  sapientem,  omnipotentem  et 
+similia. 
+
+(3)  Non  vult  hic  docere  B.  Thomas  quod  ad 
+multiplicationem  nominis  substantivi  sufficiat 
+multiplicatio  formarum,  sed  mens  illius  estquod 
+non  sufficiat  multiplicatio  suppositorum  sicut  in 
+adjectivis,  ad  hoc  ut  nomina  substantiva  dican¬ 
+tur  pluraliter,  sed  requiritur  etiam  formarum 
+multiplicatio. 
+
+(4)  Ordinata;  sic  vocatur  multitudo  ad  illius 
+
+differentiam  quae  confuse  continet,  sicut  est 
+
+coacervatio  lapidum. 
+
+(B)  Unde  cum  sanctus  Athanasius  in  Symbolo 
+
+
+PRIMA 
+
+modum  formse,  ut  dictum  est  (art.  pisec.). 
+Quae  quidem  simplex  est,  et  maxime 
+una,  ut  supra  ostensum  est  (queest.  rii, 
+art.  7,  et  quaest.  ii,  art.  4)  Unde  nomina 
+significantia  divinam  essentiam  substan¬ 
+tive,  singulariter  et  non  pluraliter  de 
+tribus  personis  praedicantur.  Haec  igitur 
+est  ratio  quare  Socratem  et  Platonem 
+et  Ciceronem  dicimus  tres  homines; 
+Patrem  autem  et  Pilium  et  Spiritum 
+sanctum  non  dicimus  tres  Deos,  sed 
+unum  Deum;  quia  in  tribus  suppositis 
+humanae  naturae  sunt  tres  humanitates; 
+in  tribus  autem  personis  est  una  divina 
+essentia.  Ea  verjAuae  significant  essen¬ 
+tiam  adjective,  praedicantur  pluraliter 
+de  tribus,  propter  pluralitatem  suppio- 
+sitorum.  Dicimus  enim  tres  existentes, 
+vel  tres  sapientes,  aut  tres  aeternos,  et 
+increatos,  et  immensos,  si  adjective  su¬ 
+mantur.  Si  vero  substantive  sumantur, 
+dicimus  unum  increatum,  immensum,  et 
+aeternum,  ut  Athanasius  dicit  5 *. 
+
+Ad  primum  ergo  dicendum,  quod  licet 
+Deus  significet  habentem  deitatem,  est 
+tamen  alius  modus  significandi.  Nam 
+Deus  dicitur  substantive,  sed  hahens  dei¬ 
+tatem  dicitur  adjective.  Unde,  licet  sint 
+tres  habentes  deitatem,  non  tamen  sequi¬ 
+tur  quod  sint  tres  dii. 
+
+Ad  secundum  dicendum  ,  quod  diversae 
+linguae  habent  diversum  modum  lo¬ 
+quendi.  Unde  sicut  propter  pluralitatem 
+suppositorum  Graeci  dicunt  tres  hypo¬ 
+stases;  ita  et  in  hebraeo  dicitur  plu¬ 
+raliter  Elohim  e.  Nos  autem  non  dicimus 
+pluraliter  neque  deos  neque  substantias , 
+ne  pluralitas  ad  substantiam  referatur. 
+
+Ad  tertium  dicendum ,  quod  hoc  no¬ 
+men,  res ,  est  de  transcendentibus 7.  Un¬ 
+de  secundum  quod  pertinet  ad  relatio¬ 
+nem,  pluraliter  praedicatur  in  divinis. 
+
+dicit;  Non  tres  cete rm,  sed  unus  celemus.  Sicut 
+non  tres  increati,  nec  tres  immensi,  sed  unus  in- 
+creatus,  et  unus  immensus,  substantive  accipit 
+illas  voces,  adjective  autem  cum  postea  addit: 
+Tuite  tres  personce  coceternx  sibi  sunt  et  coce - 
+quales. 
+
+(6)  Vel  Hebraeorum  usu  pluralis  casus  ob 
+dignitatem  pro  singulari  usurpatur;  ut  Rabbi 
+Aben-F.zra  (id  est  filius  Ezra)  in  eum  locum 
+notat;  Unde  cum  verbo  singulari  jungitur;  quasi 
+singularem  dumtaxat  significationem  inducens. 
+
+(7)  Transcendens  vocatur  quod  imbibitur  in 
+omni  formalitate  rei  de  qua  praedicatur;  ita  ut 
+nihil  sit  in  tali  re,  de  quo  dici  non  possit.  Non 
+modo  ens  est  transcendens,  sed  etiam  ejus 
+proprietates,  scilicet  unitas,  veritas  et  bonitas, 
+sicut  et  vocabula  quae  convertuntur  cum  ente, 
+qualia  sunt  res  et  aliquid,  ut  jam  antea  nota¬ 
+tum  est. 
+
+
+AllT.  III  ET  IT 
+
+
+QUJEST.  XXXIX  , 
+
+Secundum  vero  quod  pertinet  ad  sub¬ 
+stantiam,  singulariter  praedicatur.  Unde 
+Augustinus  dicit  ibidem  1 2  quod  eadem 
+Trinitas  quaedam  summa  res  est. 
+
+Ad  quartum  dicendum ,  quod  forma 
+significata  per  hoc  nomen,  persona,  non 
+est  essentia  vel  natura,  sed  persona¬ 
+litas.  Unde  cum  sint  tres  personalita¬ 
+tes,  id  est  tres  personales  proprietates, 
+in  Patre  et  Filio  et  Spiritu  sancto,  non 
+singulariter,  sed  pluraliter  praedicatur 
+de  tribus. 
+
+ART.  IV.  —  UTRUM 
+NOMINA  ESSENTIALIA  CONCRETA 
+POSSINT  SUPPONERE  PRO  PERSONA  5. 
+
+De  his  etiam  Sent.  i,  dist.  4,  quaest.  ii,  art.  2. 
+
+Ad  quartum  sic  proceditur.  1.  Videtur 
+quod  nomina  essentialia  concretiva  non 
+possunt  supponere  3  pro  persona ;  ita 
+quod  haec  sit  vera:  Deus  genuit  Deum. 
+Quia  ut  sophistae  dicunt,  terminus  sin¬ 
+gularis  idem  significat  et  supponit4.  Sed 
+hoc  nomen,  Deus,  videtur  esse  terminus 
+singularis;  cum  pluraliter  praedicari  non 
+possit,  ut  dictum  est  (art.  praec.).  Ergo 
+cum  significet  essentiam,  videtur  quod 
+supponat  pro  essentia,  et  non  pro  per¬ 
+sona. 
+
+2.  Praeterea ,  terminus  in  subjecto 
+positus  non  restringitur  per  terminum 
+positum  in  praedicato  ratione  significa¬ 
+tionis,  sed  solum  ratione  temporis  con- 
+significati.  Sed  cum  dico,  Deus  creat , 
+hoc  nomen,  Deus,  supponit  pro  essentia. 
+Ergo  cum  dicitur,  Deus  genuit ,  non  po¬ 
+test  iste  terminus,  Deus ,  ratione  prae¬ 
+dicati  notionalis  supponere  pro  per¬ 
+sona. 
+
+3.  Praeterea,  si  haec  est  vera,  Deus 
+genuit ,  quia  Pater  generat,  pari  ratione 
+haec  erit  vera,  Deus  non  generat ,  quia 
+Filius  non  generat.  Ergo  est  Deus  ge¬ 
+nerans,  et  Deus  non  generans  :  et  ita 
+videtur  sequi  quod  sint  duo  dii. 
+
+4.  Praeterea,  si  Deus  genuit  Deum, 
+aut  se  Deum,  aut  alium  Deum.  Sed 
+
+(1)  Loc.  cit.  in  arg. 
+
+(2)  Ex  hoc  articulo  habes  quomodo  per  ratio¬ 
+nem  confundas  haeresim  Calvini  blasphemantis 
+Filium  non  esse  Deum  de  Deo,  neque  ex  sub¬ 
+stantia  Patris,  immo  a  seipso  semper  fuisse  ut 
+esset,  unde  et  illud  Symboli:  Deum  de  Deo, 
+lumen  de  lumine,  Deum  venitu  de  Deo  vero,  ridicu¬ 
+losam  esse  battologiam. 
+
+(3)  Suppositio  est  positio  termini  loco  alicujus 
+de  quo  verificatur,  ut  jam  notatum  est. 
+
+(4)  Id  est  pro  eodem  supponit  quod  signifi¬ 
+
+cat:  Non  sic  autem  communis  qui  supponit  in¬ 
+
+terdum  pro  alio;  quia  naturam  significat,  et  pro 
+
+
+259 
+
+non  se  Deum ;  quia,  ut  Augustinus  di¬ 
+cit  5,  nulla  res  generat  seipsam:  neque 
+alium  Deum ;  quia  non  est  nisi  unus 
+Deus.  Ergo  haec  est  falsa,  Deus  genuit 
+Deum. 
+
+5.  Praeterea,  si  Deus  genuit  Deum 
+aut  Deum  qui  est  Deus  Pater,  aut  Deum 
+qui  non  est  Deus  Pater.  Si  Deum  qui 
+est  Deus  Pater,  ergo  Deus  Pater  est 
+genitus.  Si  Deum  qui  non  est  Deus 
+Pater,  ergo  Deus  est  qui  non  est  Deus 
+Pater;  quod  est  falsum.  Non  ergo  potest 
+dici  quod  Deus  genuit  Deum. 
+
+Sed  contra  est,  quod  in  Symbolo  di¬ 
+citur  :  Deum  de  Deo  6. 
+
+CONCLUSIO.  —  Nomina  essentialia 
+in  divinis  concreta  nonnunquam  pro 
+essentia,  aliquando  pro  una  persona , 
+nonnunquam  etiam  jiro  tribus  suppo¬ 
+nunt  personis,  secundum  quod  adjun¬ 
+gitur  nomen  ad  essentiam  seu  personam 
+spectans. 
+
+Respondeo  dicendum  quod  quidam 
+dixerunt  quod  hoc  nomen,  Deus,  et  si¬ 
+milia,  proprio  secundum  suam  naturam 
+supponunt  pro  essentia,  sed  ex  adjun¬ 
+cto  notionali  trahuntur  ad  supponen¬ 
+dum  pro  persona.  Et  lisec  opinio  pro¬ 
+cessisse  videtur  ex  consideratione  divi¬ 
+nae  simplicitatis;  quae  requirit  quod  in 
+Deo  idem  sit  habens,  et  quod  habetur ; 
+et  sic  habens  deitatem,  quod  significat 
+hoc  nomen,  Deus,  est  idem  quod  deitas. 
+—  Sed  in  proprietatibus  locutionum  non 
+tantum  attendenda  est  res  significata, 
+sed  etiam  modus  significandi.  Et  ideo 
+quia  hoc  nomen,  Deus,  significat  divinam 
+essentiam,  ut  in  habente  ipsam ;  sicut 
+hoc  nomen,  homo,  humanitatem  signifi¬ 
+cat  in  supposito ;  alii  melius  dixerunt 
+quod  hoc  nomen,  Deus,  ex  modo  signi¬ 
+ficandi  habet  ut  proprie  possit  suppo¬ 
+nere  pro  persona,  sicut  hoc  nomen, 
+homo.  Quandoque  ergo  hoc  nomen,  Deus, 
+supponit  pro  essentia 7,  ut  cum  dicitur, 
+Deus  creat ,  quia  hoc  praedicatum  com- 
+
+supposito  ponitur.  Nomen  autem  hoc  Deus  esse 
+terminum  singularem  ex  articulo  praecedenti 
+satis  aperte  colligitur.  (5)  De  Trin.  lib.  i,  cap.  1. 
+
+(6)  Sic  in  Symbolo  Nicaano  contra  hairesim 
+arianam  edito,  et  quibusdam  additamentis  post- 
+modum  aucto,  ut  in  missa  cantatur;  nisi  quod 
+in  Symbolo  Nicffino  primitivo,  Dens  ex  Deo, 
+verbis  leviter  immutatis,  legitur. 
+
+(7)  Non  ut  quod,  quasi  pro  subjecto  creante 
+vel  pro  individuo  deitatis  quod  per  se  creet 
+sed  ut  quo  tantum  quasi  pro  principio  creandi 
+vel  pro  formali  ratione  qua  quadibet  persona 
+creat,  quia  Deus  est 
+
+
+PARS  PRIMA 
+
+
+260 
+
+petit  subjecto  ratione  formae  signifi¬ 
+catas,  qu®  est  deitas.  Quandoque  vero 
+supponit  personam;  vel  unam  tantum, 
+ut  cum  dicitur,  Deus  generat  ;  vel  duas, 
+ut  cum  dicitur,  Deus  spirat;  vel  tres, 
+ut  cum  dicitur,  Regi  saeculorum  immor¬ 
+tali,  invisibili,  soli  Deo  honor  et  gloria  *. 
+
+Ad  primum  ergo  dicendum,  quod  hoc 
+nomen,  Deus ,  licet  Conveniat  cum  ter¬ 
+minis  singularibus  in  hoc  quod  forma 
+significata  non  multiplicatur,  convenit 
+tamen  cum  terminis  communibus  in  hoc 
+quod  forma  significata  invenitur  in  plu¬ 
+ribus  suppositis.  Unde  non  oportet  quod 
+semper  supponat  pro  essentia  quam 
+significat. 
+
+Ad  secundum  dicendum,  quod  objectio 
+illa  procedit  contra  illos  qui  dicebant 
+quod  hoc  nomen,  Deus,  non  habet  na¬ 
+turalem  suppositionem  pro  persona. 
+
+Ad  tertium  dicendum,  quod  aliter  se  ha¬ 
+bet  hoc  nomen,  Deus,  ad  supponendum 
+pro  persona, quam  hoc  nomen,  homo.  Quia 
+enim  forma  significata  per  hoc  nomen, 
+homo,  id  est,  humanitas,  realiter  dividitur 
+in  diversis  suppositis,  per  se  supponit 
+pro  persona;  etiamsi  nihil  addatur  quod 
+determinet  ipsum  ad  personam,  qu® 
+est  suppositum  distinctum.  Unitas  au¬ 
+tem  sive  communitas  humanae  naturae 
+non  est  secundum  rem,  sed  solum  se¬ 
+cundum  considerationem.  Unde  iste 
+terminus  ,  homo  ,  non  supponit  pro  na¬ 
+tura  communi  'J,  nisi  propter  exigentiam 
+alicujus  additi ;  ut  cum  dicitur,  Homo 
+est  species.  Sed  forma  significata  per 
+hoc  nomen,  Deus ,  scilicet  essentia  di¬ 
+vina,  est  una  et  communis  secundum 
+rem.  Unde  per  se  supponit  pro  natura 
+communi,  sed  ex  adjuncto  determinatur 
+ejus  suppositio  ad  personam.  Unde  cum 
+dicitur,  Deus  generat ,  ratione  actus  no- 
+tionalis  supponit  hoc  nomen,  Deus ,  pro 
+persona  Patris.  Sed  cum  dicimus,  Deus 
+non  generat,  nihil  additur  quod  deter¬ 
+minet  hoc  nomen  ad  personam  Filii : 
+unde  datur  intelligi  quod  generatio  re¬ 
+pugnet  divinse  natur®.  Sed  si  addatur 
+aliquid  pertinens  ad  personam  Filii, 
+vera  erit  locutio  ;  ut  si  dicatur,  Deus 
+genitus  non  generat.  Unde  etiam  non 
+
+(1)  1.  Timotli.  i,  17. 
+
+(7)  Formaliter  et  secundum  se  sumpta  prout 
+extra  individua  consideratur  vel  cum  individuis 
+non  communicans. 
+
+(3)  Propter  unitatem  nimirum  essentiae  quae  nec 
+generans  per  se,  nec  genita  est.  (4)  Ep.  lxvi. 
+
+(5)  Id  est,  abstrusius  aliquid  et  fortius  conti- 
+
+
+sequitur  quod  est  Deus  generans,  et 
+Deus  non  generans,  nisi  ponatur  aliquid 
+pertinens  ad  personam;  ut  puta  si  di¬ 
+camus:  Pater  est  Deus  generans,  et  Fi¬ 
+lius  est  Deus  non  generans.  Et  ita  non 
+sequitur  quod  sint  plures  dii ;  quia  Pa¬ 
+ter  et  Filius  sunt  unus  Deus  3.  ut  di¬ 
+ctum  est  (art.  pr®c.). 
+
+Ad  quartum  dicendum,  quod  h®c  est 
+falsa,  Pater  genuit  se  Deum ;  quia  ly  se, 
+cum  sit  reciprocum,  refert  ident  suppo¬ 
+situm.  Neque  est  contrarium  quod  Au¬ 
+gustinus  dicit  ad  Maximum  4 ,  quod 
+Deus  Pater  genuit  alterum  se.  Quia  ly 
+se,  vel  est  casus  ablativi,  ut  sit  sensus, 
+genuit  alterum  a  se;  vel  facit  relationem 
+simplicem ,  et  sic  refert  identitatem 
+natur® ;  sed  est  impropria  vel  empha- 
+tica  5  locutio ;  ut  sit  sensus,  genuit  al¬ 
+terum  simillimum  sibi.  Similiter  et  h®c 
+est  falsa,  Genuit  alium  Deum  ;  quia,  licet 
+Filius  sit  alius  a  Patre  (ut  supra  dictum 
+est,  qu®st.  xxxi,  art.  2),  non  tamen  est 
+dicendum  quod  sit  alius  Deus  ;  quia  in- 
+telligeretur  quod  hoc  adjectivum,  alius , 
+poneret  rem  suam  circa  substantivum 
+quod  est  Deus,  et  sic  significaretur  di¬ 
+stinctio  deitatis.  Quidam  tamen  con¬ 
+cedunt  istam,  Genuit  alium  Deum ;  itu 
+quod  ly  alius,  sit  substantivum ;  et  ly 
+Deus ,  appositive  construatur  cum  eo 
+(nempe  alium  qui  est  Deus).  Sed  hia 
+est  improprius  modus  loquendi,  et  evi¬ 
+tandus,  ne  detur  occasio  erroris. 
+
+Ad  quintum  dicendum,  quod  h®c  est 
+falsa,  Deus  genuit  Deum  qui  est  Deris  Pa¬ 
+ter.  Quia  cum  ly  Pater  appositive  con¬ 
+struatur  cum  ly  Deus,  restringit  ipsum 
+ad  standum  pro  persona  Patris ;  ut  sit 
+sensus,  genuit  Deum  qui  est  ipse  Pater  ; 
+et  sic  Pater  esset  genitus,  quod  est 
+falsum.  Unde  negativa  est  vera  :  genuit 
+Deum  qui  non  est  Deus  Pater.  Si  tamen 
+intelligeretur  constructio  non  esse  ap- 
+positiva,sed  aliquid  esse  interponendum; 
+tunc  e  converso  affirmativa  esset  vera, 
+et  negativa  falsa  ;  ut  sit  sensus,  genuit 
+Deum  qui  est  Deus  qui  est  Pater.  Sed 
+h®c  est  extorta  expositio  G.  Unde  me¬ 
+lius  est  quod  simpliciter  affirmativa  ne¬ 
+getur,  et  negativa  concedatur.  Pr®po- 
+
+nens  quam  verba  ipsa  prae  se  ferant,  juxta  vim 
+graec®  vocis  sg.tpa.cn;,  Estque  verior  haec  se¬ 
+cunda  explicatio  et  Augustino  conformior  ;  etsi 
+utrumque  I.  i  Sent.  dist.  4,  Magister  ipse  affert. 
+
+((>)  Imo  etiam  involuta,  confusa  et  inepta,  nec 
+ullum  fere  sensum  reddens. 
+
+
+ART.  IV  ET  V 
+
+
+QUA1ST.  XXXIX 
+sitivus  tamen  dixit  quod  tam  negativa 
+quam  affirmativa  est  falsa;  quia  hoc 
+relativum  ,  qui ,  in  affirmativa  potest 
+referre  suppositum  ;  sed  in  negativa 
+refept  et  significatum  et  suppositum. 
+Unde  sensus  affirmativae  est,  quod  esse 
+Deum  Patrem  conveniat  personas  Pilii: 
+negativae  vero  sensus  est,  quod  esse 
+Deum  Patrem  non  tantum  removeatur  a 
+persona  Filii,  sed  etiam  a  divinitate  ejus. 
+Sed  hoc  irrationabile  videtur  ;  cum,  se¬ 
+cundum  Philosophum  *,  de  eodem  de  quo 
+est  affirmatio,  possit  etiam  esse  negatio. 
+
+ART.  V.  —  UTRUM  NOMINA  ESSENTIALIA 
+
+IN  ABSTRACTO  SIGNIFICATA  POSSINT  SUPPO¬ 
+NERE  PRO  PERSONA  i. 
+
+De  his  etiam  Sent.  i,  dist.  5,  quaest.  i,  art.  1. 
+
+Ad  quintum  sic  proceditur.  1.  Videtur 
+quod  nomina  essentialia  in  abstracto 
+significata  possunt  supponere  pro  per¬ 
+sona,  ita  quod  haec  sit  vera :  essentia 
+generat  essentiam.  Dicit  enim  Augusti¬ 
+nus3:  “Pater  et  Filius  sunt  una  sa¬ 
+pientia,  quia  una  essentia;  et  singillatim 
+sapientia  de  sapientia,  sicut  essentia  de 
+essentia.  „ 
+
+2.  Praeterea,  generatis  nobis  vel  cor¬ 
+ruptis,  generantur  vel  corrumpuntur  ea 
+quae  in  nobis  sunt.  Sed  Filius  genera¬ 
+tur.  Ergo  cum  essentia  divina  sit  in 
+Filio,  videtur  quod  essentia  divina  ge¬ 
+neretur. 
+
+3.  Praeterea,  idem  est  Deus  et  essen¬ 
+tia  divina,  ut  ex  supra  dictis  patet  (q.  in, 
+art.  3  et  4).  Sed  haec  est  vera,  Deus  ge¬ 
+nerat  Deum ,  sicut  dictum  est  (art.  praec.). 
+Ergo  haec  est  vera ,  Essentia  generat 
+essentiam. 
+
+4.  Praeterea,  de  quocumque  praedica-, 
+tur  aliquid,  potest  supponere  pro  illo. 
+Sed  essentia  divina  est  Pater.  Ergo  es¬ 
+sentia  potest  supponere  pro  persona 
+Patris  ;  et  sic  essentia  generat. 
+
+5.  Praeterea,  essentia  est  res  generans, 
+quia  est  Pater  qui  est  generans.  Si  igi¬ 
+tur  essentia  non  sit  generans,  erit  es¬ 
+sentia  res  generans  et  non  generans  : 
+quod  est  impossibile. 
+
+(1)  Periherm.  lib.  ii,  cap.  ult. 
+
+(2)  Ex  hoc  articulo  habes  quomodo  per  ratio¬ 
+nem  conteras  haeresim  abbatis  Joachim,  dicen¬ 
+tis  quod  essentia  generat  essentiam,  ut  genita 
+et  procedens;  quod  fuit  sic  damnatum  ab  In- 
+nocentio  111  in  concilio  Lateran.:  Nos  autem 
+suero  approbante  concilio  credimus  et  confitemur , 
+quod  una  quantam  sumina  res  est  ,  videlicet  subi' 
+tuntia,  essentia,  seu  natura  divina,  qua  res  non 
+est  generans ,  neque  genita,  nec  procedens  ;  sed  est 
+
+
+‘261 
+
+6.  Praeterea,  A  ugustinus  dicit  4:  “  Pater 
+est  principium  totius  deitatis.  „  Sed 
+non  est  principium  nisi  generando  vel 
+spirando.  Ergo  Pater  generat  vel  spi¬ 
+rat  deitatem. 
+
+Sed  contra  est,  quod  Augustinus  di¬ 
+cit5  quod,  “  nulla  res  generat  seipsam.  „ 
+Sed  si  essentia  generat  essentiam,  non 
+generat  nisi  seipsam;  cum  nihil  sit  in 
+Deo  quod  distinguatur  a  divina  essen¬ 
+tia.  Ergo  essentia  non  generat  essen¬ 
+tiam. 
+
+CONCLUSIO.  —  Essentialia  nomina 
+in  abstracto  minime  pro  persona  suppo¬ 
+nere  possunt. 
+
+Respondeo  dicendum  quod  circa  hoc 
+erravit  abbas  Joachim,  asserens  quod 
+sicut  dicitur,  Deus  genuit  Deum,  ita  po¬ 
+test  dici  quod  essentia  genuit  essentiam , 
+considerans  quod  propter  divinam  sim¬ 
+plicitatem  non  est  aliud  Deus  quam 
+divina  essentia.  Sed  in  hoc  deceptus 
+fuit;  quia  ad  veritatem  locutionum  non 
+solum  oportet  considerare  res  signifi¬ 
+catas,  sed  etiam  modum  significandi,  ut 
+dictum  est  (art.  praec.).  Licet  autem  se¬ 
+cundum  rem  sit  idem  Deus  quod  deitas , 
+non  tamen  est  idem  modus  significandi 
+utrobique.  Nam  hoc  nomen,  Deus ,  quia 
+significat  divinam  essentiam  ut  in  ha¬ 
+bente,  ex  modo  suae  significationis  na¬ 
+turaliter  habet  quod  possit  supponere 
+pro  persona ;  et  sic  ea  quas  sunt  pro¬ 
+pria  personarum,  possunt  praedicari  de 
+hoc  nomine,  Deus;  ut  dicatur  quod  Deus 
+est  genitus  vel  generans,  sicut  dictum 
+est  (art.  praec.).  Sed  hoc  nomen,  essentia , 
+non  habet  ex  modo  suae  significationis 
+quod  supponat  pro  persona;  quia  signi¬ 
+ficat  essentiam  ut  formam  abstractam. 
+Et  ideo  ea  quae  sunt  propria  personarum, 
+quibus  ab  invicem  distinguuntur,  non 
+possunt  essentiae  attribui ;  significaretur 
+enim  quod  esset  distinctio  in  essentia 
+divina,  sicut  est  distinctio  in  suppo¬ 
+sitis. 
+
+Ad  primum  ergo  dicendum,  quod  a<d 
+exprimendam  unitatem  essentiae  et  per¬ 
+sonae  6,  sancti  doctores  aliquando  ex- 
+
+Pater  qui  generat  et  Filius  qui  gignitur  et  Spiri¬ 
+tus  sanctus  qui  procedit. 
+
+(3)  De  Trin.  lib.  vn,  cap.  1  et  2. 
+
+(4)  Ibid.  lib.  iv,  cap.  20. 
+
+(5)  Ibid.  lib.  i,  cap.  1. 
+
+(6)  Contra  arianos,  namque  volebant,  quantum 
+ipsis  erat  possibile,  inculcare  Filium  esse  Pa¬ 
+tri  consubstantialem,  eumque  non  a  Patre  fa¬ 
+ctum,  sed  genitum. 
+
+
+PARS  PRIMA 
+
+
+262 
+
+pressius  locuti  sunt  quam  proprietas 
+locutionis  patiatur.  Unde  hujusmodi 
+locutiones  non  supt  extendendae,  sed 
+exponendae  ;  ut  scilicet  nomina  abstra¬ 
+cta  exponantur  per  concreta,  vel  etiam 
+per  nomina  personalia ;  ut  cum  dicitur, 
+essentia  de  essentia;  vel  sapientia  de 
+sapientia ;  ut  sit  sensus,  Filius  qui  est 
+essentia  et  sapientia,  est  de  Patre,  qui  est 
+essentia  et  sapientia.  In  his  tamen  no¬ 
+minibus  abstractis  est  quidam  ordo  at¬ 
+tendendus  ;  quia  ea  quse  pertinent  ad 
+actum,  magis  propinque  se  habent  ad 
+personas,  quia  actus  sunt  suppositorum. 
+Unde  minus  impropria  est  ista,  natura 
+de  natura,  vel  sapientia  de  sapientia, 
+quam  essentia  de  essentia. 
+
+Ad  secundum  dicendum,  quod  in  crea¬ 
+turis  generatum  non  accipit  naturam 
+eamdem  numero  quam  generans  habet, 
+sed  aliam  habet  numero,  quae  incipit  in 
+eo  esse  per  generationem  de  novo,  et 
+desinit  esse  per  corruptionem ;  et  ideo 
+generatur  et  corrumpitur  per  accidens. 
+Sed  Deus  genitus  eamdem  naturam  nu¬ 
+mero  accipit,  quam  generans  habet;  et 
+ideo  natura  divina  in  Filio  non  generatur 
+neque  per  se,  neque  per  accidens  *. 
+
+Ad  tertium  dicendum,  quod  licet  Deus 
+et  divina  essentia  sint  idem  secundum 
+rem,  tamen  ratione  alterius  modi  signi¬ 
+ficandi  oportet  loqui  diversimode  de 
+utroque  *. 
+
+Ad  quartum  dicendum .  quod  essentia 
+divina  preedicatur  de  Patre  per  modum 
+identitatis  3,  propter  divinam  simplici¬ 
+tatem.  Nec  tamen  sequitur  quod  possit 
+supponere  pro  Patre,  propter  diversum 
+modum  significandi.  Patio  autem  pro¬ 
+cederet  in  illis  quorum  unum  prsedi- 
+catur  de  altero,  sicut  universale  de 
+particulari. 
+
+Ad  quintum  dicendum,  quod  hgec  est 
+differentia  inter  nomina  substantiva  et 
+adjectiva;  quod  nomina  substantiva  fe¬ 
+runt  suum  suppositum  4,  adjectiva  voro 
+
+(1)  Jam  idem  dixerat  B.  Thomas  (i  dist.  5, 
+
+qusst.  ni). 
+
+(2)  In  proprietatibus  locutionum  non  tantum 
+attendenda  est  res  significata,  sed  etiam  modus 
+significandi,  ut  saepe  s® pius  admonet  B.  Thomas. 
+
+(3)  Ut  sit  praedicatio  per  modum  identitatis, 
+sufficit  identitas  rei;  sed  ut  possit  supponere 
+pro  eodem,  requiritur  etiam  idem  modus  si¬ 
+gnificandi,  qui  quidem  reperitur  quando  uni¬ 
+versale  de  particulari  praedicatur. 
+
+(4)  Ferunt  suum  suppositum,  quatenus  vide¬ 
+licet  ipsum  suppositum  significant. 
+
+(5)  Ad  substantivum  aliquid  quasi  adjiciunt. 
+
+(6)  Pater  significat  suppositum  illud  quod  est 
+
+
+non,  sed  rem  significatam  ponunt  5 
+circa  substantivum.  Unde  sophistae  di¬ 
+cunt  quod  nomina  substantiva  suppo¬ 
+nunt,  adjectiva  vero  non  supponunt,  sed 
+copulant.  Nomina  igitur  personalia  sub¬ 
+stantiva  possunt  de  essentia  praedicari, 
+propter  identitatem  rei.  Neque  sequitur 
+quod  proprietas  personalis  distincta 
+determinet  essentiam,  sed  ponitur  circa 
+suppositum  importatum  per  nomen  sub¬ 
+stantivum  8.  Sed  notionalia  et  persona¬ 
+lia  adjectiva  non  possunt  praedicari  de 
+essentia .  nisi  aliquo  substantivo  ad¬ 
+juncto.  Unde  non  possumus  dicere  quod 
+essentia  est  generans ;  possumus  tamen 
+dicere  quod  essentia  est  res  generans, 
+vel  Deus  generans,  si  res  et  Deus  sup¬ 
+ponant  pro  persona  ;  non  autem  si  sup¬ 
+ponant  pro  essentia.  Unde  non  est  con¬ 
+tradictio,  si  dicatur  quod  essentia  est 
+res  generans  et  res  non  generans ;  quia 
+primo  res  tenetur  pro  persona,  secundo 
+pro  essentia. 
+
+Ad  sextum  dicendum ,  quod  deitas , 
+inquantum  est  una  in  pluribus  suppo¬ 
+sitis  ,  habet  quamdam  convenientiam 
+cum  forma  nominis  collectivi.  Unde  cum 
+dicitur,  Fater  est  principium  totius 
+deitatis,  potest  sumi  pro  universitate 
+personarum  ;  inquantum  scilicet  in  o- 
+mnibus  personis  divinis  ipse  est  prin¬ 
+cipium.  Nec  oportet  quod  sit  principium 
+sui  ipsius;  sicut  aliquis  de  populo  dici¬ 
+tur  rector  totius  populi,  non  tamen  sui 
+ipsius7.  Vel  potest  dici  quod  est  prin¬ 
+cipium  totius  deitatis,  non  quia  eam 
+generet,  et  spiret8,  sed  quia  eam  gene¬ 
+rando  et  spirando  communicat. 
+
+ART.  VI.  —  UTRUM  PERSONA 
+POSSINT  PRAEDICARI 
+DE  NOMINIBUS  ESSENTIALIBUS  9. 
+
+De  bis  etiam  Sent.  i,  dist.  48,  qusest.  n, 
+art.  2  ad  5. 
+
+Ad  sextum  sic  proceditur.  1.  Videtur 
+quod  personas  non  possint  praedicari  do 
+nominibus  essentialibus  concretis;  ut  di- 
+
+principium  generationis,  sed  generans  actionem 
+generandi  ponit  circa  substantivum. 
+
+(7)  Ut  sit  nimirum  accommoda  suppositio,  qu® 
+ipsum  supponentem  terminum  non  includat. 
+
+(8)  Haec  propositio  a  concilio  Toletano  1  ita 
+fuit  damnata:  Si  quis  dixerit ,  vel  crediderit  dei¬ 
+tatem  nascibilem  esse,  anathema  sit. 
+
+(9)  Ex  hoc  articulo  habes  quomodo  per  ratio¬ 
+nem  confundas  haeresim  Raymundi  Lulli  dicen¬ 
+tis  quod  personae  divin®  distinguuntur  majoni 
+distinctione  qu®  possit  esse  ;  quod  est  contra¬ 
+rium  concilio  Constantinopolitano  sexto  di¬ 
+centi:  Trinitatem  in  unitate  credimus,  et  ire  uni* 
+late  Trinitatem  glorificamus. 
+
+
+QU2EST.  XXXIX, 
+
+catur,  Deus  est  tres  jiersonce ,  vel  est  Tri¬ 
+nitas.  Haec  enim  est  falsa,  Homo  est  omnis 
+homo  quia  pro  nullo  suppositorum  ve¬ 
+rificari  potest ;  neque  enim  Socrates  est 
+omnis  homo,  neque  Plato,  neque  aliquis 
+alius.  Sed  similiter  ista,  Deus  est  Trini¬ 
+tas ■,  pro  nullo  suppositorum  naturae  di¬ 
+vinae  verificari  potest;  neque  enim  Pa¬ 
+ter  est  Trinitas,  neque  Filius,  neque 
+Spiritus  sanctus.  Ergo  haec  est  falsa, 
+Deus  est  Trinitas. 
+
+2.  Praeterea,  inferiora  non  praedican¬ 
+tur  de  suis  superioribus,  nisi  acciden¬ 
+tali  praedicatione  ;  ut  cum  dico,  animal 
+est  homo  ;  accidit  enim  animali  esse  ho¬ 
+minem.  Sed  hoc  nomen,  Deus ,  se  habet 
+ad  tres  personas,  sicut  commune  ad 
+inferiora,  ut  Damascenus  dicit  *.  Ergo 
+videtur  quod  nomina  personarum  non 
+possint  praedicari  de  hoc  nomine,  Deus , 
+nisi  accidentaliter. 
+
+Sed  contra  est,  quod  Augustinus  di¬ 
+cit  in  sermone  de  fide  3 :  “  Credimus 
+unum  Deum  unam  esse  divini  nominis 
+Trinitatem.  „ 
+
+CONCLUSIO.  —  Nomina  tam  persona¬ 
+lia  quam  notionalia,  si  sunt  adjectiva, 
+non  praedicantur  de  essentia:  si  vero 
+sint  substantiva,  de  ea  praedicantur. 
+
+Respondeo  dicendum  quod,  sicut  jam 
+dictum  est  (art.  praec.),  licet  nomina 
+personalia  vel  notionalia  adjectiva  non 
+possint  praedicari  de  essentia ;  tamen 
+substantiva  possunt,  propter  realem 
+identitatem  essentiae  et  personae.  Es¬ 
+sentia  autem  divina  non  solum  idem  est 
+realiter  cum  una  persona,  sed  cum  tri¬ 
+bus.  Unde  et  una  persona,  et  duae,  et 
+tres  possunt  de  essentia  praedicari  : 
+ut  si  dicamus,  Essentia  est  Pater  et 
+Filius  et  Spiritus  sanctus.  Et  quia  hoc 
+nomen,  Deus,  per  se  habet  quod  suppo¬ 
+nat  pro  essentia,  ut  dictum  est  (art.  4 
+huj.  quaest.  ad  3) ;  ideo,  sicut  haec  est 
+vera,  Essentia  est  tres  personae ;  ita  haec 
+est  vera,  Deus  est  tres  personae  4. 
+
+(1)  Accipiendo  prout  sonat,  secundum  istam 
+terminorum  seriem,  quasi  nimirum  omnis  homo 
+enuntiotur  de  homine:  non  autem  transponendo 
+constructionem  quoad  sensum,  quasi  dicatur 
+omnis  homo  est  homo.  (2)  Ortli.  fid.  lib.  m,  c.  4. 
+
+(3)  Serm.  u  in  Caena  Domini. 
+
+H)  Hinc  illa  conclusio:  Nomina  tam  perso¬ 
+nalia  quam  notionalia,  si  sunt  adjectiva,  non 
+praedicantur  de  essentia;  si  vero  substantiva, 
+praedicantur  de  ea.  Prima  pars  hujus  conclu¬ 
+sionis  probatur  ex  art.  praec. 
+
+,5)  De  illius  errore  jam  dictum  est  ad 
+quaest.  xxvm,  art.  2. 
+
+(6)  Nimirum  per  identitatem 
+
+
+ART.  VI  ET  VII  263 
+
+Ad  primum  ergo  dicendum,  quod  sicut 
+supra  dictum  est  (ibid.)  hoc  nomen, 
+homo ,  per  so  habet  supponere  pro  per¬ 
+sona,  sed  ex  adjuncto  habet  quod  stet 
+pro  natura  communi.  Et  ideo  haec  est 
+falsa,  Homo  est  omnis  homo ,  quia  pro  nullo 
+supposito  verificari  potest.  Sed  hoc 
+nomen,  Deus,  per  se  habet  quod  stet 
+pro  essentia ;  unde,  licet  pro  nullo  sup¬ 
+positorum  divinae  naturae  haec  sit  vera, 
+Deus  est  Trinitas ,  est  tamen  vera  pro  es¬ 
+sentia  :  quod  non  attendens  Porretanus 
+eam  negavit  5. 
+
+Ad  secundum  dicendum,  quod  cum  di¬ 
+citur,  Deus  vel  divina  essentia  est  Pater , 
+est  praedicatio  per  identitatem,  non  au¬ 
+tem  sicut  inferioris  de  superiori ;  quia 
+in  divinis  non  est  universale  et  singu¬ 
+lare.  Unde  sicut  est  per  se  8  ista,  Pater 
+est  Deus ;  ita  et  ista,  Deus  est  Pater ;  et 
+nullo  modo  per  accidens. 
+
+ART.  VII.  —  UTRUM  NOMINA  ESSENTIALIA 
+SINT  APPROPRIANDA  PERSONIS  7 . 
+
+De  his  etiam  Sent.  i,  dist.  31,  quasst.  i,  art.  2. 
+
+Ad  septimum  sic  proceditur.  1.  Vide¬ 
+tur  quod  nomina  essentialia  non  sint 
+approprianda  personis.  Quod  enim  potest 
+vergere  in  errorem  fidei,  vitandum  est 
+in  divinis ;  quia,  ut  Hieronymus  8  dicit, 
+“  ex  verbis  inordinate  prolatis  incurri¬ 
+tur  hseresis.  „  Sed  ea  quae  sunt  commu¬ 
+nia  tribus  personis  appropriare  alicui, 
+potest  vergere  in  errorem  fidei;  quia  po¬ 
+test  intelligi  quod  vel  illi  tantum  per¬ 
+sonae  conveniant  cui  appropriantur  ;  vel 
+quod  magis  conveniant  ei  quam  aliis. 
+Ergo  essentialia  attributa  non  sunt  ap¬ 
+proprianda  personis, 
+
+2.  Praeterea,  essentialia  attributa  in 
+abstracto  significata  significant  per  mo¬ 
+dum  formae.  Sed  una  persona  non  se  ha¬ 
+bet  ad  aliam  ut  forma;  cum  forma,  ab 
+eo  cujus  est  forma,  supposito  nou  di¬ 
+stinguatur  8.  Ergo  essentialia  attributa, 
+maxime  in  abstracto  significata  ,  non 
+debent  appropriari  personis. 
+
+(7)  Ex  hoc  articulo  habes  quomodo  per  ratio¬ 
+nem  ostendas  recte  factum  ab  Apostolo,  dum 
+(1.  Cor.  i)  Christum  vocat:  Dei  virtutem  et  Dei 
+sapientiam ,  essentialia  attributu  sic  appropriando 
+Filio. 
+
+(8)  Sic  refertur  equidem  a  Magistro  Senten¬ 
+tiarum  1 1  i b.  lv.  dist.  13,  prope  finem)  ut  jam 
+antea  notatum  est  (quaest.  xxxi,  art.  2). 
+
+(9)  Vel  transposita  constructione,  non  distin¬ 
+guatur  supposito  ab  eo  cujus  est  forma  :  id  est  sup- 
+positalem  distinctionem  non  habeat,  cum  per¬ 
+tineat  ad  idem  suppositum  forma  et  id  cujus 
+est  forma  ;  ne  quis  construat  ab  eo  suppositu  cu¬ 
+jus  est  forma. 
+
+
+264  pars 
+
+3.  Praeterea,  proprium  prius  est  appro- 
+priato ;  proprium  enim  est  de  ratione 
+appropriati.  Sed  essentialia  attributa  se¬ 
+cundum  modum  intelligendi  sunt  priora 
+personis,  sicut  commune  'est  prius  pro¬ 
+prio.  Ergo  essentialia  attributa  non  de¬ 
+bent  esse  appropriata  personis. 
+
+Sed  contra  est  quod  Apostolus  dicit1: 
+Christum  Dei  virtutem  et  Dei  sapientiam. 
+
+CONCLUSIO.  —  Decuit  ad  fidei  mani¬ 
+festationem  essentialia  nomina  personis 
+divinis  appropriari  et  accommodari-  vel 
+
+er  viam  similitudinis,  vel  dissimilitu- 
+
+inis. 
+
+Respondeo  dicendum  quod  ad  mani¬ 
+festationem  fidei  conveniens  fuit  essen¬ 
+tialia  attributa  personis  appropriari.  Li¬ 
+cet  enim  Trinitas  personarum  demon¬ 
+stratione  probari  non  possit,  ut  supra 
+dictum  est  (qusest.  xxxii,  art.  1),  conve¬ 
+nit  tamen  ut  per  aliqua  magis  manifesta 
+declaretur.  Essentialia  vero  attributa 
+sunt  nobis  magis  manifesta  secundum 
+rationem  quam  propria  personarum;  quia 
+ex  creaturis,  ex  quibus  cognitionem  ac¬ 
+cipimus,  possumus  per  certitudinem  de¬ 
+venire  in  cognitionem  essentialium  at¬ 
+tributorum  ;  non  autem  in  cognitionem 
+personalium  projirietatum,  ut  supra  di¬ 
+ctum  est  (ibid.).  Sicut  igitur  similitu¬ 
+dine  vestigii  vel  imaginis  in  creaturis 
+inventa  *  utimur  ad  manifestationem 
+divinarum  personarum;  ita  et  essentia¬ 
+libus  attributis:  et  hsec  manifestatio  per¬ 
+sonarum  per  essentialia  attributa  ap¬ 
+propriatio  8  nominatur.  Possunt  autem 
+manifestari  personas  divinae  per  essen¬ 
+tialia  attributa  dupliciter.  Uno  modo 
+per  viam  similitudinis;  sicut  ea  quae 
+pertinent  ad  intellectum,  appropriantur 
+Eilio;  qui  procedit  per  modum  intelle¬ 
+ctus,  ut  Verbum.  Alio  modo  per  modum 
+dissimilitudinis ;  sicut  potentia  appro- 
+priatur  Patri,  ut  Augustinus  dicit,  quia 
+apud  nos  patres  solent  esse  propter  se- 
+
+(1)  I.  Cor.  i,  24. 
+
+(2)  Vestigii  quoad  irrationales  creaturas ;  vel 
+imaginis  quoad  rationales,  ut  infra  suo  loco. 
+
+(3)  Appropriatio  est  attributio  alicujus  pro¬ 
+prietatis  essentialis,  tribus  personis  communis, 
+facta  tamen  uni  personae  ad  ejus  manifestatio¬ 
+nem. 
+
+(4)  Multum  differunt  propria  unius  personae  et 
+appropriata;  illa  enim  dicuntur  propria  quae  sic 
+tribuuntur  uni  personae  ut  non  possint  tribui  al¬ 
+teri;  appropriata  vero,  quae  ex  se  quidem  sunt 
+toti  Trinitati  communia,  sed  uni  certa  persona 
+gratia  maioris  manifestationis  attribuuntur. 
+
+(5)  De  'Irin.  Iib.  vi,  cap.  2. 
+
+(6)  Ex  hoc  articulo  habes  quomodo  per  ratio- 
+
+
+PRIMA 
+
+nectutem  infirmi;  ne  tale  aliquid  suspi¬ 
+cemur  in  Deo. 
+
+Ad  primum  dicendum,  quod  essentialia 
+attributa  non  sic  appropriantur  perso¬ 
+nis,  ut  eis  esse  propria  asserantur  4,  sed 
+ad  manifestandum  personas  per  viam 
+similitudinis  vel  dissimilitudinis,  ut  di¬ 
+ctum  est  (in  corp.  art.).  Unde  nullus  error 
+fidei  sequitur,  sed  magis  manifestatio 
+veritatis. 
+
+Ad  secundum  dicendum ,  quod  si  sic 
+appropriarentur  essentialia  attributa 
+personis,  quod  essent  eis  propria,  seque¬ 
+retur  quod  una  persona  se  haberet  ad 
+aliam  in  habitudine  formse  ;  quod  exclu¬ 
+dit  Augustinus  5  ostendens  quod  Pater 
+non  est  sapiens  sapientia  quam  genuit, 
+quasi  solus  Filius  sit  sapientia;  ut  sic  Pa¬ 
+ter  et  Filius  simul  tantum  possint  dici 
+sapientia,  non  autem  Pater  sine  Filio ; 
+sed  Filius  dicitur  sapientia  Patris,  quia 
+est  sapientia  de  Patre  sapientia.  Uter¬ 
+que  enim  per  se  est  sapientia,  et  simul 
+ambo  una  sapientia.  Unde  Pater  non  est 
+sapiens  sapientia  quam  genuit,  sed  sa¬ 
+pientia  quse  est  sua  essentia. 
+
+Ad  tertium  dicendum,  quod  licet  es¬ 
+sentiale  attributum  secundum  rationem 
+propriam  sit  prius  quam  persona  secun¬ 
+dum  modum  intelligendi,  tamen,  inquan- 
+tum  habet  rationem  appropriati,  nihil 
+prohibet  proprium  personse  esse  prius 
+quam  appropriatum :  sicut  color  poste¬ 
+rior  est  corpore,  inquantum  est  corpus; 
+prius  tamen  est  naturaliter  corpore  al¬ 
+bo,  inquantum  est  album. 
+
+ART.  VIII.  —  UTRUM  CONVENIENTER  A  SA¬ 
+CRIS  DOCTORIBUS  SINT  ESSENTIALIA  PER 
+SONIS  ATTRIBUTA  6. 
+
+De  his  etiam  Sent.  i,  dist.  2,  qusest.  i,  art.  3,  et 
+dist.  3,  quaBst.  ni,  art.  etiam  1,  ut  et  dist.  34. 
+qufBSt.  n,  art.  1. 
+
+Ad  octavum  sic  proceditur.  1.  Videtur 
+quod  inconvenienter  a  sacris  doctori- 
+bus  sint  essentialia  personis  attributa. 
+
+nem  interimas  haeresim  Petri  Abeylardi  dicentis 
+quod  potentia  Patri,  sapientia  Filio,  bonitas  Spi¬ 
+ritui  sancto  non  sunt  appropriata;,  sed  propriae  ; 
+quod  damnat  sacra  Scriptura.  Potentia  enim 
+Patri  tribuitur  (Mare,  nv):  Abba  pater ,  omnia 
+tibi  possibilia  sunt;  (Luc.  i ):  Non  erit  impossibile 
+apud  Deum  omne  verbum;  (Joan.  xiv,  lu):  Pater 
+ui  me  manens  ipse  facit  opera;  sapientia  Filio 
+tribuitur  (Matth.  xi,  et  Luc.  vn);  Justificata  est 
+sapientia  a  filiis  suis  ( Prov.  vm);  Dei  sapientia 
+(I.  Cor.  i,  24). Dei  autem  bonitas  tribuitur  Spi¬ 
+ritui  sancto;  (Ps  cxlii):  Spiritus  tuus  bonus  de¬ 
+ducet  nos  in  terram  rectam  ;  (II  Esd.  u) :  Sciri- 
+tum  tuum  bor-r‘n  dedisti  qui  doceret  eos. 
+
+
+QU^EST.  XXXIX 
+
+Dicit  enim  Hilarius  1  quod  “  aeternitas 
+est  in  Patre,  species  in  imagine,  usus  in 
+munere.  „  In  quibus  verbis  ponit  tria 
+nomina  propria  personarum  ;  scilicet  no¬ 
+men  Patris ,  et  nomen  imaginis ,  quod  est 
+proprium  Filio,  ut  supra  dictum  est 
+(quaest.  xxxv,  art.  2),  et  nomen  muneris, 
+sive  donum,  quod  est  proprium  Spiritus 
+sancti,  ut  supra  habitum  est  (qu.  xxxvm, 
+art.  2).  Ponit  enim  tria  appropriata  :  nam 
+ceternitatem  appropriat  Patri,  speciem  Fi¬ 
+lio,  usum  Spiritui  sancto.  Et  videtur 
+quod  irrationabiliter  :  nam  aeternitas  im¬ 
+portat  durationem  essendi ;  species  vero 
+est  essendi  principium ;  usus  vero  ad 
+operationem  pertinere  videtur.  Sed  es¬ 
+sentia  et  operatio  nulli  personae  appro- 
+priari  inveniuntur.  Ergo  inconvenienter 
+videntur  ista  appropriata  personis. 
+
+2.  Praeterea,  Augustinus  J  sic  dicit:  “  In 
+Patre  est  unitas,  in  Filio  aequalitas,  in 
+Spiritu  sancto  aequalitatis  unitatisque 
+concordia.  „  Et  videtur  quod  inconve¬ 
+nienter  :  quia  una  persona  non  denomi¬ 
+natur  formaliter  per  id  quod  appropria- 
+tur  alteri ;  non  enim  est  sapiens  Pater 
+sapientia  genita;  utdictum  est  (q.  xxxvii, 
+art.  2  ad  1).  Sed,  sicut  ibidem  subditur, 
+
+“  tria  haec  omnia  unum  sunt  propter 
+Patrem  ;  aequalia  omnia  propter  Filium; 
+connexa  omnia  propter  Spiritum  san¬ 
+ctum.  „  Non  ergo  conveniepter  appro- 
+priantur  personis. 
+
+3.  Item  secundum  Augustinum  Patri 
+attribuitur  potentia,  Filio  sapientia ,  Spi¬ 
+ritui  sancto  bonitas.  Et  videtur  hoc  esse 
+inconveniens:  nam  virtus  ad  potentiam 
+pertinet.  Virtus  autem  invenitur  appro- 
+priari  Filio,  secundum  illud  8 :  Christum 
+Dei  virtutem;  et  etiam  Spiritui  sancto, 
+secundum  illud  4:  Virtus  de  illo  exibat,  et 
+sanabat  omnes.  Non  ergo  potentia  Patri 
+est  approprianda. 
+
+4.  Item  Augustinus  5  dicit :  “  Non  con¬ 
+fuse  accipiendum  est  quod  ait  Aposto¬ 
+lus,  Ex  ipso,  et  per  ipsum,  et  in  ipso : 
+ex  ipso  dicens,  propter  Patrem;  per 
+ipsum,  propter  Filium ;  in  ipso,  propter 
+Spiritum  sanctum.  Sed  videtur  quod  in¬ 
+convenienter  :  quia  per  hoc  quod  dicit 
+in  ipso,  videtur  importari  habitudo  cau- 
+Bse  finalis,  quae  est  prima  causarum.  Ergo 
+
+(1)  De  Trin.  lib.  n.  (2)  De  doct.  chr.  lib.  i,  c.  5. 
+
+<3  1.  Cor.  i,  24  (4;  Luc.  vi,  19. 
+
+(5)  De  Trin.  lib.  vi,  cap.  10.  (6)  Joan.  xiv,  6. 
+
+<7)  Psal.  xxxix,  9.  (8)  ls.  lxv,  1. 
+
+(9'  Lib.  de  vera  relig.  cap.  36. 
+
+(10)  Collective  loquendo,  vel  tres  illos  acci- 
+
+
+,  ART.  VIII  265 
+
+ista  habitudo  causae  deberet  appropriari 
+Patri,  qui  est  principium  non  de  prin¬ 
+cipio. 
+
+5.  Item  invenitur  veritas  appropriari 
+Filio  secundum  illud  6  :  Ego  sum  via,  ve¬ 
+ritas  et  vita.  Similiter  liber  vitee ;  secun¬ 
+dum  illud  7:  In  capite  libri  scriptum  est 
+de  me  :  gloss.  (ord.)  “  id  est  apud  Patrem 
+qui  est  caput  meum.  „  Et  similiter  hoc 
+quod  dico,  Qui  est :  quia  super  illud  8 : 
+Ecce  ego  ad  gentes ,  dicit  glossa  (interi.) : 
+“  Filius  loquitur  qui  dixit  Moysi,  Ego 
+sum  qui  sum.  „  Sed  videtur  quod  propria 
+sint  Filii,  et  non  appropriata.  Nam  ve¬ 
+ritas  secundum  Augustinum 9,  est  “  sum¬ 
+ma  similitudo  principii  absque  omni  dis¬ 
+similitudine.  „  Et  sic  videtur  quod  pro¬ 
+prie  conveniat  Filio  qui  habet  princi¬ 
+pium.  Liber  etiam  vitae  videtur  proprium 
+aliquid  esse  ;  quia  significat  ens  ab  alio: 
+omnis  enim  liber  ab  aliquo  scribitur. 
+Hoc  etiam  ipsum,  Qui  est,  videtur  esse 
+proprium  Filio:  quia  si  cum  Moysi  di¬ 
+citur,  Ego  sum  qui  sum,  loquitur  Trini¬ 
+tas  :  ergo  Moyses  poterat  dicere,  “  Ille 
+qui  est  Pater  et  Filius  et  Spiritus  san¬ 
+ctus,  misit  me  ad  vos.  „  Ergo  et  ulterius 
+dicere  poterat :  Ille  qui  est  Pater  et  Fi¬ 
+lius  et  Spiritus  sanctus ,  misit  me  ad  vos, 
+demonstrando  certam  personam.  Hoc 
+autem  est  falsum ;  quia  nulla  persona 
+est  Pater  et  Filius  et  Spiritus  sanctus  lu. 
+Non  ergo  potest  esse  commune  Trini¬ 
+tati,  sed  est-  proprium  Filii. 
+
+CONCLUSIO.  —  In  consideratione  Dei, 
+qua  Deus  absolute  secundum  esse  suum 
+consideratur,  Patri  aeternitas,  Filio  spe¬ 
+cies,  et  usus  Spiritui  sancto ;  in  consi¬ 
+deratione  vero  Dei  qua  unus  considera¬ 
+tur,  Patri  unitas,  Filio  aequalitas,  Spiri¬ 
+tui  sancto  concordia,  vel  connexio ;  in 
+consideratione  vero  Dei  secundum  ra¬ 
+tionem  causalitatis,  Patri  potentia,  Filio 
+sapientia;  Spiritui  sancto  bonitas  attri¬ 
+buitur  ;  m  consideratione  vero  Dei,  ut 
+suos  respicit  effectus,  appropriatur  Pa¬ 
+tri  a  quo,  Filio  per  quem,  Spiritui  san¬ 
+cto  in  quo. 
+
+Respondeo  dicendum  quod  intellectus 
+noster,  qui  ex  creaturis  in  Dei  cogni¬ 
+tionem  manuducitur,  oportet  quod  Deum 
+consideret  secundum  modum  quem  ex 
+creaturis  assumit.  In  consideratione  au- 
+
+piendo  simul  et  conjunctim;  ita  ut  nempe  Pater, 
+et  Filius  et  Spiritus  sanctus  in  eamdem  perso¬ 
+nam  convenire  intelligantur,  qui  Subellii  error 
+fuit,  solam  nominum  inter  illos  distinctionem 
+agnoscentis,  non  personalem  et  realem  ;  ut  jai» 
+notatum  suo  loco. 
+
+
+PARS  PRIMA 
+
+
+266 
+
+tem  alicujus  creaturae  quatuor  per  or¬ 
+dinem  nobis  occurrunt.  Nam  primo  con¬ 
+sideratur  res  ipsa  absolute,  inquantum 
+est  ens  quoddam  ;  secunda  autem  con¬ 
+sideratio  rei  est ,  inquantum  est  una ; 
+tertia  consideratio  rei  est  secundum  quod 
+inest  ei  virtus  ad  operandum  et  ad  cau¬ 
+sandum  ;  quarta  autem  consideratio  rei 
+est  secundum  habitudinem  quam  habet 
+ad  causata.  Unde  haec  etiam  quadruplex 
+consideratio  circa  Deum  nobis  occurrit. 
+
+—  1°  Secundum  igitur  primam  conside¬ 
+rationem  ,  qua  consideratur  absolute 
+Deus  secundum  esse  suum,  sic  sumitur 
+appropriatio  Hilarii,  secundum  quam 
+aeternitas  appropriatur  Patri,  species  Fi¬ 
+lio,  usus  Spiritui  sancto.  JEternitas  enim, 
+inquantum  significat  esse  non  principia- 
+tum,  similitudinem  habet  cum  proprio 
+Patris,  qui  est  principium  non  de  prin¬ 
+cipio.  Species  autem  sive  pulchritudo  ha¬ 
+bet  similitudinem  cum  propriis  Filii: 
+nam  ad  pulchritudinem  tria  requirun¬ 
+tur  ;  primo  quidem  integritas  1 *  sive  per¬ 
+fectio,  quse  enim  diminuta  sunt ,  hoc 
+ipso  turpia  sunt ;  et  debita  proportio, 
+sive  consonantia ;  et  iterum  claritas. 
+Unde  quse  habent  colorem  nitidum,  pul¬ 
+chra  esse  dicuntur.  Quantum  igitur  ad 
+primum,  similitudinem  habet  cum  pro¬ 
+prio  Filii,  inquantum  est  Filius  habens 
+in  se  vere  et  perfecte  naturam  Patris. 
+Unde  ad  hoc  innuendum  Augustinus  in 
+sua  expositione  1  dicit,  ubi ,  scilicet  in 
+Filio,  summa  et  perfecta  vita  est,  etc. 
+
+—  Quantum  vero  ad  secundum  convenit 
+cum  proprio  Filii,  inquantum  est  imago 
+expressa  Patris.  Unde  videmus  quod  a- 
+liqua  imago  dicitur  esso  pulchra,  si  per¬ 
+fecte  reprsesentat  rem,  quamvis  tur¬ 
+pem.  Et  hoc  tangit  3  Augustinus  cum 
+dicit :  “  Ubi  est  tanta  convenientia,  et 
+prima  aequalitas,  etc.  „  —  Quantum  vero 
+ad  tertium  convenit  cum  proprio  Filii, 
+inquantum  est  Verbum,  quod  quidem 
+lux  est  et  splendor  intellectus ;  ut  Da¬ 
+mascenus  dicit  4.  Et  hoc  tangit  Augu¬ 
+stinus  5  cum  dicit:  “  Tanquam  Verbum 
+
+( I )  Loco  integritatis  ponit  magnitudinem  san¬ 
+ctus  Thomas  (lib.  i  Sent.  dist.  31,  qu»st.  m, 
+art.  1,  ex  Eth.  iv,  cap.  7  vel  8).  Sed  ad  magni¬ 
+tudinem  referri  potest  integritas,  quae  vera  non 
+
+est  et  perfecta  nisi  sit  proportionata  magnitudo. 
+Caetera  autem  duo  Dionysius  insinuat  in  libro 
+de  div.  nom.  cap.  4,  cum  ait  Deum  esse  cau¬ 
+sam  cujuslibet  pulchritudinis  inquantum  est 
+omnis  consonanti®  (sive  proportionis)  et  clari¬ 
+tatis  causa.  (2)  De  Trin.  lib.  vi,  cap.  10. 
+
+(3)  Utsup.  (4;  Fid.  orth.  lib  m,  cap.  3. 
+
+
+perfectum,  cui  non  desit  aliquid,  et  ars 
+qusedam  omnipotentis  Dei,  „  etc.  —  U- 
+sus  autem  habet  similitudinem  cum  pro¬ 
+priis  Spiritus  sancti,  largo  modo  acci¬ 
+piendo  usum ,  secundum  quod  uti  com¬ 
+prehendit  sub  se  etiam  frui;  prout  uti 
+est  assumere  aliquid  in  facultatem  vo¬ 
+luntatis  ;  et  frui  est  cum  gaudio  uti ;  ut 
+Augustinus  dicit6.  Usus  ergo  quo  Pater 
+et  Filius  se  invicem  fruuntur,  convenit 
+cum  proprio  Spiritus  sancti,  inquantum 
+est  amor.  Et  hoc  est  quod  Augustinus  7 
+dicit  8:  “  Illa  dilectio,  delectatio,  felici¬ 
+tas  (vel  beatitudo)  usus  ab  illo  appella¬ 
+tus  est.  „  —  Usus  vero,  quo  nos  fruimur, 
+similitudinem  habet  cum  proprio  Spi¬ 
+ritus  sancti,  inquantum  est  donum.  Et 
+hoc  ostendit  Augustinus  cum  dicit  9 : 
+“  Est  in  Trinitate  Spiritus  sanctus,  ge¬ 
+nitoris,  genitique  suavitas  ;  ingenti  lar¬ 
+gitate  atque  ubertate  nos  vel  creaturas 
+perfundens.  „  Et  sic  patet  quare  aeterni¬ 
+tas,  species  et  usus  personis  attribuantur 
+vel  approprientur,  non  autem  essentia 
+vel  operatio ;  quia  in  ratione  horum  , 
+propter  sui  communitatem,  non  inveni¬ 
+tur  aliquid  similitudinem  habens  cum 
+propriis  personarum.  —  2°  Secunda  vero 
+consideratio  Dei  est,  inquantum  consi¬ 
+deratur  ut  unus.  Et  sic  Augustinus  10 
+Patri  appropriat  unitatem,  Filio  aequali¬ 
+tatem,  Spiritui  sancto  concordiam  sive 
+connexionem.  Quse  quidem  tria  unitatem 
+importaro  manifestum  est,  sed  differen¬ 
+ter.  Nam  unitas  dicitur  absolute ,  non 
+prsesunponens  aliquid  aliud ;  et  ideo  ap¬ 
+propriatur  Patri,  qui  non  prsesupponit 
+aliquam  personam ;  cum  sit  principium 
+non  de  principio.  JEqualitas  autem  im¬ 
+portat  unitatem  in  respectu  ad  alterum11;, 
+nam  sequale  est  quod  habet  unam  quan¬ 
+titatem  cum  alio.  Et  ideo  sequalitas  ap¬ 
+propriatur  Filio  qui  est  principium  de 
+principio.  Connexio  autem  importat  uni¬ 
+tatem  aliquorum  duorum.  Unde  appro¬ 
+priatur  Spiritui  sancto  inquantum  est 
+a  duobus.  Ex  quo  sensu  etiam  intelligi 
+potest  quod  dicit  Augustinus  ,  “  tria 
+
+(5)  Ut  sup.  (6i  De  Trin.  lib.  x,  cap.  11. 
+
+(7)  De  Trin.  lib.  vi,  cap.  10. 
+
+(8)  Nempe  ab  Hilario  cujus  verba  expresse 
+ibi  explicare  se  profitetur.  (9)  Ubi  sup. 
+
+(10)  De  doct.  christ.  lib.  i,  cap.  5. 
+
+(1  Ii  Quia  scilicet  est  duorum  a  se  invicem  di¬ 
+stinctorum  sive  differentium  una  quantitas.  Molis 
+quidem  in  corporibus,  ubi  proprie  appellatur : 
+virtutis  autem  vel  dignitatis  in  spiritualibus  na¬ 
+turis,  ubi  metaphorice  usurpatur. 
+
+(12)  Ut  sup. 

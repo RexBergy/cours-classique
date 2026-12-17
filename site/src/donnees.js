@@ -1,11 +1,24 @@
 const IMG={
- hero:{f:"img/ecole-athenes.jpg",t:"L'École d'Athènes",a:"Raphaël",d:"1509-1511",l:"Stanza della Segnatura, Vatican",u:"https://commons.wikimedia.org/wiki/File:Raffael_058.jpg",pos:"50% 35%"},
- classe:{f:"img/voltolina.jpg",t:"Henri d'Allemagne faisant la leçon à ses étudiants",a:"Laurentius de Voltolina",d:"seconde moitié du XIVe siècle",l:"Miniature, Kupferstichkabinett, Berlin",u:"https://commons.wikimedia.org/wiki/File:Laurentius_de_Voltolina_001.jpg",pos:"50% 50%"},
- ciceron:{f:"img/ciceron.jpg",t:"Cicéron dénonce Catilina",a:"Cesare Maccari",d:"1889",l:"Fresque, Palazzo Madama, Rome",u:"https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari_-_4.jpg",pos:"50% 40%"},
- thomas:{f:"img/thomas.jpg",t:"Le Triomphe de saint Thomas d'Aquin",a:"Benozzo Gozzoli",d:"1471",l:"Musée du Louvre, Paris",u:"https://commons.wikimedia.org/wiki/File:Benozzo_Gozzoli_-_Triumph_of_St_Thomas_Aquinas_-_WGA10334.jpg",pos:"50% 25%"},
- college:{f:"img/college-jesuites.jpg",t:"L'ancien Collège des Jésuites de Québec",a:"Studio Livernois",d:"vers 1870",l:"Photographie, Québec",u:"https://commons.wikimedia.org/wiki/File:Ancien_College_Jesuites_Quebec_1870.jpg",pos:"50% 50%"},
+ hero:{f:"img/ecole-athenes.jpg",t:"L'École d'Athènes",a:"Raphaël",d:"1509-1511",l:"Stanza della Segnatura, Vatican",u:"https://commons.wikimedia.org/wiki/File:Raffael_058.jpg",pos:"50% 35%",lic:"Domaine public"},
+ classe:{f:"img/voltolina.jpg",t:"Henri d'Allemagne faisant la leçon à ses étudiants",a:"Laurentius de Voltolina",d:"seconde moitié du XIVe siècle",l:"Miniature, Kupferstichkabinett, Berlin",u:"https://commons.wikimedia.org/wiki/File:Laurentius_de_Voltolina_001.jpg",pos:"50% 50%",lic:"Domaine public"},
+ ciceron:{f:"img/ciceron.jpg",t:"Cicéron dénonce Catilina",a:"Cesare Maccari",d:"1889",l:"Fresque, Palazzo Madama, Rome",u:"https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari_-_4.jpg",pos:"50% 40%",lic:"Domaine public"},
+ thomas:{f:"img/thomas.jpg",t:"Le Triomphe de saint Thomas d'Aquin",a:"Benozzo Gozzoli",d:"1471",l:"Musée du Louvre, Paris",u:"https://commons.wikimedia.org/wiki/File:Benozzo_Gozzoli_-_Triumph_of_St_Thomas_Aquinas_-_WGA10334.jpg",pos:"50% 25%",lic:"Domaine public"},
+ college:{f:"img/college-jesuites.jpg",t:"L'ancien Collège des Jésuites de Québec",a:"Studio Livernois",d:"vers 1870",l:"Photographie, Québec",u:"https://commons.wikimedia.org/wiki/File:Ancien_College_Jesuites_Quebec_1870.jpg",pos:"50% 50%",lic:"Domaine public"},
+ smarie1919:{f:"img/sainte-marie-1919.jpg",t:"Élèves du collège Sainte-Marie dans la cour du collège",a:"photographe inconnu",d:"printemps 1919",l:"Bibliothèque et Archives nationales du Québec, P155,S1,SS1,D381",u:"https://commons.wikimedia.org/wiki/File:Collège_Sainte-Marie,_printemps_1919.jpg",lic:"Domaine public (Canada)"},
+ csm:{f:"img/college-sainte-marie.jpg",t:"Le collège Sainte-Marie de Montréal",a:"Albums Massicotte",d:"entre 1870 et 1920",l:"Bibliothèque et Archives nationales du Québec",u:"https://commons.wikimedia.org/wiki/File:College_Sainte-Marie_de_Montreal.jpg",lic:"Domaine public"},
+ pseminaire:{f:"img/petit-seminaire.jpg",t:"La cour du Petit Séminaire de Québec",a:"J. E. Livernois",d:"vers 1900",l:"Bibliothèque et Archives nationales du Québec, fonds J. E. Livernois",u:"https://commons.wikimedia.org/wiki/File:Petit_seminaire,_Livernois.jpg",lic:"Domaine public (Canada)"},
+ sortie:{f:"img/sortie-1915.jpg",t:"Le branle-bas des jours de sortie au Petit Séminaire de Québec",a:"photographe inconnu",d:"18 juin 1915",l:"Musée de la civilisation, collection du Séminaire de Québec, fonds Amédée Gosselin",u:"https://commons.wikimedia.org/wiki/File:Le_branle-bas_des_jours_de_sortie_en_1915.jpg",lic:"Domaine public"},
+ franquelin:{f:"img/franquelin-1688.jpg",t:"Le Séminaire de Québec, détail de la « Vue de Québec »",a:"Jean-Baptiste Franquelin",d:"1688",l:"Carte manuscrite",u:"https://commons.wikimedia.org/wiki/File:Seminaire_-_Vue_de_Quebec_-_Jean-Baptiste_Franquelin_1688.jpg",lic:"Domaine public"},
+ laval:{f:"img/laval.jpg",t:"Mgr François de Montmorency-Laval, premier évêque de Québec",a:"attribué à Claude François, dit frère Luc",d:"vers 1672",l:"Huile sur toile",u:"https://commons.wikimedia.org/wiki/File:Portrait_de_Mgr_François_de_Laval.jpg",lic:"Domaine public"},
+ shyacinthe:{f:"img/saint-hyacinthe.jpg",t:"Le Séminaire de Saint-Hyacinthe",a:"photographe inconnu",d:"vers 1930",l:"Bibliothèque et Archives nationales du Québec, collection Félix Barrière",u:"https://commons.wikimedia.org/wiki/File:Séminaire_de_Saint-Hyacinthe_BAnQ_P748S1P2374.jpg",lic:"Domaine public (Canada)"},
+ homere:{f:"img/homere.jpg",t:"Homère et son guide",a:"William Bouguereau",d:"1874",l:"Milwaukee Art Museum",u:"https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Homer_and_his_Guide_(1874).jpg",lic:"Domaine public",pos:"50% 30%"},
+ virgile:{f:"img/virgile.jpg",t:"Virgile lisant l'Énéide à Auguste et à Octavie",a:"Angelica Kauffman",d:"1788",l:"Huile sur toile",u:"https://commons.wikimedia.org/wiki/File:Virgil_Reading_the_Aeneid_to_Augustus_and_Octavia.jpg",lic:"Domaine public"},
+ demosthene:{f:"img/demosthene.jpg",t:"Démosthène",a:"copie romaine d'après Polyeuctos",d:"original vers 280 av. J.-C.",l:"Musée du Louvre ; photographie d'Eric Gaba",u:"https://commons.wikimedia.org/wiki/File:Demosthenes_orator_Louvre.jpg",lic:"Photographie sous licence CC BY-SA 2.5 (Eric Gaba)"},
+ fenelon:{f:"img/fenelon.jpg",t:"Fénelon, archevêque de Cambrai",a:"Pierre-Imbert Drevet, d'après Joseph Vivien",d:"avant 1739",l:"Gravure, British Museum, Bb,16.651",u:"https://commons.wikimedia.org/wiki/File:Pierre_Imbert_Drevet_-_Fénelon_-_Joseph_Vivien.jpg",lic:"Œuvre du domaine public ; photographie sous licence CC BY-SA 4.0"},
+ bossuet:{f:"img/bossuet.jpg",t:"Bossuet",a:"gravure de Drevet, d'après Hyacinthe Rigaud",d:"d'après le portrait de 1702",l:"Gravure (détail)",u:"https://commons.wikimedia.org/wiki/File:Visage_bossuet_drevet_d_apres_rigaud.jpg",lic:"Domaine public"},
+ groulx:{f:"img/groulx.jpg",t:"L'abbé Lionel Groulx, professeur d'histoire à l'Université de Montréal",a:"Agence Rol",d:"20 janvier 1931",l:"Bibliothèque nationale de France, Estampes et photographie",u:"https://commons.wikimedia.org/wiki/File:20-1-31,_l'abbé_Lionel_Groulx,_professeur_d'histoire_à_l'université_de_Montréal_-_btv1b532384664.jpg",lic:"Domaine public"},
 };
-const ALIAS={arts:"classe",virgile:"ciceron",homere:"hero",ignace:"hero",seminaire:"college"};
+const ALIAS={arts:"classe",ignace:"hero",seminaire:"pseminaire"};
 const IK=k=>IMG[k]?k:ALIAS[k];
 const LV=[
  {id:"elements",n:"Éléments latins",ratio:"Grammaire inférieure",rl:"Infima grammatica",age:"12-13 ans",ex:"Déclinaisons et conjugaisons",img:"arts",
@@ -110,3 +123,27 @@ const MD={
  }
 };
 const MS={grec:"Commencé vers la Syntaxe ou la Méthode, le grec suit le latin avec un temps de retard : on apprend la grammaire (celle de Gretser jadis, celle de Burnouf ensuite), puis on lit Xénophon, Homère, Démosthène et Platon dans les éditions juxtalinéaires.",francais:"Le français se forme par la traduction et l'imitation. On y lit les classiques du XVIIe siècle et, à la fin du cours, les auteurs canadiens, d'après le manuel de M. Camille Roy.",philo:"On y consacre deux années de philosophie scolastique selon saint Thomas : logique, métaphysique, psychologie, théodicée et morale. Les manuels sont latins, de Demers (1835) à Lortie (1917) ; le français s'impose à partir des années 1940."};
+
+/* Planches : la gravure en tête de chaque page, et celles qui suivent un titre de section (indice du <h2>) */
+const PLX={
+ mat:{latin:"virgile",grec:"homere",francais:["fenelon","bossuet"],histoire:"groulx",philo:"thomas"},
+ cls:{elements:"classe",syntaxe:"smarie1919",methode:"classe",versification:"virgile","belles-lettres":"homere",rhetorique:"ciceron",philo1:"thomas",philo2:"hero"},
+ txt:{but:{top:"hero",4:"thomas"},vie:{top:"sortie",4:"smarie1919"},fruits:{top:"csm"},pedagogie:{top:"classe"},
+  origines:{top:"laval",0:"franquelin",1:"pseminaire",2:"college"},auteurs:{0:"homere",1:["ciceron","demosthene"],2:["fenelon","bossuet"]},
+  manuels:{top:"shyacinthe"},critiques:{}}
+};
+
+/* Tableau des auteurs à traduire, Petit Séminaire de Québec, 1863 (clé q63, par classe) */
+const AUT63=[
+ {c:"Septième",s:"elements",la:["Epitome historiæ sacræ"],gr:[],fr:[]},
+ {c:"Sixième",s:"syntaxe",la:["De viris","Phèdre","Selectæ e profanis"],gr:[],fr:["La Fontaine"]},
+ {c:"Cinquième",s:"methode",la:["Cornélius Népos","César","Ovide","Virgile (églogues)"],gr:[],fr:[]},
+ {c:"Quatrième",s:"versification",la:["César","Virgile","Quinte-Curce"],gr:["Ésope","l'Évangile"],fr:[]},
+ {c:"Troisième",s:"belles-lettres",la:["Virgile","Salluste","Cicéron"],gr:["Actes des Apôtres","Lucien","Xénophon","Hérodote","Homère"],fr:[]},
+ {c:"Seconde",s:"belles-lettres",la:["Virgile","Horace (épîtres, satires, art poétique)","Tite-Live"],gr:["S. Grégoire de Nazianze","Xénophon","Hérodote","Homère","Plutarque","Euripide"],fr:["Boileau (Art poétique)","Racine ou Corneille"]},
+ {c:"Rhétorique",s:"rhetorique",la:["Conciones latinæ","Cicéron","Tacite","Horace (odes et épodes)"],gr:["S. Basile","S. Jean Chrysostome","Homère","Démosthène","Plutarque","Platon","Sophocle","Eschyle","Thucydide"],fr:["Bossuet (oraisons funèbres)","Buffon (Discours sur le style)","Fénelon (Lettre à l'Académie, Dialogues sur l'éloquence)"]}
+];
+
+/* Le baccalauréat ès arts de l'Université Laval (clé lav, p. 131-132) */
+const BAC={lettres:[["Une version latine",18],["Une version grecque",18],["Un thème latin",18],["L'histoire universelle, l'histoire du Canada et la géographie (dont 4 points pour traiter l'histoire du Canada en anglais)",28],["Les principes et l'histoire de la littérature et de la rhétorique",20],["Une composition littéraire",36]],
+ sciences:[["Philosophie intellectuelle et morale",30],["Physique et chimie",24],["Mathématiques et astronomie",24],["Histoire naturelle",12]]};

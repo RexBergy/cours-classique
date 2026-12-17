@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--paper:light-dark(#f6f0e1,#1b1712);--ink:light-dark(#2a2318,#e8dfcb);--soft:light-dark(#6e624d,#a99d85);--rule:light-dark(#d8cbae,#3b3328);--red:light-dark(#8f1d1d,#e3907f);--wash:light-dark(#efe6d1,#241f18)}
+:root{color-scheme:light dark;--paper:light-dark(#f6f0e1,#1b1712);--ink:light-dark(#2a2318,#e8dfcb);--soft:light-dark(#6e624d,#a99d85);--rule:light-dark(#d8cbae,#3b3328);--red:light-dark(#8f1d1d,#e3907f);--wash:light-dark(#efe6d1,#241f18);--gold:light-dark(#94762c,#c9a85a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0}
@@ -22,7 +22,7 @@ p{margin:0 0 .9em}
 h1,h2,h3{font-weight:500;line-height:1.15;margin:0}
 h1{font-size:clamp(34px,5vw,46px);text-align:center;margin-bottom:.35em}
 h2{font-size:27px;margin:1.8em 0 .6em;text-align:center}
-h2::after{content:"";display:block;width:60px;margin:.45em auto 0;border-top:1px solid var(--rule)}
+h2::after{content:"❧";display:block;margin:.3em auto 0;font-size:.62em;color:var(--gold);letter-spacing:0}
 h3{font-size:21px;font-variant:small-caps;letter-spacing:.03em;margin:1.4em 0 .4em}
 .page{max-width:720px;margin:0 auto;padding:34px max(5vw,20px) 80px}
 .wide{max-width:920px}
@@ -51,7 +51,7 @@ header{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1p
 .hd{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:8px max(4vw,16px);min-height:52px}
 .brand{text-decoration:none;font-variant:small-caps;letter-spacing:.08em;font-size:19px;white-space:nowrap}
 nav.top{display:flex;gap:2px 16px;margin-left:auto;overflow-x:auto;font-size:17.5px}
-nav.top a{text-decoration:none;white-space:nowrap;padding:8px 0;color:var(--soft)}
+nav.top a{flex:none;text-decoration:none;white-space:nowrap;padding:8px 0;color:var(--soft)}
 nav.top a[aria-current=page]{color:var(--red)}
 .sbtn{background:none;border:0;font:inherit;font-size:17.5px;font-style:italic;color:var(--soft);cursor:pointer;min-height:44px;padding:0 4px;white-space:nowrap}
 @media(max-width:860px){.hd{flex-wrap:wrap;gap:0 12px}.brand{flex:1}nav.top{order:3;width:100%;margin:0;gap:0 18px;padding-bottom:4px}}
@@ -98,9 +98,49 @@ blockquote cite{display:block;font-style:normal;font-size:16px;color:var(--soft)
 .rtab tbody tr:last-child td,.rtab tbody tr:last-child th{border-bottom:2px solid var(--ink)}
 .rtab th[scope=row]{font-weight:400}
 .rtab td.m{color:var(--soft)}
-.plate{margin:1.6em 0;text-align:center}
-.plate img{max-width:100%;filter:sepia(.35) saturate(.8);border:1px solid var(--rule);padding:6px;background:var(--wash)}
-.plate figcaption{font-size:16px;font-style:italic;color:var(--soft);margin-top:6px}
+.plate{margin:1.8em auto;text-align:center;max-width:100%}
+.plate img{display:block;margin:0 auto;max-width:100%;max-height:520px;width:auto;filter:sepia(.22) saturate(.85);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:5px;padding:0;background:var(--wash)}
+.plate figcaption{font-size:15.5px;line-height:1.45;font-style:italic;color:var(--soft);margin:14px auto 0;max-width:34em}
+.plate figcaption .pl{font-style:normal;font-variant:small-caps;letter-spacing:.1em;color:var(--gold);margin-right:.4em}
+.plate.top{margin:.6em auto 2em}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:end;margin:1.8em 0}
+.pair .plate{margin:0}
+.pair .plate img{height:320px;max-height:none;width:100%;object-fit:cover}
+@media(max-width:560px){.pair{grid-template-columns:1fr}}
+/* lettrine */
+p.dc::first-letter{float:left;font-size:3.55em;line-height:.82;padding:.07em .09em 0 0;color:var(--red);font-weight:500}
+/* frontispice et page de titre en vis-à-vis */
+.tp.spread{flex-direction:row;flex-wrap:wrap;gap:40px 64px;align-items:center}
+.fronti{margin:0;max-width:460px;width:100%;text-align:center}
+.fronti img{width:100%;display:block;filter:sepia(.25) saturate(.85);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:6px}
+.fronti figcaption{font-size:15px;font-style:italic;color:var(--soft);margin-top:14px;line-height:1.4}
+.tp .col{display:flex;flex-direction:column;align-items:center;max-width:560px;width:100%}
+@media(max-width:1060px){.tp.spread{flex-direction:column-reverse}}
+/* le cours en chiffres */
+.chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 26px;margin:1.2em 0 .4em;text-align:center}
+@media(max-width:760px){.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.chiffres div{border-top:1px solid var(--rule);padding-top:12px}
+.chiffres b{display:block;font-weight:400;font-size:48px;line-height:1.05;color:var(--red);font-variant-numeric:lining-nums}
+.chiffres span{display:block;font-size:16.5px;line-height:1.4;margin-top:6px}
+.chiffres a{display:block;font-size:14px;font-style:italic;color:var(--soft);margin-top:6px;text-decoration:none}
+.chiffres a:hover{color:var(--red)}
+/* portes : les matières en images */
+.portes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 22px;margin:1.2em 0}
+@media(max-width:760px){.portes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.portes a{text-decoration:none;display:block;text-align:center}
+.portes img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;filter:sepia(.3) saturate(.8);border:1px solid var(--rule);transition:filter .3s}
+.portes a:hover img{filter:none}
+.portes b{display:block;font-weight:400;font-variant:small-caps;letter-spacing:.08em;font-size:20px;margin-top:10px}
+.portes a:hover b{color:var(--red)}
+.portes i{display:block;font-size:15.5px;line-height:1.4;color:var(--soft)}
+/* tableaux chiffrés */
+.bar{display:flex;align-items:center;gap:8px;min-width:110px}
+.bar span{height:8px;background:var(--red);border-radius:0 4px 4px 0;display:block}
+.bar em{font-style:normal;font-size:16px;color:var(--soft)}
+.rtab td.n,.rtab th.n{text-align:right;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+.rtab tr.tot td,.rtab tr.tot th{font-variant:small-caps;letter-spacing:.04em}
+.au{font-size:17px}
+.colophon{border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:5px;padding:22px 26px;margin:1.6em 0}
 .pager{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--rule);margin-top:2.4em;padding-top:14px;font-size:17.5px}
 .pager a{text-decoration:none;font-style:italic}
 .pager a:hover{color:var(--red)}
@@ -152,7 +192,7 @@ footer a{text-decoration:none;margin:0 8px}
 <main id="main">
 
 <section data-view="accueil">
- <div class="tp"><div class="frame">
+ <div class="tp spread"><figure class="fronti" data-fronti="smarie1919"></figure><div class="col"><div class="frame">
   <div class="t1">Le</div>
   <div class="t2">Cours classique</div>
   <div class="t3">ou</div>
@@ -166,7 +206,8 @@ footer a{text-decoration:none;margin:0 8px}
   <div class="im">Québec</div>
   <div class="yr">MMXXVI</div>
  </div>
- <a class="go" href="#table">Table des matières ↓</a></div>
+ <a class="go" href="#table">Table des matières ↓</a></div></div>
+ <div class="page wide" id="seuil"></div>
  <div class="page" id="table">
   <h1 style="font-size:32px;font-variant:small-caps;letter-spacing:.08em">Table des matières</h1>
   <div class="part">Première partie · Les matières</div>
@@ -218,8 +259,10 @@ footer a{text-decoration:none;margin:0 8px}
 <section data-view="credits" hidden><div class="page">
  <div class="crumb"><a href="#accueil">Table</a></div>
  <div class="kick">IV</div><h1>Planches et crédits</h1>
- <p class="lead">Les œuvres reproduites appartiennent au domaine public. Les reproductions proviennent de Wikimedia Commons.</p>
- <div id="credits"></div>
+ <p class="lead">Les œuvres reproduites appartiennent au domaine public ; deux photographies d'œuvres anciennes sont publiées sous licence libre, ce que chaque notice précise. Les reproductions proviennent de Wikimedia Commons.</p>
+ <div id="beau"></div>
+ <h2>Les planches</h2>
+ <div id="planches"></div>
 </div></section>
 
 </main>
@@ -249,8 +292,21 @@ const SUBMATCH={latin:["latin"],grec:["grec"],francais:["francais"],histoire:["h
 ].forEach(b=>{b.lg="fr";B.push(b)});
 const bById=Object.fromEntries(B.map(b=>[b.id,b]));
 LV.forEach(l=>{if(CLSX[l.id])l.rl=CLSX[l.id].ratio});
-const plate=k=>{k=IK(k);const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${esc(m.t)}, par ${esc(m.a)}, ${esc(m.d)}.</figcaption>`:""};
+const cap=m=>`${esc(m.t)}. — ${esc(m.a.charAt(0).toUpperCase()+m.a.slice(1))}, ${esc(m.d)}.`;
+const plate=k=>{k=IK(k);const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy"${m.pos?` style="object-position:${m.pos}"`:""}><figcaption>${cap(m)}</figcaption>`:""};
+let PLN=0;
+const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair">${k.map(x=>fig(x)).join("")}</div>`;const kk=IK(k),m=IMG[kk];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
+const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[«A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
 document.querySelectorAll("[data-plate]").forEach(f=>f.innerHTML=plate(f.dataset.plate));
+document.querySelectorAll("[data-fronti]").forEach(f=>{const m=IMG[f.dataset.fronti];f.innerHTML=`<img src="${m.f}" alt="${esc(m.t)}"><figcaption>${cap(m)}</figcaption>`});
+/* le seuil : quatre chiffres et six portes */
+{const s=(k,l)=>`<a href="${esc(SRC[k].u)}" rel="noopener">${esc(l)}</a>`;
+ const ch=[["8","années d'études, des Éléments latins à la seconde année de Philosophie",s("s19","Prospectus du collège Sainte-Marie, 1919")],
+  ["39","auteurs et recueils latins, grecs et français à traduire, de l'Epitome à Thucydide",s("q63","Programme du Petit Séminaire de Québec, 1863")],
+  ["37","heures d'examen écrit pour le baccalauréat, sans livres ni notes, sous un pseudonyme",s("lav","Annuaire de l'Université Laval, 1888-1889, p. 132")],
+  ["⅔","des points exigés à chacun des deux examens pour être bachelier ès arts",s("lav","Ibid., p. 131-132")]];
+ const po=[["latin","virgile","Latin"],["grec","homere","Grec"],["francais","fenelon","Français"],["histoire","franquelin","Histoire"],["philo","thomas","Philosophie"],["college","smarie1919","Le collège"]];
+ $("seuil").innerHTML=`<h2>Le cours en quatre chiffres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Entrer au collège</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
 $("nbook").textContent=B.length+" ouvrages";
 
 
@@ -272,9 +328,20 @@ $("clsList").innerHTML=LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l
 /* concordance des classes */
 const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","— (art métrique)"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Cursus philosophicus"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Cursus philosophicus"]};
 const concTable=()=>`<div class="scroll"><table class="rtab" style="min-width:560px"><thead><tr><th>Collège Sainte-Marie, 1919</th><th>Petit Séminaire de Québec, 1863</th><th>Petit Séminaire de Montréal, vers 1800</th><th><i>Ratio</i></th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th><td>${CONC[l.id][0]}</td><td>${CONC[l.id][1]}</td><td><i>${CONC[l.id][2]}</i></td></tr>`).join("")}</tbody></table></div>`;
-$("credits").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${esc(m.t)}, par ${esc(m.a)}, ${esc(m.d)}. ${esc(m.l)}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
+$("planches").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy"><figcaption>${cap(m)} ${esc(m.l)}. ${esc(m.lic||"")}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
+{const N=Notes();$("beau").innerHTML=`<div class="colophon">`+N.put(`<p class="sc red center" style="margin-bottom:.4em">De la beauté de ces pages</p><p>Saint Thomas d'Aquin enseigne que trois choses sont requises à la beauté : « premièrement l'intégrité ou perfection, car les choses tronquées sont laides par là même ; puis la proportion due, ou harmonie ; et enfin la clarté » (nous traduisons).<em> Ad pulchritudinem tria requiruntur : primo quidem integritas sive perfectio […] et debita proportio sive consonantia ; et iterum claritas.</em>{tho|Ia, q. 39, a. 8}</p><p class="small">On a voulu que ce livre y réponde. L'intégrité : chaque page a sa planche, son texte et ses notes, et rien n'y est avancé sans autorité. La proportion : une seule colonne, d'une largeur propre à la lecture, et des titres dont les grandeurs s'accordent entre elles. La clarté : le papier, l'encre, le rouge des rubriques et l'or discret des fleurons, pour éclairer sans distraire.</p>`)+N.html().replace(/<h2[^>]*>Notes et sources<\/h2>/,"")+`</div>`}
 
 
+
+/* tableau : les auteurs à traduire, classe par classe (Québec, 1863) */
+const base=x=>x.replace(/\s*\(.*$/,"");
+function autTable(N){const cnt=r=>r.la.length+r.gr.length+r.fr.length,mx=Math.max(...AUT63.map(cnt));
+ const d=k=>new Set(AUT63.flatMap(r=>r[k].map(base))).size;
+ return `<h2 id="t-tab">Ce qu'on lisait, classe par classe</h2>`+N.put(`<p>Au Petit Séminaire de Québec, en 1863, le programme nomme pour chaque classe les « auteurs à traduire ».{q63|de la Septième à la Rhétorique} Le tableau les reprend tels qu'ils y sont donnés ; la dernière colonne en fait le compte.</p>`)
+ +`<div class="scroll"><table class="rtab au" style="min-width:760px"><caption>Les auteurs à traduire au Petit Séminaire de Québec, 1863</caption><thead><tr><th>Classe</th><th>Latin</th><th>Grec</th><th>Français</th><th class="n">Auteurs</th></tr></thead><tbody>${AUT63.map(r=>`<tr><th scope="row"><a href="#${r.s}">${r.c}</a></th>${["la","gr","fr"].map(k=>r[k].length?`<td>${r[k].map(esc).join(", ")}</td>`:'<td class="m">—</td>').join("")}<td><div class="bar" title="${r.c} : ${cnt(r)} auteurs"><span style="width:${Math.round(cnt(r)/mx*70)}px"></span><em>${cnt(r)}</em></div></td></tr>`).join("")}<tr class="tot"><th scope="row">En tout</th><td>${d("la")} auteurs ou recueils</td><td>${d("gr")} auteurs</td><td>${d("fr")+1} auteurs</td><td class="n">${d("la")+d("gr")+d("fr")+1}</td></tr></tbody></table></div><p class="small center">Les auteurs qui reviennent d'une classe à l'autre ne sont comptés qu'une fois dans la dernière ligne ; Racine et Corneille, proposés au choix en Seconde, y comptent pour deux.</p>`}
+function bacTable(N){const t=a=>a.reduce((s,x)=>s+x[1],0),row=([m,p])=>`<tr><td>${esc(m)}</td><td class="n">${p}</td></tr>`;
+ return `<h2 id="m-bac">Au bout du cours : le baccalauréat</h2>`+N.put(`<p>À l'Université Laval, le candidat au baccalauréat subit deux examens écrits : celui des lettres, ordinairement après la Rhétorique, en six séances ; celui des sciences, à la fin du cours de Philosophie, en quatre.{lav|p. 131} Les deux examens durent en tout trente-sept heures. Le candidat n'apporte ni livres, ni notes, ni même de papier ; il signe ses copies d'un pseudonyme, et son nom n'est connu qu'après la correction.{lav|p. 132} Est bachelier ès arts celui qui conserve, à chacun des deux examens, au moins les deux tiers de ses points, sans tomber au-dessous du sixième en aucune matière.{lav|p. 132}</p>`)
+ +`<div class="pair" style="align-items:start">${[["Examen des lettres",BAC.lettres],["Examen des sciences",BAC.sciences]].map(([c,a])=>`<table class="rtab"><caption>${c}</caption><thead><tr><th>Matière</th><th class="n">Points</th></tr></thead><tbody>${a.map(row).join("")}<tr class="tot"><th scope="row">Total</th><td class="n">${t(a)}</td></tr><tr><td class="m">Deux tiers exigés</td><td class="n m">${Math.ceil(t(a)*2/3)}</td></tr></tbody></table>`).join("")}</div>`}
 
 /* programme */
 const S19={elements:{latin:"Grammaire latine (Ragon) ; Épitome ; Cicéron",grec:"—",francais:"Grammaire ; explication des auteurs ; La Fontaine",histoire:"Histoire sainte ; histoire du Canada ; géographie",autres:"Grand catéchisme ; arithmétique ; anglais"},
@@ -291,6 +358,7 @@ function renderProg(){const N=Notes();
  h+=`<div class="scroll"><table class="rtab" style="min-width:820px"><thead><tr><th>Classe</th><th>Latin</th><th>Grec</th><th>Français</th><th>Histoire</th><th>Philosophie, religion, sciences, anglais</th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th>${["latin","grec","francais","histoire","autres"].map(k=>{const v=S19[l.id][k];return v==="—"?'<td class="m">—</td>':`<td>${esc(v)}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
  h+=`<h2>Concordance des classes</h2>`+N.put(`<p>Les noms des classes ont changé avec le temps. Le Petit Séminaire de Québec les comptait encore à la française, de la septième à la rhétorique, et partageait en deux années ce que d'autres maisons nommaient les belles-lettres ;{q63|passim} le Petit Séminaire de Montréal commençait en sixième.{m00|II} Le <i>Ratio</i> ne compte que cinq classes de lettres, suivies du cours de philosophie.{rat|Règles des professeurs} La concordance qui suit est établie d'après le contenu des programmes ; elle n'est qu'approchée.</p>`)+concTable();
  h+=`<p class="small center">Les programmes de chaque matière, avec ceux de 1800, de 1839 et de 1863, se trouvent dans les pages des matières : <a href="#latin">latin</a>, <a href="#grec">grec</a>, <a href="#francais">français</a>, <a href="#histoire">histoire</a>, <a href="#philo">philosophie</a>.</p>`;
+ h+=bacTable(N);
  h+=N.html()+`<div class="pager"><a href="#but">← Du but des études</a><a href="#vie">La vie au collège →</a></div>`;
  $("progpage").innerHTML=h}
 
@@ -311,7 +379,7 @@ const jump=()=>{if(!pending)return;const el=$("b-"+pending);pending=null;if(el){
 
 /* pages de matière */
 function renderMat(k){const N=Notes(),M=MATX[k],keys=Object.keys(SUBJ),i=keys.indexOf(k),bs=B.filter(b=>b.m.includes(SUBMATCH[k][0])).sort((a,b)=>a.y-b.y);
- let h=`<div class="crumb"><a href="#accueil">Table</a> · Première partie</div><div class="kick">${R[i]}</div><h1>${SUBJ[k]}</h1><p class="lead">${esc(M.lead)}</p>`;
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · Première partie</div><div class="kick">${R[i]}</div><h1>${SUBJ[k]}</h1><p class="lead">${esc(M.lead)}</p>`;PLN=0;h+=fig(PLX.mat[k],"top");
  h+=`<p class="inline-toc"><a href="#${k}" data-to="m-why">Pourquoi on l'étudie</a> · <a href="#${k}" data-to="m-prog">Le programme</a> · <a href="#${k}" data-to="m-aut">Les auteurs</a> · <a href="#${k}" data-to="m-liv">Les livres</a> · <a href="#${k}" data-to="m-notes">Sources</a></p>`;
  h+=`<h2 id="m-why">Pourquoi on l'étudie</h2>`+M.why.map(p=>`<p>${N.put(p)}</p>`).join("");
  h+=`<h2 id="m-prog">Le programme, classe par classe</h2>`+LV.map(l=>M.prog[l.id]?`<p class="prog-c"><a class="cl" href="#${l.id}" style="text-decoration:none">${esc(l.n)}.</a> — ${N.put(M.prog[l.id])}</p>`:"").join("");
@@ -322,7 +390,7 @@ function renderMat(k){const N=Notes(),M=MATX[k],keys=Object.keys(SUBJ),i=keys.in
 
 /* fiches de classe */
 function renderLevel(id){const N=Notes(),i=LV.findIndex(l=>l.id===id),l=LV[i],C=CLSX[id],bs=B.filter(b=>b.lv.includes(id)).sort((a,b)=>a.y-b.y);
- let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a> · <a href="#programme">Programme</a></div><div class="kick">Classe ${R[i]}</div><h1>${esc(l.n)}</h1><p class="lead"><i>${esc(C.ratio)}</i> dans le <i>Ratio</i> · ${esc(CONC[id][0])} au Petit Séminaire de Québec (1863)</p>`;
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a> · <a href="#programme">Programme</a></div><div class="kick">Classe ${R[i]}</div><h1>${esc(l.n)}</h1><p class="lead"><i>${esc(C.ratio)}</i> dans le <i>Ratio</i> · ${esc(CONC[id][0])} au Petit Séminaire de Québec (1863)</p>`;PLN=0;h+=fig(PLX.cls[id],"top");
  h+=`<h2>Raison d'être de la classe</h2>`+C.raison.map(p=>`<p>${N.put(p)}</p>`).join("");
  h+=`<h2>Ce qu'on y étudie</h2>`+Object.entries(SUBJ).map(([k,v])=>MATX[k].prog[id]?`<p class="prog-c"><a class="cl" href="#${k}" style="text-decoration:none">${v}.</a> — ${N.put(MATX[k].prog[id])}</p>`:"").join("");
  if(bs.length)h+=`<h2>Livres de la classe</h2>${bs.map(bookRow).join("")}`;
@@ -334,10 +402,9 @@ function renderText(key){const N=Notes(),P=PGX[key],j=CPAGES.findIndex(c=>c[0]==
  let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a></div><div class="kick">${R[j]}</div><h1>${P.titre}</h1><p class="lead">${P.lead}</p>`;
  const heads=[...P.body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m=>m[1]);
  if(heads.length>2)h+=`<p class="inline-toc">${heads.map((x,n)=>`<a href="#${key}" data-to="t-${n}">${x}</a>`).join(" · ")}</p>`;
- let n=0;h+=N.put(P.body.replace(/<h2>/g,()=>`<h2 id="t-${n++}">`)).replace("@@CONC@@",concTable());
- if(key==="origines")h+=`<figure class="plate">${plate("college")}</figure>`;
- if(key==="vie")h+=`<figure class="plate">${plate("college")}</figure>`;
- if(key==="but")h+=`<figure class="plate">${plate("thomas")}</figure>`;
+ const PX=PLX.txt[key]||{};PLN=0;h+=fig(PX.top,"top");
+ let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i])})).replace("@@CONC@@",concTable());
+ if(key==="auteurs")h+=autTable(N);
  h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:'<a href="#college">← Le collège</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
  $("texte").innerHTML=h;}
 
@@ -369,6 +436,7 @@ window.ROUTE=function(){let h=location.hash.slice(1)||"accueil";if(h==="table")r
  views.forEach(s=>s.hidden=s.dataset.view!==v);
  document.querySelectorAll("nav.top a").forEach(a=>a.getAttribute("href")==="#"+nav?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  document.title=title?title+" · Le cours classique":"Le cours classique";
+ const sec=views.find(s=>s.dataset.view===v);if(sec&&v!=="accueil")dropcap(sec);
  window.scrollTo(0,0);if(v==="bibliotheque")requestAnimationFrame(jump);};
 }
 </script>

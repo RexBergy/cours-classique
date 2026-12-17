@@ -4,6 +4,7 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 
 | Clé | Ouvrage | Lien | Texte local | Pagination dans l’OCR |
 |---|---|---|---|---|
+| tho | Saint Thomas d'Aquin, Summa theologica, t. I (Prima pars), Turin, Marietti, 1926 — extrait : Ia, q. 39 | https://archive.org/details/sthomaeaquinatis0001thom | oui (extrait) | En-têtes de page en chiffres seuls (« 266 »). |
 | s19 | Prospectus du Collège Sainte-Marie, Montréal, 1919 | https://archive.org/details/cihm_79267 | oui | Par section du prospectus (« Matière de l’enseignement », « Discipline… »). |
 | q63 | Programme des études du Petit Séminaire de Québec, Québec, A. Côté, 1863 | https://archive.org/details/cihm_47543 | oui | Par classe (« Septième »… « Classes de philosophie »). |
 | q39 | Programme abrégé du cours d'études du Petit Séminaire de Québec pour l'année 1838-1839 | https://archive.org/details/cihm_47505 | oui | Par classe. |
