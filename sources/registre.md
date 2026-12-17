@@ -66,5 +66,5 @@ Décision de Philippe (17 déc. 2026) : pour l'école d'aujourd'hui, on prend le
 | cgar | Cégep Garneau, Formation générale 2026-2027 | https://espace-etudiant.cegepgarneau.ca/formation-generale-2026-2027/ |
 | pisa22 | CMEC, Measuring Up: PISA 2022 | https://www.cmec.ca/Publications/Lists/Publications/Attachments/438/PISA-2022_Canadian_Report_EN.pdf |
 | pisa25 | CMEC, Faits saillants PISA 2025 | https://www.cmec.ca/docs/pisa2025/PISA_2025_Highlights_FR.pdf |
-| lip | Loi sur l'instruction publique (RLRQ, c. I-13.3), art. 14 et 36 | https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3 |
+| lip | Loi sur l'instruction publique (RLRQ, c. I-13.3), art. 14 et 36. Texte non versé au dossier (site bloqué d'ici) : lu en ligne le 17 déc. 2026, extrait non vérifié par verifier.py | https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3 |
 | peica | MEQ, Faits saillants PEICA 2022 | https://cdn-contenu.quebec.ca/cdn-contenu/education/recherches/Faits_saillants_peica_2022.pdf |
