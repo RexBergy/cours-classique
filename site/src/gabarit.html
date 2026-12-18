@@ -20,7 +20,7 @@
 <meta name="theme-color" content="#f6f0e1" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1b1712" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext x='50' y='.9em' font-size='90' text-anchor='middle' fill='%238f1d1d'%3E%E2%9D%A7%3C/text%3E%3C/svg%3E">
-<meta name="claude:search" content="Site d'étude du cours classique, présenté comme un vieux livre : page de titre, table des matières, papier crème et caractères anciens. On y parcourt les matières (latin, grec, français, histoire, philosophie), le programme des huit classes du Ratio Studiorum et des collèges du Québec, et une bibliothèque d'ouvrages d'époque numérisés.">
+<meta name="claude:search" content="Site d'étude du cours classique du Canada français, présenté comme un vieux livre : table des matières, papier crème et caractères anciens. On y parcourt les matières (latin, grec, français, histoire, philosophie), le programme des huit classes du Ratio Studiorum et des collèges du Québec, et une bibliothèque d'ouvrages d'époque numérisés.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
@@ -371,13 +371,15 @@ const PARTS=[
   ["but","Du but des études","La fin que se proposaient les maîtres"],
   ["fruits","Des fruits de l'éducation classique","Les avantages, les vertus, les dispositions requises"],
   ["critiques","Le cours classique devant ses critiques","De la querelle des classiques au rapport Parent, et depuis"]]},
- {id:"ecole",n:"Troisième partie",t:"Le cours classique et l'école d'aujourd'hui",lead:"Les principes sur lesquels repose l'école québécoise depuis le rapport Parent, comparés à ceux du cours classique et des écoles américaines, et les maux qu'on reconnaît aujourd'hui à l'école.",pages:[
+ {id:"ecole",n:"Troisième partie",t:"Le cours classique et l'école d'aujourd'hui",lead:"Les principes sur lesquels repose l'école québécoise depuis le rapport Parent, comparés à ceux du cours classique et des écoles américaines ; les maux qu'on reconnaît aujourd'hui à l'école ; et la question de savoir si l'éducation classique convient encore à un temps où les machines savent calculer et écrire.",pages:[
   ["philosophies","Des deux philosophies de l'éducation","Saint Thomas, le Ratio et Mgr Paquet devant le rapport Parent et le Programme"],
   ["aujourdhui","Du cours classique et de l'école secondaire d'aujourd'hui","De la fin de chacun, de ses exigences et de ses fruits"],
   ["maux","Des maux de l'école d'aujourd'hui","La dépense, la discipline, la culture, la langue et les maîtres"],
-  ["amerique","Du cours classique et des écoles américaines","Yale, Harvard, la high school et Dewey"]]},
- {id:"retablissement",n:"Quatrième partie",t:"Du rétablissement du cours classique",lead:"Ce qui fait la substance du cours, ce que ses maîtres consentaient à y changer, le cadre que la loi fixe aujourd'hui, et les moyens de le rétablir.",pages:[
-  ["retablir","Du rétablissement du cours classique","Ce qui ne doit pas changer, le cadre de la loi, les moyens proposés"]]}];
+  ["amerique","Du cours classique et des écoles américaines","Yale, Harvard, la high school et Dewey"],
+  ["machines","Si l'éducation classique convient encore à un temps où les machines savent calculer et écrire","L'art et la prudence selon saint Thomas, la volonté selon l'abbé Groulx"]]},
+ {id:"retablissement",n:"Quatrième partie",t:"Du rétablissement du cours classique",lead:"Ce qui fait la substance du cours, ce que ses maîtres consentaient à y changer, le cadre que la loi fixe aujourd'hui et les moyens de le rétablir ; puis un abrégé du tout à l'usage de l'administration.",pages:[
+  ["retablir","Du rétablissement du cours classique","Ce qui ne doit pas changer, le cadre de la loi, les moyens proposés"],
+  ["abrege","Abrégé à l'usage de l'administration","Le cours en dix articles, avec les renvois aux preuves"]]}];
 const CPAGES=PARTS.flatMap(p=>p.pages);
 const PARTOF=Object.fromEntries(PARTS.flatMap(p=>p.pages.map(c=>[c[0],p])));
 const APPX=["vocabulaire","sources"];
@@ -472,7 +474,7 @@ function renderText(key){const N=Notes(),P=PGX[key],AP=key==="pourquoi",j=CPAGES
  const PX=PLX.txt[key]||{};PLN=0;h+=fig(PX.top,"top");
  let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i],"side")})).replace("@@CONC@@",concTable());
  if(key==="auteurs")h+=autTable(N);
- h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:j===0?'<a href="#pourquoi">← Pourquoi le cours classique ?</a>':AP?'<a href="#accueil">← Page de titre</a>':AX?'<a href="#accueil">← Table des matières</a>':'<a href="#accueil">← Table des matières</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
+ h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:j===0?'<a href="#pourquoi">← Pourquoi le cours classique ?</a>':AP?'<a href="#accueil">← Accueil</a>':AX?'<a href="#accueil">← Table des matières</a>':'<a href="#accueil">← Table des matières</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
  $("texte").innerHTML=h;}
 
 /* recherche */
