@@ -56,7 +56,7 @@
 
 ## 18 déc. 2026 — Refonte pour le grand public (plan approuvé par Philippe)
 - Le site parle en son nom : fin de la fiction du « prospectus d'un collège imaginaire » (description, avis au lecteur, avertissement de « Pourquoi ? », INSTRUCTIONS, README).
-- Organisation : Entrée, quatre parties (Ce qu'était le cours ; Sa valeur ; Le cours et l'école d'aujourd'hui ; Du rétablissement) et appendice ; menu en six entrées, repliable sur téléphone ; accueil qui dit d'abord l'objet du site, avec trois portes, puis la page de titre en frontispice ; numérotation continue des pages ; page « Crédits » mise en appendice.
+- Organisation : Entrée, quatre parties (Ce qu'était le cours ; Sa valeur ; Le cours et l'école d'aujourd'hui ; Du rétablissement) et appendice ; menu en six entrées, repliable sur téléphone ; accueil qui dit d'abord l'objet du site, avec trois portes (page de titre et frontispice retirés ensuite à la demande de Philippe) ; numérotation continue des pages ; page « Crédits » mise en appendice.
 - L'avis au lecteur devient la page d'appendice « De la méthode suivie et des sources » (#sources) ; #avis y renvoie.
 - Lexique commun appliqué par script ; redondances réduites (une page d'attache par citation maîtresse) ; usages mis au passé avec la maison et l'année (but, vie, fruits, méthode, têtes des matières) ; titres des raisons en forme « Que… » ; conclusions qui renvoyaient le jugement au lecteur retouchées.
 - Critiques : celles d'avant 1960 et du rapport Parent mises en forme d'articles (I à VII) ; articles d'après 1960 renumérotés VIII à XVII (renvois corrigés).

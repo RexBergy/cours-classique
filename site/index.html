@@ -69,7 +69,6 @@ nav.top a[aria-current=page]{color:var(--red)}
 .sbtn{background:none;border:0;font:inherit;font-size:17.5px;font-style:italic;color:var(--soft);cursor:pointer;min-height:44px;padding:0 4px;white-space:nowrap}
 .mbtn{display:none;font:inherit;font-size:16px;background:none;border:1px solid var(--rule);color:var(--ink);padding:5px 12px;cursor:pointer}
 @media(max-width:860px){.hd{flex-wrap:wrap;gap:0 12px}.brand{flex:1}.mbtn{display:block}nav.top{display:none;order:3;width:100%;margin:0;flex-direction:column;gap:0;padding:4px 0 10px;border-top:1px solid var(--rule)}nav.top.open{display:flex}nav.top a{padding:9px 0;border-bottom:1px dotted var(--rule)}}
-.entree+.tp{min-height:auto;padding-top:30px}
 .entree{max-width:760px;margin:0 auto;padding:46px 20px 10px;text-align:center}
 .entree h1{font-size:clamp(30px,5vw,42px);font-variant:small-caps;letter-spacing:.05em;font-weight:400;margin:0 0 .3em}
 .entree p{font-size:19px;line-height:1.55;margin:0 auto 1.1em;max-width:640px}
@@ -79,20 +78,6 @@ nav.top a[aria-current=page]{color:var(--red)}
 .toc-sub a{color:inherit}
 
 /* page de titre */
-.tp{min-height:calc(100vh - 53px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 20px 64px}
-.tp .frame{max-width:560px;width:100%;border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:6px;padding:48px 34px 40px}
-.tp .t1{font-variant:small-caps;letter-spacing:.3em;font-size:20px}
-.tp .t2{font-size:clamp(42px,8vw,64px);line-height:1;letter-spacing:.04em;margin:.12em 0 .18em;font-variant:small-caps}
-.tp .rl{width:120px;margin:16px auto;border-top:1px solid var(--ink)}
-.tp .t3{font-style:italic;font-size:19px}
-.tp .t4{font-variant:small-caps;letter-spacing:.08em;font-size:22px;line-height:1.35;margin:6px 0 4px}
-.tp .t5{font-size:17.5px;line-height:1.5;color:var(--soft)}
-.tp .ep{font-style:italic;color:var(--red);margin:26px 0 22px;font-size:19px}
-.tp .im{font-variant:small-caps;letter-spacing:.25em;font-size:18px}
-.tp .yr{letter-spacing:.2em;font-size:17px;color:var(--soft)}
-.tp .go.pq{display:block;margin-top:30px;font-size:21px;color:var(--red,#8b1a1a);font-style:normal;font-variant:small-caps;letter-spacing:.04em}
-.tp .go.pq+.go{display:block;margin-top:10px}
-.tp .go{margin-top:34px;font-style:italic;color:var(--soft);font-size:17px;text-decoration:none}
 
 /* table des matières */
 .toc-b{list-style:none;margin:0;padding:0}
@@ -133,13 +118,6 @@ blockquote cite{display:block;font-style:normal;font-size:16px;color:var(--soft)
 @media(max-width:560px){.pair{grid-template-columns:1fr}}
 /* lettrine */
 p.dc::first-letter{float:left;font-size:3.55em;line-height:.82;padding:.07em .09em 0 0;color:var(--red);font-weight:500}
-/* frontispice et page de titre en vis-à-vis */
-.tp.spread{flex-direction:row;flex-wrap:wrap;gap:40px 64px;align-items:center}
-.fronti{margin:0;max-width:460px;width:100%;text-align:center}
-.fronti img{width:100%;display:block;filter:sepia(.25) saturate(.85);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:6px}
-.fronti figcaption{font-size:15px;font-style:italic;color:var(--soft);margin-top:14px;line-height:1.4}
-.tp .col{display:flex;flex-direction:column;align-items:center;max-width:560px;width:100%}
-@media(max-width:1060px){.tp.spread{flex-direction:column-reverse}}
 /* le cours en chiffres */
 .chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 26px;margin:1.2em 0 .4em;text-align:center}
 @media(max-width:760px){.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -245,21 +223,6 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
   <p>Le présent site expose, d'après les documents mêmes du temps, ce que fut le cours classique, de la fondation du collège de Québec à la création des cégeps : la fin qu'il se proposait, ce qu'on y enseignait et comment, les fruits qu'on lui reconnaissait, les reproches qu'on lui a faits, et ce qu'il faudrait pour le rétablir aujourd'hui.</p>
   <div class="trois"><a href="#pourquoi">Pourquoi le cours classique ?</a><a href="#vie">La vie au collège</a><a href="#critiques">Les critiques et les réponses</a></div>
  </div>
- <div class="tp spread"><figure class="fronti" data-fronti="smarie1919"></figure><div class="col"><div class="frame">
-  <div class="t1">Le</div>
-  <div class="t2">Cours classique</div>
-  <div class="t3">ou</div>
-  <div class="rl"></div>
-  <div class="t4">Méthode pour apprendre<br>les lettres et la philosophie</div>
-  <div class="t5">selon le plan du <i>Ratio Studiorum</i><br>et l'usage des collèges du Canada</div>
-  <div class="rl"></div>
-  <div class="t5">avec les programmes, les auteurs<br>et les autorités du temps</div>
-  <div class="ep">Ad majorem Dei gloriam</div>
-  <div class="orn">❦</div>
-  <div class="im">Québec</div>
-  <div class="yr">MMXXVI</div>
- </div>
- <a class="go" href="#table">Table des matières ↓</a></div></div>
  <div class="page wide" id="seuil"></div>
  <div class="page" id="table">
   <h1 style="font-size:32px;font-variant:small-caps;letter-spacing:.08em">Table des matières</h1>
@@ -1315,7 +1278,6 @@ const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pai
 const numerote=(root,key)=>{let n=0;root.querySelectorAll("p").forEach(p=>{if((p.className&&p.className!=="dc")||p.closest("figure,table,.book,.notes,.colophon,.pager,.chiffres,.note,details,.lead"))return;n++;p.classList.add("np");p.id=key+"-p"+n;p.insertAdjacentHTML("afterbegin",`<a class="pn" href="#${key}-p${n}" title="Paragraphe ${n} : lien à citer" aria-label="Paragraphe ${n}">${n}</a>`)})};
 const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
 document.querySelectorAll("[data-plate]").forEach(f=>f.innerHTML=plate(f.dataset.plate));
-document.querySelectorAll("[data-fronti]").forEach(f=>{const m=IMG[f.dataset.fronti];f.innerHTML=`<img src="${m.f}" alt="${esc(m.t)}"><figcaption>${cap(m)}</figcaption>`});
 /* le seuil : quatre chiffres et six portes */
 {const s=(k,l)=>`<a href="${esc(SRC[k].u)}" rel="noopener">${esc(l)}</a>`;
  const ch=[["8","années d'études, des Éléments latins à la seconde année de Philosophie",s("s19","Prospectus du collège Sainte-Marie, 1919")],

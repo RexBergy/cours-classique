@@ -25,7 +25,7 @@ Règle des notes
 
 Style
 - Français des manuels du XIXe siècle (« On », « Il importe », tirets, petites capitales), mais phrases claires. Pas de format de livre pour la navigation.
-- Apparence : vieux livre crème, une colonne ; l'accueil dit d'abord l'objet du site, puis montre la page de titre ancienne en frontispice.
+- Apparence : vieux livre crème, une colonne ; l'accueil dit d'abord l'objet du site ; plus de page de titre ni de frontispice (retirés à la demande de Philippe, 18 déc.).
 - Organisation (18 déc. 2026) : Entrée (Pourquoi ?) ; I. Ce qu'était le cours ; II. Sa valeur ; III. Le cours et l'école d'aujourd'hui ; IV. Du rétablissement ; Appendice. Les parties et l'ordre des pages se règlent dans PARTS (site/src/gabarit.html).
 - Usages décrits : au passé, avec la maison et l'année (« Au collège Sainte-Marie, en 1919, … ») ; le présent est réservé aux principes.
 - Lexique commun (script réapplicable : /mnt/project-files/refonte-grand-public/lexique.py) : classes de Sainte-Marie avec majuscule (Éléments latins, Syntaxe, Méthode, Versification, Belles-Lettres, Rhétorique, Philosophie) ; rangs de Québec en minuscule (septième… seconde) ; l'art ou la matière en minuscule (la rhétorique de Cicéron) ; « le présent site » ; renvois « à la page <i>Titre</i> » avec lien ; « langues anciennes » (« langues mortes » seulement dans les citations).
