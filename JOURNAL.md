@@ -61,3 +61,8 @@
 - Lexique commun appliqué par script ; redondances réduites (une page d'attache par citation maîtresse) ; usages mis au passé avec la maison et l'année (but, vie, fruits, méthode, têtes des matières) ; titres des raisons en forme « Que… » ; conclusions qui renvoyaient le jugement au lecteur retouchées.
 - Critiques : celles d'avant 1960 et du rapport Parent mises en forme d'articles (I à VII) ; articles d'après 1960 renumérotés VIII à XVII (renvois corrigés).
 - Correction : la « clef de la science » est du Petit Séminaire de Montréal (m00), non du Séminaire de Québec (page des deux philosophies).
+
+## 18 déc. 2026 — Pages nouvelles de la refonte (PR B)
+- Page XVI « Si l'éducation classique convient encore à un temps où les machines savent calculer et écrire » (#machines, troisième partie) : rapport CSE-CEST sur l'IA générative (clé iag, 2024, extraits seuls) ; saint Thomas, Ia IIae q. 57 a. 3-5 (art et prudence ; la fin de a. 5 rép. 2, fautive dans la traduction, n'est pas citée) ; Groulx 1906, p. 11, 12, 14, 16 ; « Notre réflexion » et objections en forme d'article. Raison VI ajoutée à « Pourquoi ? ».
+- Page « Abrégé à l'usage de l'administration » (#abrege, quatrième partie), en dix articles avec renvois. Grille d'heures : aucune complète pour une maison du Québec ; on donne celle des Éléments latins du collège Saint-Jean d'Edmonton (sj55, Programme des études), en le disant.
+- Accueil : page de titre et frontispice retirés (demande de Philippe). 731 extraits retrouvés sur 731.
