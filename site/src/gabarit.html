@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le cours classique</title>
-<meta name="description" content="Site consacré au cours classique du Canada français, présenté comme le prospectus d'un collège imaginaire, mais entièrement fondé sur des documents d'époque. Chaque affirmation renvoie à sa source.">
+<meta name="description" content="Le cours classique du Canada français, de 1635 à 1967 : sa fin, son programme, sa méthode, ses fruits, les critiques qu'on lui a faites et les moyens de le rétablir aujourd'hui, d'après les documents mêmes du temps. Chaque affirmation renvoie à sa source.">
 <link rel="canonical" href="https://rexbergy.github.io/cours-classique/site/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CA">
 <meta property="og:site_name" content="Le cours classique">
 <meta property="og:title" content="Le cours classique">
-<meta property="og:description" content="Site consacré au cours classique du Canada français, présenté comme le prospectus d'un collège imaginaire, mais entièrement fondé sur des documents d'époque. Chaque affirmation renvoie à sa source.">
+<meta property="og:description" content="Le cours classique du Canada français, de 1635 à 1967 : sa fin, son programme, sa méthode, ses fruits, les critiques qu'on lui a faites et les moyens de le rétablir aujourd'hui, d'après les documents mêmes du temps. Chaque affirmation renvoie à sa source.">
 <meta property="og:url" content="https://rexbergy.github.io/cours-classique/site/">
 <meta property="og:image" content="https://rexbergy.github.io/cours-classique/site/img/partage.jpg">
 <meta property="og:image:width" content="1200">
@@ -67,23 +67,17 @@ nav.top{display:flex;gap:2px 16px;margin-left:auto;overflow-x:auto;font-size:17.
 nav.top a{flex:none;text-decoration:none;white-space:nowrap;padding:8px 0;color:var(--soft)}
 nav.top a[aria-current=page]{color:var(--red)}
 .sbtn{background:none;border:0;font:inherit;font-size:17.5px;font-style:italic;color:var(--soft);cursor:pointer;min-height:44px;padding:0 4px;white-space:nowrap}
-@media(max-width:860px){.hd{flex-wrap:wrap;gap:0 12px}.brand{flex:1}nav.top{order:3;width:100%;margin:0;gap:0 18px;padding-bottom:4px}}
+.mbtn{display:none;font:inherit;font-size:16px;background:none;border:1px solid var(--rule);color:var(--ink);padding:5px 12px;cursor:pointer}
+@media(max-width:860px){.hd{flex-wrap:wrap;gap:0 12px}.brand{flex:1}.mbtn{display:block}nav.top{display:none;order:3;width:100%;margin:0;flex-direction:column;gap:0;padding:4px 0 10px;border-top:1px solid var(--rule)}nav.top.open{display:flex}nav.top a{padding:9px 0;border-bottom:1px dotted var(--rule)}}
+.entree{max-width:760px;margin:0 auto;padding:46px 20px 10px;text-align:center}
+.entree h1{font-size:clamp(30px,5vw,42px);font-variant:small-caps;letter-spacing:.05em;font-weight:400;margin:0 0 .3em}
+.entree p{font-size:19px;line-height:1.55;margin:0 auto 1.1em;max-width:640px}
+.entree .trois{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:1.2em 0 .4em}
+.entree .trois a{font-variant:small-caps;letter-spacing:.05em;font-size:20px;color:var(--red);text-decoration:none;border-bottom:1px solid var(--rule)}
+.toc-sub{font-size:16px;color:var(--soft);margin:.1em 0 .8em 1.6em;line-height:1.6}
+.toc-sub a{color:inherit}
 
 /* page de titre */
-.tp{min-height:calc(100vh - 53px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:56px 20px 64px}
-.tp .frame{max-width:560px;width:100%;border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:6px;padding:48px 34px 40px}
-.tp .t1{font-variant:small-caps;letter-spacing:.3em;font-size:20px}
-.tp .t2{font-size:clamp(42px,8vw,64px);line-height:1;letter-spacing:.04em;margin:.12em 0 .18em;font-variant:small-caps}
-.tp .rl{width:120px;margin:16px auto;border-top:1px solid var(--ink)}
-.tp .t3{font-style:italic;font-size:19px}
-.tp .t4{font-variant:small-caps;letter-spacing:.08em;font-size:22px;line-height:1.35;margin:6px 0 4px}
-.tp .t5{font-size:17.5px;line-height:1.5;color:var(--soft)}
-.tp .ep{font-style:italic;color:var(--red);margin:26px 0 22px;font-size:19px}
-.tp .im{font-variant:small-caps;letter-spacing:.25em;font-size:18px}
-.tp .yr{letter-spacing:.2em;font-size:17px;color:var(--soft)}
-.tp .go.pq{display:block;margin-top:30px;font-size:21px;color:var(--red,#8b1a1a);font-style:normal;font-variant:small-caps;letter-spacing:.04em}
-.tp .go.pq+.go{display:block;margin-top:10px}
-.tp .go{margin-top:34px;font-style:italic;color:var(--soft);font-size:17px;text-decoration:none}
 
 /* table des matières */
 .toc-b{list-style:none;margin:0;padding:0}
@@ -124,13 +118,6 @@ blockquote cite{display:block;font-style:normal;font-size:16px;color:var(--soft)
 @media(max-width:560px){.pair{grid-template-columns:1fr}}
 /* lettrine */
 p.dc::first-letter{float:left;font-size:3.55em;line-height:.82;padding:.07em .09em 0 0;color:var(--red);font-weight:500}
-/* frontispice et page de titre en vis-à-vis */
-.tp.spread{flex-direction:row;flex-wrap:wrap;gap:40px 64px;align-items:center}
-.fronti{margin:0;max-width:460px;width:100%;text-align:center}
-.fronti img{width:100%;display:block;filter:sepia(.25) saturate(.85);border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:6px}
-.fronti figcaption{font-size:15px;font-style:italic;color:var(--soft);margin-top:14px;line-height:1.4}
-.tp .col{display:flex;flex-direction:column;align-items:center;max-width:560px;width:100%}
-@media(max-width:1060px){.tp.spread{flex-direction:column-reverse}}
 /* le cours en chiffres */
 .chiffres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 26px;margin:1.2em 0 .4em;text-align:center}
 @media(max-width:760px){.chiffres{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -221,7 +208,8 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 <body>
 <header><div class="hd">
  <a class="brand" href="#accueil">Le cours classique</a>
- <nav class="top" aria-label="Navigation principale"><a href="#pourquoi">Pourquoi ?</a><a href="#latin">Latin</a><a href="#grec">Grec</a><a href="#francais">Français</a><a href="#histoire">Histoire</a><a href="#philo">Philosophie</a><a href="#college">Le collège</a><a href="#bibliotheque">Bibliothèque</a></nav>
+ <button class="mbtn" id="openM" type="button" aria-expanded="false" aria-controls="navtop">Menu</button>
+ <nav class="top" id="navtop" aria-label="Navigation principale"><a href="#pourquoi">Pourquoi ?</a><a href="#cours">Le cours</a><a href="#valeur">Sa valeur</a><a href="#ecole">Aujourd'hui</a><a href="#retablissement">Le rétablir</a><a href="#bibliotheque">Bibliothèque</a></nav>
  <button class="sbtn" id="openS" type="button">Chercher</button>
 </div></header>
 
@@ -230,35 +218,21 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 <main id="main">
 
 <section data-view="accueil">
- <div class="tp spread"><figure class="fronti" data-fronti="smarie1919"></figure><div class="col"><div class="frame">
-  <div class="t1">Le</div>
-  <div class="t2">Cours classique</div>
-  <div class="t3">ou</div>
-  <div class="rl"></div>
-  <div class="t4">Méthode pour apprendre<br>les lettres et la philosophie</div>
-  <div class="t5">selon le plan du <i>Ratio Studiorum</i><br>et l'usage des collèges du Canada</div>
-  <div class="rl"></div>
-  <div class="t5">avec les programmes, les auteurs<br>et les autorités du temps</div>
-  <div class="ep">Ad majorem Dei gloriam</div>
-  <div class="orn">❦</div>
-  <div class="im">Québec</div>
-  <div class="yr">MMXXVI</div>
+ <div class="entree">
+  <h1>Le cours classique du Canada français</h1>
+  <p>Le présent site expose, d'après les documents mêmes du temps, ce que fut le cours classique, de la fondation du collège de Québec à la création des cégeps : la fin qu'il se proposait, ce qu'on y enseignait et comment, les fruits qu'on lui reconnaissait, les reproches qu'on lui a faits, et ce qu'il faudrait pour le rétablir aujourd'hui.</p>
+  <div class="trois"><a href="#pourquoi">Pourquoi le cours classique ?</a><a href="#vie">La vie au collège</a><a href="#critiques">Les critiques et les réponses</a></div>
  </div>
- <a class="go pq" href="#pourquoi">Pourquoi le cours classique ? →</a>
- <a class="go" href="#table">Table des matières ↓</a></div></div>
- <div class="page" id="avis"></div>
  <div class="page wide" id="seuil"></div>
  <div class="page" id="table">
   <h1 style="font-size:32px;font-variant:small-caps;letter-spacing:.08em">Table des matières</h1>
-  <div class="part">Avant-propos</div>
+  <div class="part">Entrée</div>
   <ul class="toc-b"><li><a href="#pourquoi"><b>Pourquoi le cours classique ?</b></a><span class="dots"></span><span class="pg">—</span><span class="sub">Ce qu'était le cours, sa fin, ses moyens, et les raisons d'y revenir</span></li></ul>
-  <div class="part">Première partie · Les matières</div>
-  <ul class="toc-b" id="tocM"></ul>
-  <div class="part">Seconde partie · Le collège</div>
-  <ul class="toc-b" id="tocC"></ul>
+  <div id="tocP"></div>
   <div class="part">Appendice</div>
   <ul class="toc-b">
    <li><a href="#vocabulaire"><b>Des mots du collège</b></a><span class="dots"></span><span class="pg">—</span><span class="sub">Le sens des termes qu'on employait au collège</span></li>
+   <li><a href="#sources"><b>De la méthode suivie et des sources</b></a><span class="dots"></span><span class="pg">—</span><span class="sub">Qui parle dans ces pages, d'après quels documents, et comment lire les notes</span></li>
    <li><a href="#bibliotheque"><b>Bibliothèque</b></a><span class="dots"></span><span class="pg" id="nbook"></span><span class="sub">Les ouvrages d'époque, numérisés</span></li>
    <li><a href="#credits"><b>Planches et crédits</b></a><span class="dots"></span><span class="pg">—</span></li>
   </ul>
@@ -268,13 +242,7 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 <section data-view="matiere" hidden><div class="page" id="mat"></div></section>
 <section data-view="classe" hidden><div class="page" id="classe"></div></section>
 
-<section data-view="college" hidden><div class="page">
- <div class="crumb"><a href="#accueil">Table</a></div>
- <div class="kick">Seconde partie</div><h1>Le collège</h1>
- <p class="lead">Ce que le collège se propose, ce qu'il enseigne, comment l'on y vit, et ce qu'on en retire.</p>
- <ul class="toc-b" id="tocC2"></ul>
- <h2>Les huit classes</h2><ul class="toc-b" id="clsList"></ul>
-</div></section>
+<section data-view="partie" hidden><div class="page" id="partie"></div></section>
 
 <section data-view="programme" hidden><div class="page wide" id="progpage"></div></section>
 <section data-view="texte" hidden><div class="page" id="texte"></div></section>
@@ -297,7 +265,7 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 
 <section data-view="credits" hidden><div class="page">
  <div class="crumb"><a href="#accueil">Table</a></div>
- <div class="kick">IV</div><h1>Planches et crédits</h1>
+ <div class="kick">Appendice</div><h1>Planches et crédits</h1>
  <p class="lead">Les œuvres reproduites appartiennent au domaine public ; deux photographies d'œuvres anciennes sont publiées sous licence libre, ce que chaque notice précise. Les reproductions proviennent de Wikimedia Commons.</p>
  <div id="beau"></div>
  <h2>Les planches</h2>
@@ -305,7 +273,7 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 </div></section>
 
 </main>
-<footer><a href="#accueil">Table des matières</a>·<a href="#latin">Latin</a>·<a href="#college">Le collège</a>·<a href="#bibliotheque">Bibliothèque</a>·<a href="#credits">Crédits</a><div style="margin-top:10px">Les programmes sont ceux du collège Sainte-Marie (1919) et du Petit Séminaire de Québec (1863), cités d'après les originaux.</div></footer>
+<footer><a href="#accueil">Table des matières</a>·<a href="#pourquoi">Pourquoi ?</a>·<a href="#cours">Le cours</a>·<a href="#retablissement">Le rétablir</a>·<a href="#bibliotheque">Bibliothèque</a>·<a href="#sources">Méthode et sources</a>·<a href="#credits">Crédits</a><div style="margin-top:10px">Les programmes sont ceux du collège Sainte-Marie (1919) et du Petit Séminaire de Québec (1863), cités d'après les originaux.</div></footer>
 
 <script>
 {
@@ -370,16 +338,14 @@ const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pai
 const numerote=(root,key)=>{let n=0;root.querySelectorAll("p").forEach(p=>{if((p.className&&p.className!=="dc")||p.closest("figure,table,.book,.notes,.colophon,.pager,.chiffres,.note,details,.lead"))return;n++;p.classList.add("np");p.id=key+"-p"+n;p.insertAdjacentHTML("afterbegin",`<a class="pn" href="#${key}-p${n}" title="Paragraphe ${n} : lien à citer" aria-label="Paragraphe ${n}">${n}</a>`)})};
 const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
 document.querySelectorAll("[data-plate]").forEach(f=>f.innerHTML=plate(f.dataset.plate));
-document.querySelectorAll("[data-fronti]").forEach(f=>{const m=IMG[f.dataset.fronti];f.innerHTML=`<img src="${m.f}" alt="${esc(m.t)}"><figcaption>${cap(m)}</figcaption>`});
 /* le seuil : quatre chiffres et six portes */
 {const s=(k,l)=>`<a href="${esc(SRC[k].u)}" rel="noopener">${esc(l)}</a>`;
  const ch=[["8","années d'études, des Éléments latins à la seconde année de Philosophie",s("s19","Prospectus du collège Sainte-Marie, 1919")],
   ["39","auteurs et recueils latins, grecs et français à traduire, de l'Epitome à Thucydide",s("q63","Programme du Petit Séminaire de Québec, 1863")],
   ["37","heures d'examen écrit pour le baccalauréat, sans livres ni notes, sous un pseudonyme",s("lav","Annuaire de l'Université Laval, 1888-1889, p. 132")],
   ["⅔","des points exigés à chacun des deux examens pour être bachelier ès arts",s("lav","Ibid., p. 131-132")]];
- const po=[["latin","virgile","Latin"],["grec","homere","Grec"],["francais","fenelon","Français"],["histoire","franquelin","Histoire"],["philo","thomas","Philosophie"],["college","smarie1919","Le collège"]];
- $("seuil").innerHTML=`<h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Entrer au collège</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
-{const N=Notes();$("avis").innerHTML=(N.put(AVIS)+N.html().replace(/<h2[^>]*>Notes et sources<\/h2>/,'<p class="sc red center" style="margin-top:1.6em">Notes</p>')).replace(/(data-to|id)="([nr])-/g,'$1="a$2-').replace(/href="#[^"]*" data-to/g,'href="#accueil" data-to')+`<div class="orn">❦</div>`}
+ const po=[["pourquoi","hero","Pourquoi ?"],["cours","virgile","Ce qu'était le cours"],["valeur","thomas","Sa valeur"],["ecole","classe","L'école d'aujourd'hui"],["retablissement","pseminaire","Le rétablir"],["bibliotheque","franquelin","Bibliothèque"]];
+ $("seuil").innerHTML=`<h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Les parties de l'ouvrage</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
 $("nbook").textContent=B.length+" ouvrages";
 
 
@@ -391,12 +357,38 @@ function Notes(){const list=[],map={};return{
  html(){return list.length?`<h2 id="m-notes">Notes et sources</h2><ol class="notes">${list.map(([k,loc],i)=>`<li id="n-${i+1}">${SRC[k].u?`<a href="${esc(SRC[k].u)}" rel="noopener"><i>${esc(SRC[k].t)}</i></a>`:`<i>${esc(SRC[k].t)}</i>`}${loc?", "+esc(loc):""}.</li>`).join("")}</ol>`:""}}}
 
 /* table des matières */
-const CPAGES=[["but","Du but des études","Ce que le collège se propose"],["programme","Le programme des huit classes","D'après le collège Sainte-Marie et le Petit Séminaire de Québec"],["vie","La vie au collège","L'année, la journée, la piété, les sociétés, les jeux"],["acces","De l'admission des élèves et de la dépense du cours","Ce que coûtait le collège, les bourses, les conditions d'entrée"],["fruits","Des fruits de l'éducation classique","Les avantages, les vertus, les dispositions requises"],["pedagogie","La méthode d'enseignement","Prélection, répétition, correction, émulation"],["maitre","Le maître et l'élève","Saint Thomas, le Ratio, l'abbé Groulx"],["auteurs","Les grands auteurs","Homère et Virgile, Cicéron et Démosthène, Fénelon et Bossuet"],["manuels","Les manuels","Québec 1863, Rigaud 1875, Sainte-Marie 1919"],["critiques","Le cours classique devant ses critiques","De la querelle des classiques au rapport Parent"],["aujourdhui","Du cours classique et de l'école secondaire d'aujourd'hui","De la fin de chacun, de ses exigences et de ses fruits"],["philosophies","Des deux philosophies de l'éducation","Saint Thomas, le Ratio et Mgr Paquet devant le rapport Parent et le Programme"],["amerique","Du cours classique et des écoles américaines","Yale, Harvard, la high school et Dewey"],["maux","Des maux de l'école d'aujourd'hui","La dépense, la discipline, la culture, la langue et les maîtres"],["retablir","Du rétablissement du cours classique","Ce qui ne doit pas changer, le cadre de la loi, les moyens proposés"],["origines","Les origines du cours","De Messine à Québec"]];
-const tocM=()=>{
- $("tocM").innerHTML=Object.entries(SUBJ).map(([k,v],i)=>`<li><a href="#${k}"><b>${R[i]}. ${v}</b></a><span class="dots"></span><span class="pg">programme</span><span class="sub">${esc(MATX[k].lead.split(/[.:;]/)[0])}</span></li>`).join("")};
-tocM();
-$("tocC").innerHTML=$("tocC2").innerHTML=CPAGES.map(([h,t,s],i)=>`<li><a href="#${h}"><b>${R[i]}. ${t}</b></a><span class="dots"></span><span class="pg">${R[i]}</span><span class="sub">${s}</span></li>`).join("");
-$("clsList").innerHTML=LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l.n)}</b></a><span class="dots"></span><span class="pg"><i>${esc(l.rl)}</i></span></li>`).join("");
+const PARTS=[
+ {id:"cours",n:"Première partie",t:"Ce qu'était le cours classique",lead:"Ses origines, son programme, sa méthode, ses auteurs et ses manuels, la vie des élèves et les conditions d'entrée.",pages:[
+  ["origines","Les origines du cours","De Messine à Québec"],
+  ["programme","Le programme des huit classes","D'après le collège Sainte-Marie et le Petit Séminaire de Québec"],
+  ["pedagogie","La méthode d'enseignement","Prélection, répétition, correction, émulation"],
+  ["maitre","Le maître et l'élève","Saint Thomas, le Ratio, l'abbé Groulx"],
+  ["auteurs","Les grands auteurs","Homère et Virgile, Cicéron et Démosthène, Fénelon et Bossuet"],
+  ["manuels","Les manuels","Québec 1863, Rigaud 1875, Sainte-Marie 1919"],
+  ["vie","La vie au collège","L'année, la journée, la piété, les sociétés, les jeux"],
+  ["acces","De l'admission des élèves et de la dépense du cours","Ce que coûtait le cours, les bourses, les conditions d'entrée"]]},
+ {id:"valeur",n:"Deuxième partie",t:"De la valeur du cours classique",lead:"La fin que se proposaient les maîtres, les fruits qu'on reconnaissait au cours, et les reproches qu'on lui a faits avant et après 1960.",pages:[
+  ["but","Du but des études","La fin que se proposaient les maîtres"],
+  ["fruits","Des fruits de l'éducation classique","Les avantages, les vertus, les dispositions requises"],
+  ["critiques","Le cours classique devant ses critiques","De la querelle des classiques au rapport Parent, et depuis"]]},
+ {id:"ecole",n:"Troisième partie",t:"Le cours classique et l'école d'aujourd'hui",lead:"Les principes sur lesquels repose l'école québécoise depuis le rapport Parent, comparés à ceux du cours classique et des écoles américaines, et les maux qu'on reconnaît aujourd'hui à l'école.",pages:[
+  ["philosophies","Des deux philosophies de l'éducation","Saint Thomas, le Ratio et Mgr Paquet devant le rapport Parent et le Programme"],
+  ["aujourdhui","Du cours classique et de l'école secondaire d'aujourd'hui","De la fin de chacun, de ses exigences et de ses fruits"],
+  ["maux","Des maux de l'école d'aujourd'hui","La dépense, la discipline, la culture, la langue et les maîtres"],
+  ["amerique","Du cours classique et des écoles américaines","Yale, Harvard, la high school et Dewey"]]},
+ {id:"retablissement",n:"Quatrième partie",t:"Du rétablissement du cours classique",lead:"Ce qui fait la substance du cours, ce que ses maîtres consentaient à y changer, le cadre que la loi fixe aujourd'hui, et les moyens de le rétablir.",pages:[
+  ["retablir","Du rétablissement du cours classique","Ce qui ne doit pas changer, le cadre de la loi, les moyens proposés"]]}];
+const CPAGES=PARTS.flatMap(p=>p.pages);
+const PARTOF=Object.fromEntries(PARTS.flatMap(p=>p.pages.map(c=>[c[0],p])));
+const APPX=["vocabulaire","sources"];
+const pageLi=([h,t,s])=>{const i=CPAGES.findIndex(c=>c[0]===h);return `<li><a href="#${h}"><b>${R[i]}. ${t}</b></a><span class="dots"></span><span class="pg">${R[i]}</span><span class="sub">${s}</span></li>`};
+const detailCours=()=>`<p class="toc-sub">Les cinq matières : ${Object.entries(SUBJ).map(([k,v])=>`<a href="#${k}">${v}</a>`).join(" · ")}<br>Les huit classes : ${LV.map(l=>`<a href="#${l.id}">${esc(l.n)}</a>`).join(" · ")}</p>`;
+$("tocP").innerHTML=PARTS.map(p=>`<div class="part"><a href="#${p.id}" style="color:inherit;text-decoration:none">${p.n} · ${p.t}</a></div><ul class="toc-b">${p.pages.map(pageLi).join("")}</ul>${p.id==="cours"?detailCours():""}`).join("");
+function renderPart(id){const k=PARTS.findIndex(p=>p.id===id),p=PARTS[k],pv=PARTS[k-1],nx=PARTS[k+1];
+ let h=`<div class="crumb"><a href="#accueil">Table</a></div><div class="kick">${p.n}</div><h1>${p.t}</h1><p class="lead">${p.lead}</p><ul class="toc-b">${p.pages.map(pageLi).join("")}</ul>`;
+ if(id==="cours")h+=`<h2>Les cinq matières</h2><ul class="toc-b">${Object.entries(SUBJ).map(([k2,v],i)=>`<li><a href="#${k2}"><b>${v}</b></a><span class="dots"></span><span class="pg">matière</span><span class="sub">${esc(MATX[k2].lead.split(/[.:;]/)[0])}</span></li>`).join("")}</ul><h2>Les huit classes</h2><ul class="toc-b">${LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l.n)}</b></a><span class="dots"></span><span class="pg"><i>${esc(l.rl)}</i></span></li>`).join("")}</ul>`;
+ h+=`<div class="pager">${pv?`<a href="#${pv.id}">← ${pv.t}</a>`:'<a href="#pourquoi">← Pourquoi le cours classique ?</a>'}${nx?`<a href="#${nx.id}">${nx.t} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
+ $("partie").innerHTML=h}
 
 /* concordance des classes */
 const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","— (art métrique)"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Cursus philosophicus"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Cursus philosophicus"]};
@@ -426,13 +418,14 @@ const S19={elements:{latin:"Grammaire latine (Ragon) ; Épitome ; Cicéron",grec
  philo1:{latin:"—",grec:"—",francais:"—",histoire:"—",autres:"Logique et métaphysique (Jouin) ; apologétique ; algèbre, trigonométrie ; chimie ; histoire naturelle"},
  philo2:{latin:"—",grec:"—",francais:"—",histoire:"—",autres:"Théodicée et morale (Jouin) ; apologétique ; mécanique, physique, cosmographie"}};
 function renderProg(){const N=Notes();
- let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a></div><div class="kick">II</div><h1>Le programme des huit classes</h1><p class="lead">Ce que l'on étudie dans chaque classe, d'après le programme du collège Sainte-Marie de Montréal.</p>`;
+ const jp=CPAGES.findIndex(c=>c[0]==="programme");
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a></div><div class="kick">${R[jp]}</div><h1>Le programme des huit classes</h1><p class="lead">Ce que l'on étudiait dans chaque classe, d'après le programme du collège Sainte-Marie de Montréal en 1919.</p>`;
  h+=N.put(`<p>Le cours d'études, tout en restant vraiment classique, est adapté aux exigences du pays : outre les lettres latines, grecques et françaises, il comprend l'histoire, la géographie, les mathématiques et l'anglais. Après la rhétorique suivent deux années consacrées à la philosophie, aux mathématiques et aux sciences naturelles.{s19|Cours classique} Le tableau suivant donne la matière de l'enseignement de chaque classe.{s19|Matière de l'enseignement}</p>`);
  h+=`<div class="scroll"><table class="rtab" style="min-width:820px"><thead><tr><th>Classe</th><th>Latin</th><th>Grec</th><th>Français</th><th>Histoire</th><th>Philosophie, religion, sciences, anglais</th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th>${["latin","grec","francais","histoire","autres"].map(k=>{const v=S19[l.id][k];return v==="—"?'<td class="m">—</td>':`<td>${esc(v)}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
  h+=`<h2>Concordance des classes</h2>`+N.put(`<p>Les noms des classes ont changé avec le temps. Le Petit Séminaire de Québec les comptait encore à la française, de la septième à la rhétorique, et partageait en deux années ce que d'autres maisons nommaient les belles-lettres ;{q63|passim} le Petit Séminaire de Montréal commençait en sixième.{m00|II} Le <i>Ratio</i> ne compte que cinq classes de lettres, suivies du cours de philosophie.{rat|Règles des professeurs} La concordance qui suit est établie d'après le contenu des programmes ; elle n'est qu'approchée.</p>`)+concTable();
  h+=`<p class="small center">Les programmes de chaque matière, avec ceux de 1800, de 1839 et de 1863, se trouvent dans les pages des matières : <a href="#latin">latin</a>, <a href="#grec">grec</a>, <a href="#francais">français</a>, <a href="#histoire">histoire</a>, <a href="#philo">philosophie</a>.</p>`;
  h+=bacTable(N);
- h+=N.html()+`<div class="pager"><a href="#but">← Du but des études</a><a href="#vie">La vie au collège →</a></div>`;
+ h+=N.html()+`<div class="pager"><a href="#${CPAGES[jp-1][0]}">← ${CPAGES[jp-1][1]}</a><a href="#${CPAGES[jp+1][0]}">${CPAGES[jp+1][1]} →</a></div>`;
  $("progpage").innerHTML=h}
 
 /* bibliothèque */
@@ -452,42 +445,43 @@ const jump=()=>{if(!pending)return;const el=$("b-"+pending);pending=null;if(el){
 
 /* pages de matière */
 function renderMat(k){const N=Notes(),M=MATX[k],keys=Object.keys(SUBJ),i=keys.indexOf(k),bs=B.filter(b=>b.m.includes(SUBMATCH[k][0])).sort((a,b)=>a.y-b.y);
- let h=`<div class="crumb"><a href="#accueil">Table</a> · Première partie</div><div class="kick">${R[i]}</div><h1>${SUBJ[k]}</h1><p class="lead">${esc(M.lead)}</p>`;PLN=0;h+=fig(PLX.mat[k],"top");
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a> · <a href="#programme">Le programme</a></div><div class="kick">Matière ${R[i]}</div><h1>${SUBJ[k]}</h1><p class="lead">${esc(M.lead)}</p>`;PLN=0;h+=fig(PLX.mat[k],"top");
  h+=`<p class="inline-toc"><a href="#${k}" data-to="m-why">Pourquoi on l'étudie</a> · <a href="#${k}" data-to="m-prog">Le programme</a> · ${M.bac?`<a href="#${k}" data-to="m-exam">L'examen</a> · `:""}<a href="#${k}" data-to="m-aut">Les auteurs</a> · <a href="#${k}" data-to="m-liv">Les livres</a> · <a href="#${k}" data-to="m-notes">Sources</a></p>`;
  h+=`<h2 id="m-why">Pourquoi on l'étudie</h2>`+M.why.map(p=>`<p>${N.put(p)}</p>`).join("");
  h+=`<h2 id="m-prog">Le programme, classe par classe</h2>`+LV.map(l=>M.prog[l.id]?`<p class="prog-c"><a class="cl" href="#${l.id}" style="text-decoration:none">${esc(l.n)}.</a> — ${N.put(M.prog[l.id])}</p>`:"").join("");
  if(M.bac)h+=`<h2 id="m-exam">À l'examen du baccalauréat (Laval, 1888)</h2><p>${N.put(M.bac)}</p>`;
  h+=`<h2 id="m-aut">Les auteurs et les ouvrages</h2>`+M.auteurs.map(([a,b])=>`<p><span class="sc red">${a}.</span> — ${N.put(b)}</p>`).join("");
  h+=`<h2 id="m-liv">Les livres</h2>${bs.map(bookRow).join("")||'<p class="center muted">Aucun livre encore.</p>'}`;
- h+=N.html()+`<div class="pager">${keys[i-1]?`<a href="#${keys[i-1]}">← ${SUBJ[keys[i-1]]}</a>`:'<a href="#accueil">← Table des matières</a>'}${keys[i+1]?`<a href="#${keys[i+1]}">${SUBJ[keys[i+1]]} →</a>`:'<a href="#college">Le collège →</a>'}</div>`;
+ h+=N.html()+`<div class="pager">${keys[i-1]?`<a href="#${keys[i-1]}">← ${SUBJ[keys[i-1]]}</a>`:'<a href="#programme">← Le programme</a>'}${keys[i+1]?`<a href="#${keys[i+1]}">${SUBJ[keys[i+1]]} →</a>`:'<a href="#programme">Le programme →</a>'}</div>`;
  $("mat").innerHTML=h;}
 
 /* fiches de classe */
 function renderLevel(id){const N=Notes(),i=LV.findIndex(l=>l.id===id),l=LV[i],C=CLSX[id],bs=B.filter(b=>b.lv.includes(id)).sort((a,b)=>a.y-b.y);
- let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#college">Le collège</a> · <a href="#programme">Programme</a></div><div class="kick">Classe ${R[i]}</div><h1>${esc(l.n)}</h1><p class="lead"><i>${esc(C.ratio)}</i> dans le <i>Ratio</i> · ${esc(CONC[id][0])} au Petit Séminaire de Québec (1863)</p>`;PLN=0;h+=fig(PLX.cls[id],"top");
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a> · <a href="#programme">Le programme</a></div><div class="kick">Classe ${R[i]}</div><h1>${esc(l.n)}</h1><p class="lead"><i>${esc(C.ratio)}</i> dans le <i>Ratio Studiorum</i> · ${esc(CONC[id][0])} au Petit Séminaire de Québec (1863)</p>`;PLN=0;h+=fig(PLX.cls[id],"top");
  h+=`<h2>Raison d'être de la classe</h2>`+C.raison.map(p=>`<p>${N.put(p)}</p>`).join("");
  h+=`<h2>Ce qu'on y étudie</h2>`+Object.entries(SUBJ).map(([k,v])=>MATX[k].prog[id]?`<p class="prog-c"><a class="cl" href="#${k}" style="text-decoration:none">${v}.</a> — ${N.put(MATX[k].prog[id])}</p>`:"").join("");
  if(bs.length)h+=`<h2>Livres de la classe</h2>${bs.map(bookRow).join("")}`;
- h+=N.html()+`<div class="pager">${LV[i-1]?`<a href="#${LV[i-1].id}">← ${esc(LV[i-1].n)}</a>`:'<a href="#programme">← Programme</a>'}${LV[i+1]?`<a href="#${LV[i+1].id}">${esc(LV[i+1].n)} →</a>`:'<a href="#college">Le collège →</a>'}</div>`;
+ h+=N.html()+`<div class="pager">${LV[i-1]?`<a href="#${LV[i-1].id}">← ${esc(LV[i-1].n)}</a>`:'<a href="#programme">← Programme</a>'}${LV[i+1]?`<a href="#${LV[i+1].id}">${esc(LV[i+1].n)} →</a>`:'<a href="#programme">Le programme →</a>'}</div>`;
  $("classe").innerHTML=h;}
 
 /* pages rédigées */
-function renderText(key){const N=Notes(),P=PGX[key],AP=key==="pourquoi",j=CPAGES.findIndex(c=>c[0]===key),AX=!AP&&j<0,pv=AP||AX?null:CPAGES[j-1],nx=AP?CPAGES[0]:AX?null:CPAGES[j+1];
- let h=`<div class="crumb"><a href="#accueil">Table</a>${AP||AX?"":` · <a href="#college">Le collège</a>`}</div><div class="kick">${AP?"Avant-propos":AX?"Appendice":R[j]}</div><h1>${P.titre}</h1><p class="lead">${P.lead}</p>`;
+function renderText(key){const N=Notes(),P=PGX[key],AP=key==="pourquoi",j=CPAGES.findIndex(c=>c[0]===key),AX=!AP&&j<0,PT=PARTOF[key],pv=AP||AX?null:CPAGES[j-1],nx=AP?CPAGES[0]:AX?null:CPAGES[j+1];
+ let h=`<div class="crumb"><a href="#accueil">Table</a>${PT?` · <a href="#${PT.id}">${PT.n}</a>`:""}</div><div class="kick">${AP?"Entrée":AX?"Appendice":R[j]}</div><h1>${P.titre}</h1><p class="lead">${P.lead}</p>`;
  const heads=[...P.body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m=>m[1]);
  if(heads.length>2)h+=`<p class="inline-toc">${heads.map((x,n)=>`<a href="#${key}" data-to="t-${n}">${x}</a>`).join(" · ")}</p>`;
  const PX=PLX.txt[key]||{};PLN=0;h+=fig(PX.top,"top");
  let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i],"side")})).replace("@@CONC@@",concTable());
  if(key==="auteurs")h+=autTable(N);
- h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:AP?'<a href="#accueil">← Page de titre</a>':AX?'<a href="#pourquoi">← Pourquoi le cours classique ?</a>':'<a href="#college">← Le collège</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
+ h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:j===0?'<a href="#pourquoi">← Pourquoi le cours classique ?</a>':AP?'<a href="#accueil">← Page de titre</a>':AX?'<a href="#accueil">← Table des matières</a>':'<a href="#accueil">← Table des matières</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
  $("texte").innerHTML=h;}
 
 /* recherche */
-const IDX=[...Object.entries(SUBJ).map(([k,v])=>({k:"Matière",t:v,h:"#"+k})),...LV.map(l=>({k:"Classe",t:l.n,h:"#"+l.id})),{k:"Page",t:"Pourquoi le cours classique ?",h:"#pourquoi"},{k:"Page",t:"Des mots du collège (vocabulaire)",h:"#vocabulaire"},...CPAGES.map(([h,x])=>({k:"Page",t:x,h:"#"+h})),...B.map(b=>({k:"Ouvrage",t:b.t+" ("+b.a+", "+b.y+")",h:"#bibliotheque",b:b.id}))];
+const IDX=[...Object.entries(SUBJ).map(([k,v])=>({k:"Matière",t:v,h:"#"+k})),...LV.map(l=>({k:"Classe",t:l.n,h:"#"+l.id})),{k:"Page",t:"Pourquoi le cours classique ?",h:"#pourquoi"},{k:"Page",t:"Des mots du collège (vocabulaire)",h:"#vocabulaire"},{k:"Page",t:"De la méthode suivie et des sources",h:"#sources"},...PARTS.map(p=>({k:"Partie",t:p.n+" : "+p.t,h:"#"+p.id})),...CPAGES.map(([h,x])=>({k:"Page",t:x,h:"#"+h})),...B.map(b=>({k:"Ouvrage",t:b.t+" ("+b.a+", "+b.y+")",h:"#bibliotheque",b:b.id}))];
 let sel=0;
 function srender(){const q=norm($("sq").value.trim()),hits=q?IDX.filter(x=>norm(x.t).includes(q)).slice(0,14):IDX.slice(0,8);sel=0;$("sres").innerHTML=hits.map((x,i)=>`<a href="${x.h}" ${x.b?`data-b="${x.b}"`:""} class="${i?"":"on"}"><span>${esc(x.k)}</span>${esc(x.t)}</a>`).join("")||'<p class="muted">Aucun résultat.</p>'}
 const openS=()=>{$("sov").hidden=false;$("sq").value="";srender();$("sq").focus()},closeS=()=>{$("sov").hidden=true;$("openS").focus()};
-$("openS").onclick=openS;$("sq").addEventListener("input",srender);
+$("openS").onclick=openS;
+$("openM").onclick=()=>{const o=$("navtop").classList.toggle("open");$("openM").setAttribute("aria-expanded",String(o))};$("sq").addEventListener("input",srender);
 $("sov").addEventListener("click",e=>{if(e.target.id==="sov")closeS();if(e.target.closest(".sres a"))$("sov").hidden=true});
 document.addEventListener("keydown",e=>{if(!$("sov").hidden){if(e.key==="Escape")closeS();else if(/Arrow(Down|Up)/.test(e.key)){e.preventDefault();const as=[...$("sres").querySelectorAll("a")];if(!as.length)return;as[sel].classList.remove("on");sel=(sel+(e.key==="ArrowDown"?1:-1)+as.length)%as.length;as[sel].classList.add("on")}else if(e.key==="Enter"){const a=$("sres").querySelectorAll("a")[sel];if(a){e.preventDefault();a.click()}}return}
  if(e.key==="/"&&!/input|select|textarea/i.test(document.activeElement.tagName)){e.preventDefault();openS()}});
@@ -496,22 +490,23 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[data-b]");if(a
 
 /* routage */
 const views=[...document.querySelectorAll("[data-view]")];
-const NAVOF={college:"college",programme:"college",origines:"college",bibliotheque:"bibliotheque",credits:"",accueil:""};
-const TT={college:"Le collège",programme:"Le programme",origines:"Les origines du cours",bibliotheque:"Bibliothèque",credits:"Planches et crédits"};
+const NAVOF={programme:"cours",bibliotheque:"bibliotheque",credits:"",accueil:""};
+const TT={programme:"Le programme des huit classes",bibliotheque:"Bibliothèque",credits:"Planches et crédits"};
 window.ROUTE=function(){let h=location.hash.slice(1)||"accueil";if(h==="table")return;
  let para=null;{const m=h.match(/^(.+)-p(\d+)$/);if(m&&(SUBJ[m[1]]||lvById[m[1]]||PGX[m[1]])){para=h;h=m[1]}}
- const AL={cours:"latin",paquet:"but",doctrine:"but",matieres:"latin"};if(AL[h]){location.replace("#"+AL[h]);return}
+ const AL={college:"cours",paquet:"but",doctrine:"but",matieres:"programme",avis:"sources"};if(AL[h]){location.replace("#"+AL[h]);return}
  let v=h,nav=NAVOF[h]??"",title=TT[h];
- if(SUBJ[h]){v="matiere";nav=h;renderMat(h);title=SUBJ[h]}
- else if(lvById[h]){v="classe";nav="college";renderLevel(h);title=lvById[h].n}
- else if(PGX[h]){v="texte";nav=h==="pourquoi"?"pourquoi":h==="vocabulaire"?"":"college";renderText(h);title=PGX[h].titre}
+ if(SUBJ[h]){v="matiere";nav="cours";renderMat(h);title=SUBJ[h]}
+ else if(lvById[h]){v="classe";nav="cours";renderLevel(h);title=lvById[h].n}
+ else if(PARTS.some(p=>p.id===h)){v="partie";nav=h;renderPart(h);title=PARTS.find(p=>p.id===h).t}
+ else if(PGX[h]){v="texte";nav=h==="pourquoi"?"pourquoi":PARTOF[h]?PARTOF[h].id:"";renderText(h);title=PGX[h].titre}
  else if(h==="programme"){renderProg()}
  else if(!views.some(s=>s.dataset.view===h)){v="accueil";nav=""}
- if(v==="accueil")tocM();
  views.forEach(s=>s.hidden=s.dataset.view!==v);
  document.querySelectorAll("nav.top a").forEach(a=>a.getAttribute("href")==="#"+nav?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
  document.title=title?title+" · Le cours classique":"Le cours classique";
  const sec=views.find(s=>s.dataset.view===v);if(sec&&v!=="accueil"){dropcap(sec);if(v==="matiere"||v==="classe"||v==="texte")numerote(sec,h)}
+ $("navtop").classList.remove("open");$("openM").setAttribute("aria-expanded","false");
  window.scrollTo(0,0);if(para){const el=$(para);if(el){el.scrollIntoView({block:"start"});el.classList.add("hl");setTimeout(()=>el.classList.remove("hl"),2400)}}if(v==="bibliotheque")requestAnimationFrame(jump);};
 }
 </script>
