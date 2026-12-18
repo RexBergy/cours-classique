@@ -1,4 +1,4 @@
-Projet : « Le cours classique », site présenté comme le prospectus d'un collège classique imaginaire du Canada français, mais entièrement fondé sur des documents d'époque. Site publié : https://rexbergy.github.io/cours-classique/ (GitHub Pages, dépôt RexBergy/cours-classique)
+Projet : « Le cours classique », site qui expose au grand public et à l'administration le cours classique du Canada français, sa doctrine, ses fruits, ses critiques et les moyens de le rétablir, entièrement fondé sur les documents. Le site parle en son propre nom : il ne se présente plus comme le prospectus d'un collège fictif (décision de Philippe, 18 déc. 2026). Site publié : https://rexbergy.github.io/cours-classique/ (GitHub Pages, dépôt RexBergy/cours-classique)
 
 Sources
 - Uniquement des documents antérieurs à 1960, de préférence fin XIXe - début XXe siècle.
@@ -25,7 +25,13 @@ Règle des notes
 
 Style
 - Français des manuels du XIXe siècle (« On », « Il importe », tirets, petites capitales), mais phrases claires. Pas de format de livre pour la navigation.
-- Apparence : vieux livre crème, une colonne, page d'accueil en page de titre, une section par matière.
+- Apparence : vieux livre crème, une colonne ; l'accueil dit d'abord l'objet du site, puis montre la page de titre ancienne en frontispice.
+- Organisation (18 déc. 2026) : Entrée (Pourquoi ?) ; I. Ce qu'était le cours ; II. Sa valeur ; III. Le cours et l'école d'aujourd'hui ; IV. Du rétablissement ; Appendice. Les parties et l'ordre des pages se règlent dans PARTS (site/src/gabarit.html).
+- Usages décrits : au passé, avec la maison et l'année (« Au collège Sainte-Marie, en 1919, … ») ; le présent est réservé aux principes.
+- Lexique commun (script réapplicable : /mnt/project-files/refonte-grand-public/lexique.py) : classes de Sainte-Marie avec majuscule (Éléments latins, Syntaxe, Méthode, Versification, Belles-Lettres, Rhétorique, Philosophie) ; rangs de Québec en minuscule (septième… seconde) ; l'art ou la matière en minuscule (la rhétorique de Cicéron) ; « le présent site » ; renvois « à la page <i>Titre</i> » avec lien ; « langues anciennes » (« langues mortes » seulement dans les citations).
+- Nos propres raisonnements se signalent toujours (« Il nous paraît », « c'est ici notre raisonnement », « Ce que nous proposons ») ; « on » sert à l'exposé.
+- Une citation maîtresse a une seule page d'attache ; ailleurs, on la rappelle en une demi-phrase avec un lien. Ne pas finir chaque page en renvoyant le jugement au lecteur : cette réserve est dite une fois, à la page « De la méthode suivie et des sources ».
+- Les reproches faits au cours s'examinent en forme d'articles de la Somme (Objection, Mais c'est le contraire, Réponse, réponses aux objections), numérotés de suite sur la page des critiques.
 
 Façon de travailler
 - Le dépôt GitHub RexBergy/cours-classique (branche main) est la seule référence. L'archive /mnt/project-files/cours-classique-projet.zip n'est qu'une copie ancienne : ne plus y écrire ; partir toujours d'un clone à jour du dépôt.
