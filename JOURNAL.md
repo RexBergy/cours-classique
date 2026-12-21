@@ -72,3 +72,8 @@
 - Erreurs et contradictions corrigées : Homère en troisième (1863), fables de Fénelon en classe préparatoire, compte des auteurs de 1863 (15, 17, 7), Ratio des classes de Versification et de Philosophie II, Méthode à Saint-Jean (1958), anachronisme sur Mgr Paquet, effet de la loi de 1967, avertissements « exception à la règle », renvoi de l'article XVII à la page des moyens.
 - Usages remis au passé avec la maison et l'année ; redondances réduites (concordance, reproche « école des riches », œuvre d'autorité, Schwickerath, frère Untel 1973) ; renvois du jugement au lecteur retirés.
 - Relevé complet : /mnt/project-files/relecture-peigne-fin/releve-corrections.md ; script réapplicable : /mnt/project-files/relecture-peigne-fin/corrections.py. 732 extraits retrouvés.
+
+## 21 déc. 2026 — Méthode d'enseignement : la mémoire et le corps (demande de Philippe)
+- Page « De la méthode d'enseignement » (#pedagogie) : deux sections nouvelles, « De la mémoire et de la récitation » et « Du soin du corps et des récréations ».
+- Sources nouvelles au registre et dans SRC : ser (Sertillanges, La vie intellectuelle, 1921) et roch (Rochemonteix, t. II, 1889 ; le texte était déjà au dossier). 49 lignes ajoutées au relevé ; 781 extraits retrouvés.
+- La page d'où vient le vœu du congrès de 1914 sur l'Évangile (act p. 118) est déduite des en-têtes 117 et 119, celui de la p. 118 manquant dans l'OCR.
