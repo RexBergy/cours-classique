@@ -66,3 +66,9 @@
 - Page XVI « Si l'éducation classique convient encore à un temps où les machines savent calculer et écrire » (#machines, troisième partie) : rapport CSE-CEST sur l'IA générative (clé iag, 2024, extraits seuls) ; saint Thomas, Ia IIae q. 57 a. 3-5 (art et prudence ; la fin de a. 5 rép. 2, fautive dans la traduction, n'est pas citée) ; Groulx 1906, p. 11, 12, 14, 16 ; « Notre réflexion » et objections en forme d'article. Raison VI ajoutée à « Pourquoi ? ».
 - Page « Abrégé à l'usage de l'administration » (#abrege, quatrième partie), en dix articles avec renvois. Grille d'heures : aucune complète pour une maison du Québec ; on donne celle des Éléments latins du collège Saint-Jean d'Edmonton (sj55, Programme des études), en le disant.
 - Accueil : page de titre et frontispice retirés (demande de Philippe). 731 extraits retrouvés sur 731.
+
+## 18 déc. 2026 — Relecture au peigne fin (demande de Philippe)
+- Toutes les pages relues. Titres, descriptions et sous-titres uniformisés (forme « De… », descriptions « Où l'on… », sous-titres courts) ; parties renommées (Du cours classique, De sa valeur, Du cours et de l'école d'aujourd'hui, De son rétablissement).
+- Erreurs et contradictions corrigées : Homère en troisième (1863), fables de Fénelon en classe préparatoire, compte des auteurs de 1863 (15, 17, 7), Ratio des classes de Versification et de Philosophie II, Méthode à Saint-Jean (1958), anachronisme sur Mgr Paquet, effet de la loi de 1967, avertissements « exception à la règle », renvoi de l'article XVII à la page des moyens.
+- Usages remis au passé avec la maison et l'année ; redondances réduites (concordance, reproche « école des riches », œuvre d'autorité, Schwickerath, frère Untel 1973) ; renvois du jugement au lecteur retirés.
+- Relevé complet : /mnt/project-files/relecture-peigne-fin/releve-corrections.md ; script réapplicable : /mnt/project-files/relecture-peigne-fin/corrections.py. 732 extraits retrouvés.

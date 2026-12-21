@@ -220,8 +220,8 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 <section data-view="accueil">
  <div class="entree">
   <h1>Le cours classique du Canada français</h1>
-  <p>Le présent site expose, d'après les documents mêmes du temps, ce que fut le cours classique, de la fondation du collège de Québec à la création des cégeps : la fin qu'il se proposait, ce qu'on y enseignait et comment, les fruits qu'on lui reconnaissait, les reproches qu'on lui a faits, et ce qu'il faudrait pour le rétablir aujourd'hui.</p>
-  <div class="trois"><a href="#pourquoi">Pourquoi le cours classique ?</a><a href="#vie">La vie au collège</a><a href="#critiques">Les critiques et les réponses</a></div>
+  <p>Le présent site expose, d'après les documents mêmes du temps, ce que fut le cours classique, de l'ouverture du Petit Séminaire de Québec, en 1668, à la création des cégeps : la fin qu'il se proposait, ce qu'on y enseignait et comment, les fruits qu'on lui reconnaissait, les reproches qu'on lui a faits, et ce qu'il faudrait pour le rétablir aujourd'hui.</p>
+  <div class="trois"><a href="#pourquoi">Pourquoi le cours classique ?</a><a href="#vie">De la vie au collège</a><a href="#critiques">Des critiques faites au cours</a></div>
  </div>
  <div class="page wide" id="seuil"></div>
  <div class="page" id="table">
@@ -358,27 +358,27 @@ function Notes(){const list=[],map={};return{
 
 /* table des matières */
 const PARTS=[
- {id:"cours",n:"Première partie",t:"Ce qu'était le cours classique",lead:"Ses origines, son programme, sa méthode, ses auteurs et ses manuels, la vie des élèves et les conditions d'entrée.",pages:[
-  ["origines","Les origines du cours","De Messine à Québec"],
-  ["programme","Le programme des huit classes","D'après le collège Sainte-Marie et le Petit Séminaire de Québec"],
-  ["pedagogie","La méthode d'enseignement","Prélection, répétition, correction, émulation"],
-  ["maitre","Le maître et l'élève","Saint Thomas, le Ratio, l'abbé Groulx"],
-  ["auteurs","Les grands auteurs","Homère et Virgile, Cicéron et Démosthène, Fénelon et Bossuet"],
-  ["manuels","Les manuels","Québec 1863, Rigaud 1875, Sainte-Marie 1919"],
-  ["vie","La vie au collège","L'année, la journée, la piété, les sociétés, les jeux"],
-  ["acces","De l'admission des élèves et de la dépense du cours","Ce que coûtait le cours, les bourses, les conditions d'entrée"]]},
- {id:"valeur",n:"Deuxième partie",t:"De la valeur du cours classique",lead:"La fin que se proposaient les maîtres, les fruits qu'on reconnaissait au cours, et les reproches qu'on lui a faits avant et après 1960.",pages:[
+ {id:"cours",n:"Première partie",t:"Du cours classique",lead:"Ses origines, son programme, sa méthode, ses auteurs et ses manuels, la vie des élèves et les conditions d'entrée.",pages:[
+  ["origines","Des origines du cours","Le <i>Ratio</i>, les collèges du pays, l'université"],
+  ["programme","Du programme des huit classes","Les matières de chaque classe, le baccalauréat"],
+  ["pedagogie","De la méthode d'enseignement","Prélection, répétition, correction, émulation"],
+  ["maitre","Du maître et de l'élève","L'office du maître, le travail de l'élève, la volonté"],
+  ["auteurs","Des grands auteurs","Homère et Virgile, Cicéron et Démosthène, Fénelon et Bossuet"],
+  ["manuels","Des manuels","Les livres de classe de trois maisons"],
+  ["vie","De la vie au collège","L'année, la journée, la piété, les jeux, la discipline"],
+  ["acces","De l'admission et de la dépense","La pension, les bourses, les conditions d'entrée"]]},
+ {id:"valeur",n:"Deuxième partie",t:"De sa valeur",lead:"La fin que se proposaient les maîtres, les fruits qu'on reconnaissait au cours, et les reproches qu'on lui a faits.",pages:[
   ["but","Du but des études","La fin que se proposaient les maîtres"],
   ["fruits","Des fruits de l'éducation classique","Les avantages, les vertus, les dispositions requises"],
-  ["critiques","Le cours classique devant ses critiques","De la querelle des classiques au rapport Parent, et depuis"]]},
- {id:"ecole",n:"Troisième partie",t:"Le cours classique et l'école d'aujourd'hui",lead:"Les principes sur lesquels repose l'école québécoise depuis le rapport Parent, comparés à ceux du cours classique et des écoles américaines ; les maux qu'on reconnaît aujourd'hui à l'école ; et la question de savoir si l'éducation classique convient encore à un temps où les machines savent calculer et écrire.",pages:[
-  ["philosophies","Des deux philosophies de l'éducation","Saint Thomas, le Ratio et Mgr Paquet devant le rapport Parent et le Programme"],
-  ["aujourdhui","Du cours classique et de l'école secondaire d'aujourd'hui","De la fin de chacun, de ses exigences et de ses fruits"],
+  ["critiques","Des critiques faites au cours","Dix-sept reproches examinés en forme d'articles"]]},
+ {id:"ecole",n:"Troisième partie",t:"Du cours et de l'école d'aujourd'hui",lead:"Les principes de l'école québécoise depuis le rapport Parent, ceux des écoles américaines, les maux de l'école d'aujourd'hui, et la place de l'éducation classique au temps des machines.",pages:[
+  ["philosophies","Des deux philosophies de l'éducation","Le cours classique devant le rapport Parent et le Programme"],
+  ["aujourdhui","Du cours classique et de l'école secondaire","La fin, les exigences et les fruits de chacun"],
   ["maux","Des maux de l'école d'aujourd'hui","La dépense, la discipline, la culture, la langue et les maîtres"],
-  ["amerique","Du cours classique et des écoles américaines","Yale, Harvard, la high school et Dewey"],
-  ["machines","Si l'éducation classique convient encore à un temps où les machines savent calculer et écrire","L'art et la prudence selon saint Thomas, la volonté selon l'abbé Groulx"]]},
- {id:"retablissement",n:"Quatrième partie",t:"Du rétablissement du cours classique",lead:"Ce qui fait la substance du cours, ce que ses maîtres consentaient à y changer, le cadre que la loi fixe aujourd'hui et les moyens de le rétablir ; puis un abrégé du tout à l'usage de l'administration.",pages:[
-  ["retablir","Du rétablissement du cours classique","Ce qui ne doit pas changer, le cadre de la loi, les moyens proposés"],
+  ["amerique","Des écoles américaines","Yale, Harvard, la <i>high school</i> et Dewey"],
+  ["machines","De l'éducation classique au temps des machines","L'art et la prudence, l'éducation de la volonté"]]},
+ {id:"retablissement",n:"Quatrième partie",t:"De son rétablissement",lead:"Ce qui fait la substance du cours, le cadre que la loi fixe aujourd'hui, les moyens de le rétablir, et un abrégé à l'usage de l'administration.",pages:[
+  ["retablir","Des moyens de rétablir le cours","Ce qui ne doit pas changer, le cadre de la loi, les moyens"],
   ["abrege","Abrégé à l'usage de l'administration","Le cours en dix articles, avec les renvois aux preuves"]]}];
 const CPAGES=PARTS.flatMap(p=>p.pages);
 const PARTOF=Object.fromEntries(PARTS.flatMap(p=>p.pages.map(c=>[c[0],p])));
@@ -393,7 +393,7 @@ function renderPart(id){const k=PARTS.findIndex(p=>p.id===id),p=PARTS[k],pv=PART
  $("partie").innerHTML=h}
 
 /* concordance des classes */
-const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","— (art métrique)"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Cursus philosophicus"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Cursus philosophicus"]};
+const CONC={elements:["Septième","Sixième","Infima grammatica"],syntaxe:["Sixième","Cinquième","Media grammatica"],methode:["Cinquième","Quatrième","Suprema grammatica"],versification:["Quatrième","Troisième","—"],"belles-lettres":["Troisième et Seconde","Seconde","Humanitas"],rhetorique:["Rhétorique","Rhétorique","Rhetorica"],philo1:["Philosophie, 1re année","Philosophie, 1re année","Logica"],philo2:["Philosophie, 2e année","Philosophie, 2e année","Physica"]};
 const concTable=()=>`<div class="scroll"><table class="rtab" style="min-width:560px"><thead><tr><th>Collège Sainte-Marie, 1919</th><th>Petit Séminaire de Québec, 1863</th><th>Petit Séminaire de Montréal, vers 1800</th><th><i>Ratio</i></th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th><td>${CONC[l.id][0]}</td><td>${CONC[l.id][1]}</td><td><i>${CONC[l.id][2]}</i></td></tr>`).join("")}</tbody></table></div>`;
 $("planches").innerHTML=Object.keys(IMG).map(k=>{const m=IMG[k];return `<figure class="plate"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"><figcaption>${cap(m)} ${esc(m.l)}. ${esc(m.lic||"")}. <a href="${esc(m.u)}" rel="noopener">Notice</a></figcaption></figure>`}).join("");
 {const N=Notes();$("beau").innerHTML=`<div class="colophon">`+N.put(`<p class="sc red center" style="margin-bottom:.4em">De la beauté de ces pages</p><p>Saint Thomas d'Aquin enseigne que trois choses sont requises à la beauté : « premièrement l'intégrité ou perfection, car les choses tronquées sont laides par là même ; puis la proportion due, ou harmonie ; et enfin la clarté » (nous traduisons).<em> Ad pulchritudinem tria requiruntur : primo quidem integritas sive perfectio […] et debita proportio sive consonantia ; et iterum claritas.</em>{tho|Ia, q. 39, a. 8}</p><p class="small">On a voulu que ce livre y réponde. L'intégrité : chaque page a sa planche, son texte et ses notes, et rien n'y est avancé sans autorité. La proportion : une seule colonne, d'une largeur propre à la lecture, et des titres dont les grandeurs s'accordent entre elles ; sur grand écran, les notes et les planches passent dans les marges, comme aux livres anciens. Pour l'étude, les paragraphes sont numérotés dans la marge de gauche : le numéro donne l'adresse du passage, qu'on peut copier pour le citer. La clarté enfin, que doivent procurer le papier, l'encre, le rouge des rubriques et l'or discret des fleurons, sans jamais distraire le lecteur de sa lecture.</p>`)+N.html().replace(/<h2[^>]*>Notes et sources<\/h2>/,"")+`</div>`}
@@ -421,8 +421,8 @@ const S19={elements:{latin:"Grammaire latine (Ragon) ; Épitome ; Cicéron",grec
  philo2:{latin:"—",grec:"—",francais:"—",histoire:"—",autres:"Théodicée et morale (Jouin) ; apologétique ; mécanique, physique, cosmographie"}};
 function renderProg(){const N=Notes();
  const jp=CPAGES.findIndex(c=>c[0]==="programme");
- let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a></div><div class="kick">${R[jp]}</div><h1>Le programme des huit classes</h1><p class="lead">Ce que l'on étudiait dans chaque classe, d'après le programme du collège Sainte-Marie de Montréal en 1919.</p>`;
- h+=N.put(`<p>Le cours d'études, tout en restant vraiment classique, est adapté aux exigences du pays : outre les lettres latines, grecques et françaises, il comprend l'histoire, la géographie, les mathématiques et l'anglais. Après la rhétorique suivent deux années consacrées à la philosophie, aux mathématiques et aux sciences naturelles.{s19|Cours classique} Le tableau suivant donne la matière de l'enseignement de chaque classe.{s19|Matière de l'enseignement}</p>`);
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a></div><div class="kick">${R[jp]}</div><h1>Du programme des huit classes</h1><p class="lead">Où l'on donne ce qu'on étudiait dans chaque classe, d'après le programme du collège Sainte-Marie en 1919, avec la concordance des classes et l'examen du baccalauréat.</p>`;
+ h+=N.put(`<p>Au collège Sainte-Marie, en 1919, le cours d'études, « tout en restant vraiment classique », était adapté aux exigences du pays : outre les lettres latines, grecques et françaises, il comprenait l'histoire, la géographie, les mathématiques et l'anglais. Après la Rhétorique suivaient deux années consacrées à la philosophie, aux mathématiques et aux sciences naturelles.{s19|Cours classique} Le tableau suivant donne la matière de l'enseignement de chaque classe.{s19|Matière de l'enseignement}</p>`);
  h+=`<div class="scroll"><table class="rtab" style="min-width:820px"><thead><tr><th>Classe</th><th>Latin</th><th>Grec</th><th>Français</th><th>Histoire</th><th>Philosophie, religion, sciences, anglais</th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th>${["latin","grec","francais","histoire","autres"].map(k=>{const v=S19[l.id][k];return v==="—"?'<td class="m">—</td>':`<td>${esc(v)}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
  h+=`<h2>Concordance des classes</h2>`+N.put(`<p>Les noms des classes ont changé avec le temps. Le Petit Séminaire de Québec les comptait encore à la française, de la septième à la rhétorique, et partageait en deux années ce que d'autres maisons nommaient les belles-lettres ;{q63|passim} le Petit Séminaire de Montréal commençait en sixième.{m00|II} Le <i>Ratio</i> ne compte que cinq classes de lettres, suivies du cours de philosophie.{rat|Règles des professeurs} La concordance qui suit est établie d'après le contenu des programmes ; elle n'est qu'approchée.</p>`)+concTable();
  h+=`<p class="small center">Les programmes de chaque matière, avec ceux de 1800, de 1839 et de 1863, se trouvent dans les pages des matières : <a href="#latin">latin</a>, <a href="#grec">grec</a>, <a href="#francais">français</a>, <a href="#histoire">histoire</a>, <a href="#philo">philosophie</a>.</p>`;
@@ -459,7 +459,7 @@ function renderMat(k){const N=Notes(),M=MATX[k],keys=Object.keys(SUBJ),i=keys.in
 
 /* fiches de classe */
 function renderLevel(id){const N=Notes(),i=LV.findIndex(l=>l.id===id),l=LV[i],C=CLSX[id],bs=B.filter(b=>b.lv.includes(id)).sort((a,b)=>a.y-b.y);
- let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a> · <a href="#programme">Le programme</a></div><div class="kick">Classe ${R[i]}</div><h1>${esc(l.n)}</h1><p class="lead"><i>${esc(C.ratio)}</i> dans le <i>Ratio Studiorum</i> · ${esc(CONC[id][0])} au Petit Séminaire de Québec (1863)</p>`;PLN=0;h+=fig(PLX.cls[id],"top");
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a> · <a href="#programme">Le programme</a></div><div class="kick">Classe ${R[i]}</div><h1>${esc(l.n)}</h1><p class="lead">${C.ratio?`<i>${esc(C.ratio)}</i> dans le <i>Ratio Studiorum</i>`:"Classe sans équivalent dans le <i>Ratio Studiorum</i>"} · ${esc(CONC[id][0])} au Petit Séminaire de Québec (1863)</p>`;PLN=0;h+=fig(PLX.cls[id],"top");
  h+=`<h2>Raison d'être de la classe</h2>`+C.raison.map(p=>`<p>${N.put(p)}</p>`).join("");
  h+=`<h2>Ce qu'on y étudie</h2>`+Object.entries(SUBJ).map(([k,v])=>MATX[k].prog[id]?`<p class="prog-c"><a class="cl" href="#${k}" style="text-decoration:none">${v}.</a> — ${N.put(MATX[k].prog[id])}</p>`:"").join("");
  if(bs.length)h+=`<h2>Livres de la classe</h2>${bs.map(bookRow).join("")}`;
@@ -493,7 +493,7 @@ document.addEventListener("click",e=>{const a=e.target.closest("a[data-b]");if(a
 /* routage */
 const views=[...document.querySelectorAll("[data-view]")];
 const NAVOF={programme:"cours",bibliotheque:"bibliotheque",credits:"",accueil:""};
-const TT={programme:"Le programme des huit classes",bibliotheque:"Bibliothèque",credits:"Planches et crédits"};
+const TT={programme:"Du programme des huit classes",bibliotheque:"Bibliothèque",credits:"Planches et crédits"};
 window.ROUTE=function(){let h=location.hash.slice(1)||"accueil";if(h==="table")return;
  let para=null;{const m=h.match(/^(.+)-p(\d+)$/);if(m&&(SUBJ[m[1]]||lvById[m[1]]||PGX[m[1]])){para=h;h=m[1]}}
  const AL={college:"cours",paquet:"but",doctrine:"but",matieres:"programme",avis:"sources"};if(AL[h]){location.replace("#"+AL[h]);return}
