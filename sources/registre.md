@@ -61,10 +61,8 @@ Chaque clé est celle des notes du site ({clé|lieu}). Le texte numérisé (OCR)
 | sj55 | Collège Saint-Jean (Edmonton, Alberta), annuaire de l'année 1954-1955 | https://archive.org/details/SJCFC-2-12-1 | oui | Par section (« Conditions d'admission », « Conditions financières »). Collège classique bilingue des Oblats, hors du Québec : à nommer comme tel. |
 | sj59 | Collège Saint-Jean (Edmonton, Alberta), Annuaire et prospectus 1958-1959 | https://archive.org/details/csjannuaire1959csj | oui | Par section (« Lauréats (1957-58) », « II — Conditions d'admission »). |
 | rim | Mgr Jean Langevin, évêque de Saint-Germain de Rimouski, Circulaire au clergé : diverses collectes, 27 novembre 1888 | https://archive.org/details/cihm_57361 | oui | Par article (« I. Bourses »). |
-
-## Textes locaux hors notes
-
-- roch.txt : Rochemonteix, *Un collège de jésuites aux XVIIe et XVIIIe siècles*, un volume (cité par Paquet).
+| ser | Le P. A.-D. Sertillanges, O. P., La vie intellectuelle : son esprit, ses conditions, ses méthodes, Paris, Éditions de la Revue des Jeunes, 1921 | https://archive.org/details/lavieintellectue00sert | oui | En-têtes « N LA VIE INTELLECTUELLE » / « TITRE N ». |
+| roch | Le P. C. de Rochemonteix, S. J., Un collège de jésuites aux XVIIe et XVIIIe siècles : le collège Henri IV de La Flèche, Le Mans, Leguicheux, 1889 (cité aussi par Mgr Paquet) | https://archive.org/details/uncollgedejsuite00roch | oui (plusieurs tomes à la suite) | En-têtes « — N — » ; donner le tome. |
 
 ## Sources écartées ou non consultées
 
