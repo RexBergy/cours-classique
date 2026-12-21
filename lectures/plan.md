@@ -6,7 +6,7 @@ Règles : citer d'après le texte seulement (jamais de mémoire) ; le latin fait
 
 ## Ordre de lecture (cocher quand c'est lu)
 
-- [ ] Saint Thomas, Somme théologique, Ia q. 117 a. 1 (si un homme peut en enseigner un autre) — latin + trad. Drioux 1851 (archive.org, lasommethologi01thom…)
+- [x] Saint Thomas, Somme théologique, Ia q. 117 a. 1 (si un homme peut en enseigner un autre) — latin + trad. Drioux 1851 (archive.org, lasommethologi01thom…)
 - [ ] Saint Thomas, De veritate, q. 11 « De magistro », a. 1
 - [ ] Saint Thomas, De veritate, q. 11, a. 2 à 4
 - [ ] Saint Thomas, Somme, IIa-IIae q. 166-167 (studiositas et curiositas)
@@ -23,3 +23,4 @@ Règles : citer d'après le texte seulement (jamais de mémoire) ; le latin fait
 (La tâche ajoute ici une ligne par semaine : date, morceau lu, fichier de fiches.)
 
 - 2026-12-17 : Fénelon, Lettre à l'Académie, sections IV et X → lectures/fenelon-lettre-academie.md
+- 2026-12-21 : Saint Thomas, Somme théologique, Ia q. 117 a. 1 (latin Marietti 1926, trad. Drioux 1851) → lectures/2026-12-21-tho-ia-q117-a1.md

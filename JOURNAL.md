@@ -72,3 +72,7 @@
 - Erreurs et contradictions corrigées : Homère en troisième (1863), fables de Fénelon en classe préparatoire, compte des auteurs de 1863 (15, 17, 7), Ratio des classes de Versification et de Philosophie II, Méthode à Saint-Jean (1958), anachronisme sur Mgr Paquet, effet de la loi de 1967, avertissements « exception à la règle », renvoi de l'article XVII à la page des moyens.
 - Usages remis au passé avec la maison et l'année ; redondances réduites (concordance, reproche « école des riches », œuvre d'autorité, Schwickerath, frère Untel 1973) ; renvois du jugement au lecteur retirés.
 - Relevé complet : /mnt/project-files/relecture-peigne-fin/releve-corrections.md ; script réapplicable : /mnt/project-files/relecture-peigne-fin/corrections.py. 732 extraits retrouvés.
+
+## 21 déc. 2026 — Lecture de la semaine : saint Thomas, Ia q. 117 a. 1
+- Article « Utrum unus homo possit alium docere » lu en entier, en latin (Marietti 1926, p. 735-737) et dans la traduction de Drioux (t. II, p. 351-354). Onze fiches : lectures/2026-12-21-tho-ia-q117-a1.md. Site non modifié.
+- Texte latin de l'article versé dans sources/textes/tho.txt, avec la note de l'éditeur Marietti qui attribue les « Conclusio » à Augustin Hunnaeus (à ne jamais citer sous le nom de saint Thomas). Registre mis à jour.
