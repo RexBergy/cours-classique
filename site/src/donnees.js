@@ -117,7 +117,7 @@ const SCENES=["fanfare","hockey","portique","detente"];
 const PLX={
  part:{cours:"recreation",valeur:"disputa",ecole:"classe",retablissement:"nicolet"},
  prog:"herrade",
- mat:{latin:"virgile",grec:"homere",francais:["fenelon","bossuet"],histoire:"groulx",philo:"socrate"},
+ mat:{latin:"virgile",grec:["homere","acropole"],francais:["fenelon","bossuet"],histoire:"groulx",philo:"socrate"},
  cls:{elements:"grammaire",syntaxe:"esope",methode:"cesar",versification:"virgile","belles-lettres":"homere",rhetorique:"ciceron",philo1:"aristote",philo2:"orrery"},
  txt:{pourquoi:{top:"hero",1:"groulx",2:"classe",c4:"cour1926"},
   origines:{top:"laval",0:["ignace","ratio"],1:"franquelin",c1:"pseminaire",2:"college"},pedagogie:{top:"classe"},maitre:{top:"thomas",4:"groulx"},
