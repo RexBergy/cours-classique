@@ -346,7 +346,7 @@ const bById=Object.fromEntries(B.map(b=>[b.id,b]));
 LV.forEach(l=>{if(CLSX[l.id])l.rl=CLSX[l.id].ratio});
 const cap=m=>`${esc(m.t)}. — ${esc(m.a.charAt(0).toUpperCase()+m.a.slice(1))}, ${esc(m.d)}.`;
 /* une planche s'ouvre en grand quand on la touche ; sans script, le lien mène à l'image */
-const zoom=k=>{const m=IMG[k];return `<a class="zm" href="${m.f}" data-pl="${k}" title="Agrandir la planche"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"></a>`};
+const zoom=k=>{const m=IMG[k];return `<a class="zm" href="${m.f}" data-pl="${k}" title="Agrandir la planche"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"${m.pos?` style="object-position:${m.pos}"`:""}></a>`};
 const plate=k=>IMG[k]?zoom(k)+`<figcaption>${cap(IMG[k])}</figcaption>`:"";
 let PLN=0;
 const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const m=IMG[k];if(!m)return"";PLN++;return`<figure class="plate ${cls}">${zoom(k)}<figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
