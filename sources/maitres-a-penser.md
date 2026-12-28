@@ -12,7 +12,7 @@ Règle (INSTRUCTIONS.md) : saint Thomas d'Aquin, le Ratio Studiorum et Lionel Gr
   - IIa IIae q. 166 : l'étude (studiositas) ; q. 167 : la curiosité (t. 5).
   - IIa IIae q. 181 a. 3 : l'enseignement est-il un acte de la vie active ? (t. 5).
   - IIa IIae q. 188 a. 5 : peut-on établir un ordre religieux pour l'étude ? (t. 5).
-- Pas encore au dossier : le De magistro (Quaestiones de veritate, q. 11), traité propre de saint Thomas sur l'enseignement.
+- mag : De magistro (Quaestiones disputatae de veritate, q. 11), traité propre de saint Thomas sur l'enseignement, latin, éd. Dyroff 1918, les quatre articles. Article 1 lu : lectures/2026-12-28-mag-q11-a1.md.
 
 ## Ratio Studiorum
 - rat (éd. 1832) et r06 (éd. 1606), cités par règle.

@@ -7,7 +7,7 @@ Règles : citer d'après le texte seulement (jamais de mémoire) ; le latin fait
 ## Ordre de lecture (cocher quand c'est lu)
 
 - [ ] Saint Thomas, Somme théologique, Ia q. 117 a. 1 (si un homme peut en enseigner un autre) — latin + trad. Drioux 1851 (archive.org, lasommethologi01thom…)
-- [ ] Saint Thomas, De veritate, q. 11 « De magistro », a. 1
+- [x] Saint Thomas, De veritate, q. 11 « De magistro », a. 1
 - [ ] Saint Thomas, De veritate, q. 11, a. 2 à 4
 - [ ] Saint Thomas, Somme, IIa-IIae q. 166-167 (studiositas et curiositas)
 - [ ] Lionel Groulx, L'éducation de la volonté en vue du devoir social, 1906 (archive.org, lducationdela00grou), première moitié
@@ -23,3 +23,4 @@ Règles : citer d'après le texte seulement (jamais de mémoire) ; le latin fait
 (La tâche ajoute ici une ligne par semaine : date, morceau lu, fichier de fiches.)
 
 - 2026-12-17 : Fénelon, Lettre à l'Académie, sections IV et X → lectures/fenelon-lettre-academie.md
+- 2026-12-28 : Saint Thomas, De veritate, q. 11 « De magistro », a. 1 (latin, éd. Dyroff 1918) → lectures/2026-12-28-mag-q11-a1.md

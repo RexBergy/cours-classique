@@ -72,3 +72,7 @@
 - Erreurs et contradictions corrigées : Homère en troisième (1863), fables de Fénelon en classe préparatoire, compte des auteurs de 1863 (15, 17, 7), Ratio des classes de Versification et de Philosophie II, Méthode à Saint-Jean (1958), anachronisme sur Mgr Paquet, effet de la loi de 1967, avertissements « exception à la règle », renvoi de l'article XVII à la page des moyens.
 - Usages remis au passé avec la maison et l'année ; redondances réduites (concordance, reproche « école des riches », œuvre d'autorité, Schwickerath, frère Untel 1973) ; renvois du jugement au lecteur retirés.
 - Relevé complet : /mnt/project-files/relecture-peigne-fin/releve-corrections.md ; script réapplicable : /mnt/project-files/relecture-peigne-fin/corrections.py. 732 extraits retrouvés.
+
+## 28 déc. 2026 — Lecture de la semaine : saint Thomas, De veritate, q. 11 a. 1 (De magistro)
+- Article 1 lu en entier, en latin (éd. Dyroff 1918, p. 1-17), et comparé à l'édition de 1883. Douze fiches : lectures/2026-12-28-mag-q11-a1.md. Site non modifié.
+- Question XI entière versée dans sources/textes/mag.txt (clé mag) ; registre et sources/maitres-a-penser.md mis à jour.
