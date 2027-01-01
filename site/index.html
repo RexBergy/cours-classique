@@ -74,6 +74,9 @@ nav.top a[aria-current=page]{color:var(--red)}
 .entree p{font-size:19px;line-height:1.55;margin:0 auto 1.1em;max-width:640px}
 .entree .trois{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:1.2em 0 .4em}
 .entree .trois a{font-variant:small-caps;letter-spacing:.05em;font-size:20px;color:var(--red);text-decoration:none;border-bottom:1px solid var(--rule)}
+.journee{padding-top:10px;padding-bottom:10px}
+.anotes{margin-top:1.4em;font-size:17px}
+.anotes summary{text-align:center;cursor:pointer;color:var(--soft);font-style:italic}
 .toc-sub{font-size:16px;color:var(--soft);margin:.1em 0 .8em 1.6em;line-height:1.6}
 .toc-sub a{color:inherit}
 
@@ -214,6 +217,7 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
  .plate.top img{max-height:440px}
  .pn{left:-3em;width:2.2em}
 }
+.page.journee p>.sn{display:none!important}
 </style>
 </head>
 <body>
@@ -233,9 +237,10 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 <section data-view="accueil">
  <div class="entree">
   <h1>Le cours classique du Canada français</h1>
-  <p>Le présent site expose, d'après les documents mêmes du temps, ce que fut le cours classique, de l'ouverture du Petit Séminaire de Québec, en 1668, à la création des cégeps : la fin qu'il se proposait, ce qu'on y enseignait et comment, les fruits qu'on lui reconnaissait, les reproches qu'on lui a faits, et ce qu'il faudrait pour le rétablir aujourd'hui.</p>
+  <div id="ouverture"></div>
   <div class="trois"><a href="#pourquoi">Pourquoi le cours classique ?</a><a href="#vie">De la vie au collège</a><a href="#critiques">Des critiques faites au cours</a></div>
  </div>
+ <div class="page journee" id="journee"></div>
  <div class="page wide" id="seuil"></div>
  <div class="page" id="table">
   <h1 style="font-size:32px;font-variant:small-caps;letter-spacing:.08em">Table des matières</h1>
@@ -406,7 +411,7 @@ const GEN=[{h:"Le Ratio de 1599 prescrit",items:[["alv","la grammaire latine du 
 
 /* Planches : la gravure en tête de chaque page, et celles qui suivent un titre de section (indice du <h2>) */
 /* planches : en tête (top), dans la marge après le n-ième titre (0, 1…), dans le corps après ce titre (c0, c1…) */
-const SCENES=["fanfare","hockey","portique","detente"];
+const SCENES=["fanfare","cour1926","portique","detente"];
 const PLX={
  part:{cours:"recreation",valeur:"disputa",ecole:"classe",retablissement:"nicolet"},
  prog:"herrade",
@@ -1321,6 +1326,21 @@ manuels:{titre:"Des manuels",lead:"Où l'on compare les livres de classe en usag
  <p>On voudra bien se souvenir que les prospectus et les programmes font connaître ce que les maîtres se proposaient, et non toujours ce que les élèves en ont retiré. On n'oubliera pas non plus que le cours ne recevait qu'un petit nombre d'élèves :{par|§ 261} si l'on veut le comparer avec équité à l'école d'aujourd'hui, qui reçoit tous les enfants, c'est une élite qu'il faut mettre en regard d'une élite, et non d'une génération entière.</p>`}
 };
 
+/* accueil : l'ouverture et la journée d'un élève, avec leurs notes */
+const ACCUEIL={
+ ouverture:`<p>Pendant près de trois siècles,{act|p. 225} des jeunes gens du Canada français ont suivi le cours classique : huit années d'études, depuis les premières leçons de latin jusqu'à la philosophie.{s19|Matière de l'enseignement} On n'y enseignait aucun métier, parce qu'on tenait qu'avant de faire des médecins ou des négociants, il importe de former des hommes.{paq|p. 303-304} Les élèves y apprenaient, disait en 1919 le collège Sainte-Marie de Montréal, « à raisonner et à penser par eux-mêmes, pour ne pas être le jouet de toutes les opinions courantes ».{s19|Cours classique}</p>
+ <p>L'école secondaire d'aujourd'hui se propose une autre fin, qui est d'instruire tous les enfants,{lip|art. 14 et 36} et la grille d'une école publique de Québec, pour 2025-2026, ne porte ni latin, ni grec, ni philosophie.{grc|3e à 5e secondaire} Il nous paraît que cette formation du jugement manque à beaucoup de nos enfants, et qu'elle leur serait d'autant plus nécessaire que <a href="#machines">des machines savent maintenant calculer et écrire</a> à leur place.</p>
+ <p>On trouvera ici, d'après les documents mêmes du temps, ce que fut ce cours, les reproches qu'on lui a faits et les moyens de le rétablir.</p>`,
+ journee:`<h2>La journée d'un élève, en 1918</h2>
+ <p class="lead">D'après l'horaire et le programme du Petit Séminaire de Montréal, publiés cette année-là par l'abbé Olivier Maurault.</p>
+ <p><span class="sc red">Le matin.</span> — Les jours ordinaires de classe, on se levait à cinq heures vingt-cinq. Vingt minutes plus tard, les élèves descendaient du dortoir à la chapelle pour la prière et la méditation, que suivait la messe ;{mau|p. 142} on y chantait des cantiques français « à gorge déployée », et l'abbé Maurault avoue que le souvenir de ces chants avait toujours le don de l'émouvoir.{mau|p. 147} On repassait ensuite ses leçons à l'étude, et l'on déjeunait à sept heures quarante.{mau|p. 142}</p>
+ <p><span class="sc red">La classe.</span> — Elle durait de huit heures et quart à dix heures et quart.{mau|p. 142} L'élève de Versification, qui était dans la quatrième année du cours, expliquait cette année-là les <i>Bucoliques</i> de Virgile en latin et l'<i>Odyssée</i> d'Homère en grec ; il traduisait de l'anglais l'<i>Evangeline</i> de Longfellow, et il apprenait l'algèbre.{mau|p. 220-221} Après une courte récréation, il retournait à l'étude jusqu'à midi moins cinq, pour faire son devoir et apprendre ses leçons.{mau|p. 209}</p>
+ <p><span class="sc red">Le dîner et les jeux.</span> — On dînait après une visite au Saint-Sacrement.{mau|p. 142} Les élèves servaient à table à tour de rôle, pendant que l'un d'eux lisait quelques versets de l'Écriture, puis un ouvrage choisi par le directeur.{mau|p. 157-158} La récréation se prolongeait jusqu'à une heure et demie,{mau|p. 142} et les maîtres, qui demandaient le silence à l'étude, encourageaient les enfants « à jouer beaucoup ».{mau|p. 146} Une photographie de 1918 montre un palais de neige dans la cour des grands.{mau|p. 143, planche}</p>
+ @@IMAGE@@
+ <p><span class="sc red">L'après-midi.</span> — Une seconde classe occupait les élèves de deux heures à quatre. Venaient alors la collation et le jeu, puis, à cinq heures moins un quart, l'étude où l'on faisait les devoirs.{mau|p. 142} À l'automne et au printemps, le mardi était jour de congé, et l'on partait l'après-midi en promenade.{mau|p. 209}</p>
+ <p><span class="sc red">Le soir.</span> — À six heures et demie, on disait le chapelet et l'on écoutait une lecture spirituelle. On soupait à sept heures, on jouait encore, et la journée finissait à huit heures et quart par la prière et le coucher.{mau|p. 142-144}</p>
+ <p>L'abbé Maurault convenait que « certains peuvent trouver cette régularité austère et cette sévérité rebutante » ; mais il tenait pour sûr « que de très nombreux élèves s'en sont fort bien accommodés et se sont trouvés heureux malgré la contrainte ».{mau|p. 159} On voudra bien se souvenir que c'est un prêtre de Saint-Sulpice, professeur dans cette maison de 1913 à 1915, qui rend ce témoignage.{mau|Liste des professeurs}</p>`};
+
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=i=>document.getElementById(i);
 const R=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX"];
@@ -1396,9 +1416,14 @@ $("nbook").textContent=B.length+" ouvrages";
 $("nbook").textContent=B.length+" ouvrages";
 
 /* notes */
-function Notes(){const list=[],map={};return{
- put(html){return html.replace(/\{(\w+)\|([^}]*)\}/g,(m,k,loc)=>{const key=k+"|"+loc;let n=map[key];if(!n){list.push([k,loc]);n=map[key]=list.length}return `<sup class="fn"><a href="${location.hash||"#"}" data-to="n-${n}" id="r-${n}">${n}</a></sup><span class="sn"><b>${n}</b> <i>${esc(SRC[k].t)}</i>${loc?", "+esc(loc):""}.</span>`})},
- html(){return list.length?`<h2 id="m-notes">Notes et sources</h2><ol class="notes">${list.map(([k,loc],i)=>`<li id="n-${i+1}">${SRC[k].u?`<a href="${esc(SRC[k].u)}" rel="noopener"><i>${esc(SRC[k].t)}</i></a>`:`<i>${esc(SRC[k].t)}</i>`}${loc?", "+esc(loc):""}.</li>`).join("")}</ol>`:""}}}
+function Notes(pre=""){const list=[],map={};return{
+ put(html){return html.replace(/\{(\w+)\|([^}]*)\}/g,(m,k,loc)=>{const key=k+"|"+loc;let n=map[key];if(!n){list.push([k,loc]);n=map[key]=list.length}return `<sup class="fn"><a href="${pre?"#accueil":location.hash||"#"}" data-to="${pre}n-${n}" id="${pre}r-${n}">${n}</a></sup><span class="sn"><b>${n}</b> <i>${esc(SRC[k].t)}</i>${loc?", "+esc(loc):""}.</span>`})},
+ html(){return list.length?`${pre?"":`<h2 id="m-notes">Notes et sources</h2>`}<ol class="notes">${list.map(([k,loc],i)=>`<li id="${pre}n-${i+1}">${SRC[k].u?`<a href="${esc(SRC[k].u)}" rel="noopener"><i>${esc(SRC[k].t)}</i></a>`:`<i>${esc(SRC[k].t)}</i>`}${loc?", "+esc(loc):""}.</li>`).join("")}</ol>`:""}}}
+
+/* accueil : l'ouverture et la journée d'un élève */
+{const N=Notes("a-"),m=IMG.hockey;
+ $("ouverture").innerHTML=N.put(ACCUEIL.ouverture);
+ $("journee").innerHTML=N.put(ACCUEIL.journee.replace("@@IMAGE@@",`<figure class="plate corps">${zoom("hockey")}<figcaption>${cap(m)}</figcaption></figure>`))+`<p class="center small"><a href="#vie">De la vie au collège</a> · <a href="#programme">Du programme des huit classes</a></p><details class="anotes"><summary>Notes et sources de cette page</summary>${N.html()}</details>`}
 
 /* table des matières */
 const PARTS=[
@@ -1532,7 +1557,7 @@ $("sov").addEventListener("click",e=>{if(e.target.id==="sov")closeS();if(e.targe
 document.addEventListener("keydown",e=>{if(!$("sov").hidden){if(e.key==="Escape")closeS();else if(/Arrow(Down|Up)/.test(e.key)){e.preventDefault();const as=[...$("sres").querySelectorAll("a")];if(!as.length)return;as[sel].classList.remove("on");sel=(sel+(e.key==="ArrowDown"?1:-1)+as.length)%as.length;as[sel].classList.add("on")}else if(e.key==="Enter"){const a=$("sres").querySelectorAll("a")[sel];if(a){e.preventDefault();a.click()}}return}
  if(e.key==="/"&&!/input|select|textarea/i.test(document.activeElement.tagName)){e.preventDefault();openS()}});
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-b]");if(a){F.forEach(i=>$(i).value="");renderBooks();pending=a.dataset.b;if(location.hash==="#bibliotheque"){e.preventDefault();jump()}}
- const t=e.target.closest("a[data-to]");if(t){e.preventDefault();$(t.dataset.to)?.scrollIntoView({behavior:"smooth",block:"start"})}});
+ const t=e.target.closest("a[data-to]");if(t){e.preventDefault();const el=$(t.dataset.to),d=el?.closest("details");if(d)d.open=true;el?.scrollIntoView({behavior:"smooth",block:d?"center":"start"})}});
 
 /* agrandissement des planches */
 const zd=$("zoom");
