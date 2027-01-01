@@ -113,7 +113,7 @@ const GEN=[{h:"Le Ratio de 1599 prescrit",items:[["alv","la grammaire latine du 
 
 /* Planches : la gravure en tête de chaque page, et celles qui suivent un titre de section (indice du <h2>) */
 /* planches : en tête (top), dans la marge après le n-ième titre (0, 1…), dans le corps après ce titre (c0, c1…) */
-const SCENES=["fanfare","hockey","portique","detente"];
+const SCENES=["fanfare","cour1926","portique","detente"];
 const PLX={
  part:{cours:"recreation",valeur:"disputa",ecole:"classe",retablissement:"nicolet"},
  prog:"herrade",

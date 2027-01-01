@@ -1,7 +1,7 @@
 # Décisions et repères du projet
 
 ## Cadre
-- Le site est le prospectus d'un collège imaginaire ; l'« Avis au lecteur » de la page de titre le dit. Les faits, eux, sont tous historiques et annotés.
+- Le site parle en son propre nom et présente le cours au grand public (décision de Philippe, 18 déc. 2026 ; il n'est plus donné pour le prospectus d'un collège fictif). Les faits sont tous historiques et annotés.
 - Noms des classes : ceux du collège Sainte-Marie, 1919 (Éléments latins, Syntaxe, Méthode, Versification, Belles-Lettres, Rhétorique, Philosophie I et II).
 - Concordance approchée, établie d'après le contenu des programmes : Éléments = septième (Québec 1863) = sixième (Montréal 1800) = infima grammatica ; Syntaxe = sixième = cinquième = media ; Méthode = cinquième = quatrième = suprema ; Versification = quatrième = troisième = art métrique ; Belles-Lettres = troisième et seconde = seconde = humanitas ; Rhétorique partout.
 - La route #methode est la classe de Méthode ; la page sur la méthode d'enseignement est #pedagogie.

@@ -74,6 +74,9 @@ nav.top a[aria-current=page]{color:var(--red)}
 .entree p{font-size:19px;line-height:1.55;margin:0 auto 1.1em;max-width:640px}
 .entree .trois{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 28px;margin:1.2em 0 .4em}
 .entree .trois a{font-variant:small-caps;letter-spacing:.05em;font-size:20px;color:var(--red);text-decoration:none;border-bottom:1px solid var(--rule)}
+.journee{padding-top:10px;padding-bottom:10px}
+.anotes{margin-top:1.4em;font-size:17px}
+.anotes summary{text-align:center;cursor:pointer;color:var(--soft);font-style:italic}
 .toc-sub{font-size:16px;color:var(--soft);margin:.1em 0 .8em 1.6em;line-height:1.6}
 .toc-sub a{color:inherit}
 
@@ -214,6 +217,7 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
  .plate.top img{max-height:440px}
  .pn{left:-3em;width:2.2em}
 }
+.page.journee p>.sn{display:none!important}
 </style>
 </head>
 <body>
@@ -233,9 +237,10 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 <section data-view="accueil">
  <div class="entree">
   <h1>Le cours classique du Canada français</h1>
-  <p>Le présent site expose, d'après les documents mêmes du temps, ce que fut le cours classique, de l'ouverture du Petit Séminaire de Québec, en 1668, à la création des cégeps : la fin qu'il se proposait, ce qu'on y enseignait et comment, les fruits qu'on lui reconnaissait, les reproches qu'on lui a faits, et ce qu'il faudrait pour le rétablir aujourd'hui.</p>
+  <div id="ouverture"></div>
   <div class="trois"><a href="#pourquoi">Pourquoi le cours classique ?</a><a href="#vie">De la vie au collège</a><a href="#critiques">Des critiques faites au cours</a></div>
  </div>
+ <div class="page journee" id="journee"></div>
  <div class="page wide" id="seuil"></div>
  <div class="page" id="table">
   <h1 style="font-size:32px;font-variant:small-caps;letter-spacing:.08em">Table des matières</h1>
@@ -368,9 +373,14 @@ $("nbook").textContent=B.length+" ouvrages";
 $("nbook").textContent=B.length+" ouvrages";
 
 /* notes */
-function Notes(){const list=[],map={};return{
- put(html){return html.replace(/\{(\w+)\|([^}]*)\}/g,(m,k,loc)=>{const key=k+"|"+loc;let n=map[key];if(!n){list.push([k,loc]);n=map[key]=list.length}return `<sup class="fn"><a href="${location.hash||"#"}" data-to="n-${n}" id="r-${n}">${n}</a></sup><span class="sn"><b>${n}</b> <i>${esc(SRC[k].t)}</i>${loc?", "+esc(loc):""}.</span>`})},
- html(){return list.length?`<h2 id="m-notes">Notes et sources</h2><ol class="notes">${list.map(([k,loc],i)=>`<li id="n-${i+1}">${SRC[k].u?`<a href="${esc(SRC[k].u)}" rel="noopener"><i>${esc(SRC[k].t)}</i></a>`:`<i>${esc(SRC[k].t)}</i>`}${loc?", "+esc(loc):""}.</li>`).join("")}</ol>`:""}}}
+function Notes(pre=""){const list=[],map={};return{
+ put(html){return html.replace(/\{(\w+)\|([^}]*)\}/g,(m,k,loc)=>{const key=k+"|"+loc;let n=map[key];if(!n){list.push([k,loc]);n=map[key]=list.length}return `<sup class="fn"><a href="${pre?"#accueil":location.hash||"#"}" data-to="${pre}n-${n}" id="${pre}r-${n}">${n}</a></sup><span class="sn"><b>${n}</b> <i>${esc(SRC[k].t)}</i>${loc?", "+esc(loc):""}.</span>`})},
+ html(){return list.length?`${pre?"":`<h2 id="m-notes">Notes et sources</h2>`}<ol class="notes">${list.map(([k,loc],i)=>`<li id="${pre}n-${i+1}">${SRC[k].u?`<a href="${esc(SRC[k].u)}" rel="noopener"><i>${esc(SRC[k].t)}</i></a>`:`<i>${esc(SRC[k].t)}</i>`}${loc?", "+esc(loc):""}.</li>`).join("")}</ol>`:""}}}
+
+/* accueil : l'ouverture et la journée d'un élève */
+{const N=Notes("a-"),m=IMG.hockey;
+ $("ouverture").innerHTML=N.put(ACCUEIL.ouverture);
+ $("journee").innerHTML=N.put(ACCUEIL.journee.replace("@@IMAGE@@",`<figure class="plate corps">${zoom("hockey")}<figcaption>${cap(m)}</figcaption></figure>`))+`<p class="center small"><a href="#vie">De la vie au collège</a> · <a href="#programme">Du programme des huit classes</a></p><details class="anotes"><summary>Notes et sources de cette page</summary>${N.html()}</details>`}
 
 /* table des matières */
 const PARTS=[
@@ -504,7 +514,7 @@ $("sov").addEventListener("click",e=>{if(e.target.id==="sov")closeS();if(e.targe
 document.addEventListener("keydown",e=>{if(!$("sov").hidden){if(e.key==="Escape")closeS();else if(/Arrow(Down|Up)/.test(e.key)){e.preventDefault();const as=[...$("sres").querySelectorAll("a")];if(!as.length)return;as[sel].classList.remove("on");sel=(sel+(e.key==="ArrowDown"?1:-1)+as.length)%as.length;as[sel].classList.add("on")}else if(e.key==="Enter"){const a=$("sres").querySelectorAll("a")[sel];if(a){e.preventDefault();a.click()}}return}
  if(e.key==="/"&&!/input|select|textarea/i.test(document.activeElement.tagName)){e.preventDefault();openS()}});
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-b]");if(a){F.forEach(i=>$(i).value="");renderBooks();pending=a.dataset.b;if(location.hash==="#bibliotheque"){e.preventDefault();jump()}}
- const t=e.target.closest("a[data-to]");if(t){e.preventDefault();$(t.dataset.to)?.scrollIntoView({behavior:"smooth",block:"start"})}});
+ const t=e.target.closest("a[data-to]");if(t){e.preventDefault();const el=$(t.dataset.to),d=el?.closest("details");if(d)d.open=true;el?.scrollIntoView({behavior:"smooth",block:d?"center":"start"})}});
 
 /* agrandissement des planches */
 const zd=$("zoom");

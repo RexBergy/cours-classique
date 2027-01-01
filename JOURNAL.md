@@ -78,3 +78,8 @@
 - Chaque page, partie, matière et classe a maintenant sa planche ; nouvelles places dans le corps du texte (clés c0, c1… de PLX.txt).
 - Accueil : les parties en images passent avant les nombres ; section « Des élèves et de leurs maisons ». Aucun frontispice remis.
 - Une planche s'agrandit quand on la touche. Texte du site inchangé.
+
+## 1er janv. 2027 — Accueil rendu parlant au néophyte (demande de Philippe)
+- Ouverture nouvelle : ce que le cours formait chez un jeune, et pourquoi cette formation nous paraît manquer aujourd'hui (act, s19, paq, lip, grc) ; puis « La journée d'un élève, en 1918 », d'après l'horaire, le coutumier et le programme du Petit Séminaire de Montréal (mau, p. 142-159, 209, 220-221). Textes dans ACCUEIL (contenu.js) ; notes repliées au bas du récit.
+- La planche des joueurs de hockey passe dans le récit ; la cour du Petit Séminaire de Québec (1926) la remplace dans « Des élèves et de leurs maisons ».
+- Description de l'index.html de la racine : la formule du « prospectus d'un collège imaginaire », qui y était restée, est remplacée par la description du site ; MEMOIRE.md corrigé de même.
