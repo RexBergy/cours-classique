@@ -72,3 +72,9 @@
 - Erreurs et contradictions corrigées : Homère en troisième (1863), fables de Fénelon en classe préparatoire, compte des auteurs de 1863 (15, 17, 7), Ratio des classes de Versification et de Philosophie II, Méthode à Saint-Jean (1958), anachronisme sur Mgr Paquet, effet de la loi de 1967, avertissements « exception à la règle », renvoi de l'article XVII à la page des moyens.
 - Usages remis au passé avec la maison et l'année ; redondances réduites (concordance, reproche « école des riches », œuvre d'autorité, Schwickerath, frère Untel 1973) ; renvois du jugement au lecteur retirés.
 - Relevé complet : /mnt/project-files/relecture-peigne-fin/releve-corrections.md ; script réapplicable : /mnt/project-files/relecture-peigne-fin/corrections.py. 732 extraits retrouvés.
+
+## 25 déc. 2026 — Planches nouvelles (demande de Philippe)
+- Trente et une images ajoutées (domaine public ; une photographie du Musée Albert-Kahn sous licence CC BY-SA 4.0), avec auteur, date, lieu de conservation, licence et notice : photographies d'élèves et de collèges (Rimouski, Trois-Rivières, Québec, Chicoutimi, Nicolet, Rigaud, Lévis), tableaux et gravures (Leduc, Raphaël, Rembrandt, David, Rubens, Vélasquez, Dürer, Steen, Wright). Toutes proviennent de Wikimedia Commons ; quelques-unes sont recadrées pour ôter les marges.
+- Chaque page, partie, matière et classe a maintenant sa planche ; nouvelles places dans le corps du texte (clés c0, c1… de PLX.txt).
+- Accueil : les parties en images passent avant les nombres ; section « Des élèves et de leurs maisons ». Aucun frontispice remis.
+- Une planche s'agrandit quand on la touche. Texte du site inchangé.

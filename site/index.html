@@ -116,6 +116,17 @@ blockquote cite{display:block;font-style:normal;font-size:16px;color:var(--soft)
 .pair .plate{margin:0}
 .pair .plate img{height:320px;max-height:none;width:100%;object-fit:cover}
 @media(max-width:560px){.pair{grid-template-columns:1fr}}
+a.zm{display:block;cursor:zoom-in}
+.plate.corps{margin:1.6em auto 2em}
+.scenes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 28px;margin:1.4em 0 1em}
+@media(max-width:560px){.scenes{grid-template-columns:1fr}}
+.scenes .plate{margin:0}
+.scenes img{width:100%;aspect-ratio:3/2;max-height:none;object-fit:cover}
+#zoom{max-width:min(1300px,96vw);max-height:96vh;padding:18px;border:1px solid var(--rule);background:var(--paper);color:var(--ink);text-align:center}
+#zoom::backdrop{background:rgba(20,16,10,.78)}
+#zoom img{display:block;margin:0 auto;max-width:100%;max-height:calc(96vh - 150px)}
+#zoom p{font-size:16px;line-height:1.4;font-style:italic;color:var(--soft);margin:10px auto 6px;max-width:44em}
+#zoom button{font:inherit;font-size:17px;font-variant:small-caps;letter-spacing:.06em;background:none;border:0;border-bottom:1px solid var(--rule);color:var(--red);cursor:pointer;min-height:40px;padding:0 10px}
 /* lettrine */
 p.dc::first-letter{float:left;font-size:3.55em;line-height:.82;padding:.07em .09em 0 0;color:var(--red);font-weight:500}
 /* le cours en chiffres */
@@ -215,6 +226,8 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 
 <div class="sov" id="sov" hidden role="dialog" aria-modal="true" aria-label="Recherche"><div class="sbox"><input id="sq" type="search" placeholder="Une matière, une classe, un auteur, un ouvrage…" autocomplete="off" aria-label="Rechercher"><div class="sres" id="sres"></div></div></div>
 
+<dialog id="zoom" aria-label="Planche agrandie"></dialog>
+
 <main id="main">
 
 <section data-view="accueil">
@@ -252,6 +265,7 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
  <div class="crumb"><a href="#accueil">Table</a></div>
  <div class="kick">Appendice</div><h1>Bibliothèque</h1>
  <p class="lead">Textes officiels, manuels, auteurs expliqués, ouvrages de doctrine et témoignages, tous parus avant 1960 et consultables librement. Chaque notice a été vérifiée sur le catalogue qui conserve l'ouvrage.</p>
+ <figure class="plate top" data-plate="jerome"></figure>
  <details><summary>Les sources dans les sources</summary><div id="genea"></div></details>
  <div class="filters" role="search">
   <label class="q">Rechercher<input id="fq" type="search"></label>
@@ -266,7 +280,7 @@ p.np.hl{background:var(--wash);box-shadow:0 0 0 8px var(--wash)}
 <section data-view="credits" hidden><div class="page">
  <div class="crumb"><a href="#accueil">Table</a></div>
  <div class="kick">Appendice</div><h1>Planches et crédits</h1>
- <p class="lead">Les œuvres reproduites appartiennent au domaine public ; deux photographies d'œuvres anciennes sont publiées sous licence libre, ce que chaque notice précise. Les reproductions proviennent de Wikimedia Commons.</p>
+ <p class="lead">Les œuvres reproduites appartiennent au domaine public ; trois photographies sont publiées sous licence libre, ce que chaque notice précise. Les reproductions proviennent de Wikimedia Commons.</p>
  <div id="beau"></div>
  <h2>Les planches</h2>
  <div id="planches"></div>
@@ -292,10 +306,41 @@ const IMG={
  shyacinthe:{f:"img/saint-hyacinthe.jpg",t:"Le Séminaire de Saint-Hyacinthe",a:"photographe inconnu",d:"vers 1930",l:"Bibliothèque et Archives nationales du Québec, collection Félix Barrière",u:"https://commons.wikimedia.org/wiki/File:Séminaire_de_Saint-Hyacinthe_BAnQ_P748S1P2374.jpg",lic:"Domaine public (Canada)"},
  homere:{f:"img/homere.jpg",t:"Homère et son guide",a:"William Bouguereau",d:"1874",l:"Milwaukee Art Museum",u:"https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Homer_and_his_Guide_(1874).jpg",lic:"Domaine public",pos:"50% 30%"},
  virgile:{f:"img/virgile.jpg",t:"Virgile lisant l'Énéide à Auguste et à Octavie",a:"Angelica Kauffman",d:"1788",l:"Huile sur toile",u:"https://commons.wikimedia.org/wiki/File:Virgil_Reading_the_Aeneid_to_Augustus_and_Octavia.jpg",lic:"Domaine public"},
- demosthene:{f:"img/demosthene.jpg",t:"Démosthène",a:"copie romaine d'après Polyeuctos",d:"original vers 280 av. J.-C.",l:"Musée du Louvre ; photographie d'Eric Gaba",u:"https://commons.wikimedia.org/wiki/File:Demosthenes_orator_Louvre.jpg",lic:"Photographie sous licence CC BY-SA 2.5 (Eric Gaba)"},
- fenelon:{f:"img/fenelon.jpg",t:"Fénelon, archevêque de Cambrai",a:"Pierre-Imbert Drevet, d'après Joseph Vivien",d:"avant 1739",l:"Gravure, British Museum, Bb,16.651",u:"https://commons.wikimedia.org/wiki/File:Pierre_Imbert_Drevet_-_Fénelon_-_Joseph_Vivien.jpg",lic:"Œuvre du domaine public ; photographie sous licence CC BY-SA 4.0"},
+ demosthene:{pos:"50% 5%",f:"img/demosthene.jpg",t:"Démosthène",a:"copie romaine d'après Polyeuctos",d:"original vers 280 av. J.-C.",l:"Musée du Louvre ; photographie d'Eric Gaba",u:"https://commons.wikimedia.org/wiki/File:Demosthenes_orator_Louvre.jpg",lic:"Photographie sous licence CC BY-SA 2.5 (Eric Gaba)"},
+ fenelon:{pos:"50% 18%",f:"img/fenelon.jpg",t:"Fénelon, archevêque de Cambrai",a:"Pierre-Imbert Drevet, d'après Joseph Vivien",d:"avant 1739",l:"Gravure, British Museum, Bb,16.651",u:"https://commons.wikimedia.org/wiki/File:Pierre_Imbert_Drevet_-_Fénelon_-_Joseph_Vivien.jpg",lic:"Œuvre du domaine public ; photographie sous licence CC BY-SA 4.0"},
  bossuet:{f:"img/bossuet.jpg",t:"Bossuet",a:"gravure de Drevet, d'après Hyacinthe Rigaud",d:"d'après le portrait de 1702",l:"Gravure (détail)",u:"https://commons.wikimedia.org/wiki/File:Visage_bossuet_drevet_d_apres_rigaud.jpg",lic:"Domaine public"},
  groulx:{f:"img/groulx.jpg",t:"L'abbé Lionel Groulx, professeur d'histoire à l'Université de Montréal",a:"Agence Rol",d:"20 janvier 1931",l:"Bibliothèque nationale de France, Estampes et photographie",u:"https://commons.wikimedia.org/wiki/File:20-1-31,_l'abbé_Lionel_Groulx,_professeur_d'histoire_à_l'université_de_Montréal_-_btv1b532384664.jpg",lic:"Domaine public"},
+ leduc:{f:"img/jeune-eleve.jpg",t:"Le jeune élève",a:"Ozias Leduc",d:"1894",l:"Peinture ; reproduction Wikimedia Commons",u:"https://commons.wikimedia.org/wiki/File:The_young_student_by_Ozias_Leduc,_1894.jpg",lic:"Domaine public (Canada)"},
+ cour1926:{f:"img/cour-seminaire-1926.jpg",t:"La cour intérieure du Petit Séminaire de Québec",a:"Frédéric Gadmer",d:"13 avril 1926",l:"Photographie en couleurs, Musée départemental Albert-Kahn, A 71 107 ; image recadrée",u:"https://commons.wikimedia.org/wiki/File:La_cour_intérieure_du_petit_séminaire_de_Québec_-_A71107.jpg",lic:"Licence CC BY-SA 4.0 (Musée départemental Albert-Kahn)"},
+ fanfare:{f:"img/fanfare-rimouski.jpg",t:"Pique-nique de la fanfare du Séminaire de Rimouski",a:"Jean-Baptiste Gauvin",d:"4 juin 1914",l:"Bibliothèque et Archives nationales du Québec, Rimouski, fonds Séminaire de Saint-Germain-de-Rimouski",u:"https://commons.wikimedia.org/wiki/File:Pique-nique_de_la_fanfare_du_Séminaire_de_Rimouski_(40338192382).jpg",lic:"Domaine public"},
+ hockey:{f:"img/hockey-trois-rivieres.jpg",t:"Les joueurs de hockey du Séminaire de Trois-Rivières",a:"Gilles Garceau",d:"1919",l:"Bibliothèque et Archives nationales du Québec, Trois-Rivières, fonds Gilles Garceau",u:"https://commons.wikimedia.org/wiki/File:Joueurs_de_hockey_du_Séminaire_de_Trois-Rivières_(40383522771).jpg",lic:"Domaine public"},
+ portique:{f:"img/cour-rimouski.jpg",t:"Au portique, dans la cour du Séminaire de Rimouski",a:"photographe inconnu",d:"1925",l:"Bibliothèque et Archives nationales du Québec, Rimouski",u:"https://commons.wikimedia.org/wiki/File:La_cour_du_Séminaire_de_Rimouski_(40338191892).jpg",lic:"Domaine public"},
+ detente:{f:"img/detente-rimouski.jpg",t:"Les pensionnaires du Séminaire de Rimouski lisant après l'étude",a:"photographe inconnu",d:"1940",l:"Bibliothèque et Archives nationales du Québec, Rimouski, fonds Séminaire de Saint-Germain-de-Rimouski",u:"https://commons.wikimedia.org/wiki/File:Salle_de_détente_au_Séminaire_de_Rimouski_(38573015390).jpg",lic:"Domaine public"},
+ groupe1867:{f:"img/petit-seminaire-1867.jpg",t:"Portrait de groupe dans la cour du Petit Séminaire de Québec",a:"Livernois et Bienvenu",d:"15 juin 1867",l:"Épreuve à l'albumine, Musée national des beaux-arts du Québec, 2006.673.08",u:"https://commons.wikimedia.org/wiki/File:Livernois_Bienvenu_Groupe_Petit_Seminaire_1867.jpg",lic:"Domaine public"},
+ conventum:{f:"img/conventum-chicoutimi.jpg",t:"Conventum de Rhétorique du Séminaire de Chicoutimi, 1916-1928",a:"J. E. Lemay",d:"1928",l:"Bibliothèque et Archives nationales du Québec, Saguenay, fonds Famille Dubuc",u:"https://commons.wikimedia.org/wiki/File:BAnQ_Saguenay_P1_D299_P1-068_Conventum_de_Rhétorique,_Séminaire_de_Chicoutimi,_1928.jpg",lic:"Domaine public (Canada)"},
+ recreation:{f:"img/recreation-quebec.jpg",t:"Le Petit Séminaire de Québec et sa cour de récréation",a:"studio Livernois",d:"vers 1900",l:"Bibliothèque et Archives nationales du Québec, fonds J. E. Livernois, P560,S1,P470",u:"https://commons.wikimedia.org/wiki/File:Quartier_Vieux-Quebec_-_Petit_Seminaire_-_Salle_de_recreation_BAnQ_P560S1P470.jpg",lic:"Domaine public (Canada)"},
+ nicolet:{f:"img/seminaire-nicolet.jpg",t:"L'allée du Séminaire de Nicolet",a:"A. D. Koury",d:"1910",l:"Bibliothèque et Archives nationales du Québec, collection Félix Barrière, P748,S1,P2608",u:"https://commons.wikimedia.org/wiki/File:Séminaire_de_Nicolet_1910.jpg",lic:"Domaine public (Canada)"},
+ rigaud:{f:"img/college-bourget.jpg",t:"Le collège Bourget de Rigaud",a:"photographe inconnu",d:"1920",l:"Bibliothèque et Archives nationales du Québec, collection Félix Barrière, P748,S1,P2541",u:"https://commons.wikimedia.org/wiki/File:Collège_de_Bourget_de_Rigaud_BAnQ_P748S1P2541.jpg",lic:"Domaine public (Canada)"},
+ levis:{f:"img/college-levis.jpg",t:"Le collège de Lévis",a:"auteur inconnu",d:"vers 1910",l:"Phototypie, Musée McCord Stewart",u:"https://commons.wikimedia.org/wiki/File:College_de_Levis,_1910.jpg",lic:"Domaine public"},
+ vieuxmtl:{f:"img/petit-seminaire-montreal.jpg",t:"L'ancien Petit Séminaire de Montréal, rue du Collège",a:"auteur inconnu",d:"sans date",l:"Dessin",u:"https://commons.wikimedia.org/wiki/File:Ancien_College_de_Montreal,_rue_du_College.jpg",lic:"Domaine public"},
+ chapelletr:{f:"img/chapelle-trois-rivieres.jpg",t:"La chapelle du Séminaire Saint-Joseph de Trois-Rivières",a:"photographe inconnu",d:"1925",l:"Bibliothèque et Archives nationales du Québec, collection Félix Barrière, P748,S1,P2103",u:"https://commons.wikimedia.org/wiki/File:Chapelle_du_Séminaire_Saint-Joseph_de_Trois-Rivières_BAnQ_P748S1P2103.jpg",lic:"Domaine public (Canada)"},
+ nature:{f:"img/nature-morte-leduc.jpg",t:"Nature morte, livre et loupe",a:"Ozias Leduc",d:"entre 1919 et 1929",l:"Musée des beaux-arts du Canada",u:"https://commons.wikimedia.org/wiki/File:Still-life_with_Book_and_Magnifying_Glass_-_Ozias_Leduc.jpg",lic:"Domaine public (Canada)"},
+ ignace:{f:"img/saint-ignace.jpg",t:"Saint Ignace de Loyola",a:"Pierre-Paul Rubens",d:"entre 1610 et 1612",l:"Norton Simon Museum, Pasadena",u:"https://commons.wikimedia.org/wiki/File:St._Ignatius_of_Loyola_by_Peter_Paul_Rubens.jpg",lic:"Domaine public"},
+ herrade:{f:"img/sept-arts.jpg",t:"La Philosophie et les sept arts libéraux",a:"d'après l'Hortus deliciarum d'Herrade de Landsberg",d:"copie en couleurs de 1818, d'après l'original de 1180, détruit",l:"Miniature",u:"https://commons.wikimedia.org/wiki/File:Hortus_Deliciarum,_Die_Philosophie_mit_den_sieben_freien_Künsten.JPG",lic:"Domaine public"},
+ parnasse:{f:"img/parnasse.jpg",t:"Le Parnasse",a:"Raphaël",d:"1511",l:"Fresque, Stanza della Segnatura, Vatican",u:"https://commons.wikimedia.org/wiki/File:Raphael_-_The_Parnassus.jpg",lic:"Domaine public"},
+ disputa:{f:"img/dispute-saint-sacrement.jpg",t:"La Dispute du Saint-Sacrement (détail)",a:"Raphaël",d:"1509-1510",l:"Fresque, Stanza della Segnatura, Vatican",u:"https://commons.wikimedia.org/wiki/File:Raffael_079.jpg",lic:"Domaine public"},
+ aristote:{f:"img/aristote-rembrandt.jpg",t:"Aristote devant le buste d'Homère",a:"Rembrandt",d:"1653",l:"Metropolitan Museum of Art, New York",u:"https://commons.wikimedia.org/wiki/File:Rembrandt_-_Aristotle_with_a_Bust_of_Homer_-_Google_Art_Project.jpg",lic:"Domaine public"},
+ socrate:{f:"img/mort-socrate.jpg",t:"La mort de Socrate",a:"Jacques-Louis David",d:"1787",l:"Metropolitan Museum of Art, New York",u:"https://commons.wikimedia.org/wiki/File:David_-_The_Death_of_Socrates.jpg",lic:"Domaine public"},
+ cesar:{f:"img/cesar-vercingetorix.jpg",t:"Vercingétorix jette ses armes aux pieds de Jules César",a:"Lionel Royer",d:"1899",l:"Musée Crozatier, Le Puy-en-Velay",u:"https://commons.wikimedia.org/wiki/File:Lionel_Royer_-_Vercingetorix_Throwing_down_His_Weapons_at_the_feet_of_Julius_Caesar.jpg",lic:"Domaine public"},
+ esope:{f:"img/esope.jpg",t:"Ésope",a:"Diego Vélasquez",d:"vers 1638",l:"Musée du Prado, Madrid",u:"https://commons.wikimedia.org/wiki/File:Velázquez_-_Esopo_(Museo_del_Prado,_1639-41).jpg",lic:"Domaine public"},
+ grammaire:{f:"img/grammaire.jpg",t:"La Grammaire",a:"Luca della Robbia",d:"entre 1437 et 1439",l:"Bas-relief du campanile de Florence, Museo dell'Opera del Duomo ; photographie de Jastrow",u:"https://commons.wikimedia.org/wiki/File:Priscianus_della_Robbia_OPA_Florence.jpg",lic:"Domaine public"},
+ acropole:{f:"img/acropole.jpg",t:"Vue idéale de l'Acropole et de l'Aréopage à Athènes",a:"Leo von Klenze",d:"1846",l:"Neue Pinakothek, Munich",u:"https://commons.wikimedia.org/wiki/File:Leo_von_Klenze_-_The_Acropolis_at_Athens_-_WGA12199.jpg",lic:"Domaine public"},
+ orrery:{f:"img/lecon-astronomie.jpg",t:"Un philosophe faisant une leçon sur le planétaire",a:"Joseph Wright of Derby",d:"vers 1766",l:"Derby Museum and Art Gallery",u:"https://commons.wikimedia.org/wiki/File:Wright_of_Derby,_The_Orrery.jpg",lic:"Domaine public"},
+ steen:{f:"img/ecole-de-village.jpg",t:"Une école de garçons et de filles",a:"Jan Steen",d:"vers 1670",l:"National Galleries of Scotland, Édimbourg",u:"https://commons.wikimedia.org/wiki/File:Jan_Steen_-_A_School_for_Boys_and_Girls_-_Google_Art_Project.jpg",lic:"Domaine public"},
+ yale:{f:"img/yale-1807.jpg",t:"Vue des bâtiments de Yale College, à New Haven",a:"Amos Doolittle",d:"1807",l:"Estampe, Université Yale",u:"https://commons.wikimedia.org/wiki/File:A_View_of_the_Buildings_of_Yale_College_at_New_Haven_1807.jpg",lic:"Domaine public"},
+ harvard:{f:"img/harvard-1767.jpg",t:"Vue des collèges de Cambridge, en Nouvelle-Angleterre (Harvard)",a:"Paul Revere",d:"1767",l:"Gravure",u:"https://commons.wikimedia.org/wiki/File:HarvardPaulRevere.jpg",lic:"Domaine public"},
+ ratio:{f:"img/ratio-studiorum.jpg",t:"Ratio atque institutio studiorum Societatis Iesu, page de titre",a:"Compagnie de Jésus",d:"1598",l:"Naples, Tarquinio Longo",u:"https://commons.wikimedia.org/wiki/File:Ratiostudiorum.jpg",lic:"Domaine public"},
+ jerome:{f:"img/saint-jerome.jpg",t:"Saint Jérôme dans son étude",a:"Albrecht Dürer",d:"1514",l:"Gravure sur cuivre, Metropolitan Museum of Art, New York",u:"https://commons.wikimedia.org/wiki/File:Saint_Jerome_in_His_Study_MET_DP815749.jpg",lic:"Domaine public (CC0)"},
 };
 const LV=[
  {id:"elements",n:"Éléments latins"},
@@ -360,12 +405,21 @@ B.forEach(b=>b.lg=EN.has(b.id)?"en":LATIN.has(b.id)?"la":"fr");
 const GEN=[{h:"Le Ratio de 1599 prescrit",items:[["alv","la grammaire latine du P. Alvarez"],["soar","la rhétorique du P. Soarez (« Cyprien »)"],["cic","Cicéron, dont le style doit être pris presque seul"]]},{h:"Les maîtres jésuites ont laissé",items:[["jouv","la méthode du professeur"],["cand","le manuel de rhétorique de l'élève"],["diis","la fable pour lire les poètes"],["grad","le dictionnaire du versificateur"],["gret","la grammaire grecque des collèges"]]},{h:"Mgr Paquet (1909) s'appuie sur",items:[["leo","Léon XIII, Depuis le jour"],["fou","Fouillée, Les études classiques et la démocratie"],["sch","Schwickerath, Jesuit Education"],["roch","Rochemonteix, Le collège de La Flèche"],["dup","Mgr Dupanloup"],["roll","Rollin, qu'il nomme d'après Rochemonteix"]]}];
 
 /* Planches : la gravure en tête de chaque page, et celles qui suivent un titre de section (indice du <h2>) */
+/* planches : en tête (top), dans la marge après le n-ième titre (0, 1…), dans le corps après ce titre (c0, c1…) */
+const SCENES=["fanfare","hockey","portique","detente"];
 const PLX={
- mat:{latin:"virgile",grec:"homere",francais:["fenelon","bossuet"],histoire:"groulx",philo:"thomas"},
- cls:{elements:"classe",syntaxe:"smarie1919",methode:"classe",versification:"virgile","belles-lettres":"homere",rhetorique:"ciceron",philo1:"thomas",philo2:"hero"},
- txt:{but:{top:"hero",4:"thomas"},vie:{top:"sortie",4:"smarie1919"},fruits:{top:"csm"},pedagogie:{top:"classe"},
-  origines:{top:"laval",0:"franquelin",1:"pseminaire",2:"college"},auteurs:{0:"homere",1:["ciceron","demosthene"],2:["fenelon","bossuet"]},
-  manuels:{top:"shyacinthe"},pourquoi:{top:"hero",1:"groulx",2:"thomas"},critiques:{},aujourdhui:{},philosophies:{},amerique:{},maux:{},retablir:{},machines:{},abrege:{},acces:{top:"pseminaire"},maitre:{top:"thomas",4:"groulx"}}
+ part:{cours:"recreation",valeur:"disputa",ecole:"classe",retablissement:"nicolet"},
+ prog:"herrade",
+ mat:{latin:"virgile",grec:"acropole",francais:["fenelon","bossuet"],histoire:"groulx",philo:"socrate"},
+ cls:{elements:"grammaire",syntaxe:"esope",methode:"cesar",versification:"virgile","belles-lettres":"homere",rhetorique:"ciceron",philo1:"aristote",philo2:"orrery"},
+ txt:{pourquoi:{top:"hero",1:"groulx",2:"classe",c4:"cour1926"},
+  origines:{top:"laval",0:["ignace","ratio"],1:"franquelin",c1:"pseminaire",2:"college"},pedagogie:{top:"classe"},maitre:{top:"thomas",4:"groulx"},
+  auteurs:{top:"parnasse",0:"homere",1:["ciceron","demosthene"],2:["fenelon","bossuet"]},manuels:{top:"nature"},
+  vie:{top:"sortie",1:"groupe1867",2:"chapelletr",c3:"fanfare",4:"smarie1919",c4:"hockey",5:"portique",c6:"detente"},
+  acces:{top:"pseminaire",4:"csm",7:"rigaud"},
+  but:{top:"leduc",2:"aristote",4:"thomas"},fruits:{top:"conventum"},critiques:{top:"disputa",c11:"socrate"},
+  philosophies:{top:"aristote"},aujourdhui:{top:"shyacinthe"},maux:{top:"steen"},amerique:{top:"yale",2:"harvard"},machines:{top:"orrery"},
+  retablir:{top:"levis",2:"classe"},abrege:{top:"rigaud"},vocabulaire:{top:"vieuxmtl"},sources:{top:"franquelin"}}
 };
 
 /* Tableau des auteurs à traduire, Petit Séminaire de Québec, 1863 (clé q63, par classe) */
@@ -1319,9 +1373,11 @@ const SUBMATCH={latin:["latin"],grec:["grec"],francais:["francais"],histoire:["h
 const bById=Object.fromEntries(B.map(b=>[b.id,b]));
 LV.forEach(l=>{if(CLSX[l.id])l.rl=CLSX[l.id].ratio});
 const cap=m=>`${esc(m.t)}. — ${esc(m.a.charAt(0).toUpperCase()+m.a.slice(1))}, ${esc(m.d)}.`;
-const plate=k=>{const m=IMG[k];return m?`<img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"${m.pos?` style="object-position:${m.pos}"`:""}><figcaption>${cap(m)}</figcaption>`:""};
+/* une planche s'ouvre en grand quand on la touche ; sans script, le lien mène à l'image */
+const zoom=k=>{const m=IMG[k];return `<a class="zm" href="${m.f}" data-pl="${k}" title="Agrandir la planche"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"${m.pos?` style="object-position:${m.pos}"`:""}></a>`};
+const plate=k=>IMG[k]?zoom(k)+`<figcaption>${cap(IMG[k])}</figcaption>`:"";
 let PLN=0;
-const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const m=IMG[k];if(!m)return"";PLN++;return`<figure class="plate ${cls}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async"><figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
+const fig=(k,cls="")=>{if(!k)return"";if(Array.isArray(k))return`<div class="pair ${cls}">${k.map(x=>fig(x)).join("")}</div>`;const m=IMG[k];if(!m)return"";PLN++;return`<figure class="plate ${cls}">${zoom(k)}<figcaption><span class="pl">Pl. ${PLN}.</span>${cap(m)}</figcaption></figure>`};
 /* numéros de paragraphe, dans la marge de gauche ; #page-pN cite un paragraphe */
 const numerote=(root,key)=>{let n=0;root.querySelectorAll("p").forEach(p=>{if((p.className&&p.className!=="dc")||p.closest("figure,table,.book,.notes,.colophon,.pager,.chiffres,.note,details,.lead"))return;n++;p.classList.add("np");p.id=key+"-p"+n;p.insertAdjacentHTML("afterbegin",`<a class="pn" href="#${key}-p${n}" title="Paragraphe ${n} : lien à citer" aria-label="Paragraphe ${n}">${n}</a>`)})};
 const dropcap=root=>{const p=[...root.querySelectorAll("p")].find(x=>!x.closest(".lead,.crumb,.inline-toc,figure,.chiffres,.note,.book,.colophon")&&!x.className);if(p&&!(p.firstElementChild&&p.firstElementChild.matches(".sc")&&p.textContent.trim().startsWith(p.firstElementChild.textContent.trim()))&&/^[A-ZÀ-ÖØ-Ý]/.test(p.textContent.trim()))p.classList.add("dc")};
@@ -1332,8 +1388,8 @@ document.querySelectorAll("[data-plate]").forEach(f=>f.innerHTML=plate(f.dataset
   ["39","auteurs et recueils latins, grecs et français à traduire, de l'Epitome à Thucydide",s("q63","Programme du Petit Séminaire de Québec, 1863")],
   ["37","heures d'examen écrit pour le baccalauréat, sans livres ni notes, sous un pseudonyme",s("lav","Annuaire de l'Université Laval, 1888-1889, p. 132")],
   ["⅔","des points exigés à chacun des deux examens pour être bachelier ès arts",s("lav","Ibid., p. 131-132")]];
- const po=[["pourquoi","hero","Pourquoi ?"],["cours","virgile","Ce qu'était le cours"],["valeur","thomas","Sa valeur"],["ecole","classe","L'école d'aujourd'hui"],["retablissement","pseminaire","Le rétablir"],["bibliotheque","franquelin","Bibliothèque"]];
- $("seuil").innerHTML=`<h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><h2>Les parties de l'ouvrage</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><div class="orn">❦</div>`}
+ const po=[["pourquoi","hero","Pourquoi ?"],["cours","virgile","Ce qu'était le cours"],["valeur","thomas","Sa valeur"],["ecole","steen","L'école d'aujourd'hui"],["retablissement","nicolet","Le rétablir"],["bibliotheque","jerome","Bibliothèque"]];
+ $("seuil").innerHTML=`<h2>Les parties de l'ouvrage</h2><div class="portes">${po.map(([h,k,t])=>{const m=IMG[k];return`<a href="#${h}"><img src="${m.f}" alt="${esc(m.t)}" loading="lazy" decoding="async" style="object-position:${m.pos||"50% 30%"}"><b>${t}</b><i>${esc(m.t)}</i></a>`}).join("")}</div><h2>Des élèves et de leurs maisons</h2><div class="scenes">${SCENES.map(k=>`<figure class="plate">${zoom(k)}<figcaption>${cap(IMG[k])}</figcaption></figure>`).join("")}</div><p class="center small"><a href="#vie">De la vie au collège</a> · <a href="#credits">Toutes les planches</a></p><h2>Le cours en quelques nombres</h2><div class="chiffres">${ch.map(([b,t,a])=>`<div><b>${b}</b><span>${t}</span>${a}</div>`).join("")}</div><div class="orn">❦</div>`}
 $("nbook").textContent=B.length+" ouvrages";
 
 
@@ -1375,7 +1431,7 @@ const pageLi=([h,t,s])=>{const i=CPAGES.findIndex(c=>c[0]===h);return `<li><a hr
 const detailCours=()=>`<p class="toc-sub">Les cinq matières : ${Object.entries(SUBJ).map(([k,v])=>`<a href="#${k}">${v}</a>`).join(" · ")}<br>Les huit classes : ${LV.map(l=>`<a href="#${l.id}">${esc(l.n)}</a>`).join(" · ")}</p>`;
 $("tocP").innerHTML=PARTS.map(p=>`<div class="part"><a href="#${p.id}" style="color:inherit;text-decoration:none">${p.n} · ${p.t}</a></div><ul class="toc-b">${p.pages.map(pageLi).join("")}</ul>${p.id==="cours"?detailCours():""}`).join("");
 function renderPart(id){const k=PARTS.findIndex(p=>p.id===id),p=PARTS[k],pv=PARTS[k-1],nx=PARTS[k+1];
- let h=`<div class="crumb"><a href="#accueil">Table</a></div><div class="kick">${p.n}</div><h1>${p.t}</h1><p class="lead">${p.lead}</p><ul class="toc-b">${p.pages.map(pageLi).join("")}</ul>`;
+ let h=`<div class="crumb"><a href="#accueil">Table</a></div><div class="kick">${p.n}</div><h1>${p.t}</h1><p class="lead">${p.lead}</p>${(PLN=0,fig(PLX.part[id],"top"))}<ul class="toc-b">${p.pages.map(pageLi).join("")}</ul>`;
  if(id==="cours")h+=`<h2>Les cinq matières</h2><ul class="toc-b">${Object.entries(SUBJ).map(([k2,v],i)=>`<li><a href="#${k2}"><b>${v}</b></a><span class="dots"></span><span class="pg">matière</span><span class="sub">${esc(MATX[k2].lead.split(/[.:;]/)[0])}</span></li>`).join("")}</ul><h2>Les huit classes</h2><ul class="toc-b">${LV.map((l,i)=>`<li><a href="#${l.id}"><b>${R[i]}. ${esc(l.n)}</b></a><span class="dots"></span><span class="pg"><i>${esc(l.rl)}</i></span></li>`).join("")}</ul>`;
  h+=`<div class="pager">${pv?`<a href="#${pv.id}">← ${pv.t}</a>`:'<a href="#pourquoi">← Pourquoi le cours classique ?</a>'}${nx?`<a href="#${nx.id}">${nx.t} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
  $("partie").innerHTML=h}
@@ -1409,7 +1465,7 @@ const S19={elements:{latin:"Grammaire latine (Ragon) ; Épitome ; Cicéron",grec
  philo2:{latin:"—",grec:"—",francais:"—",histoire:"—",autres:"Théodicée et morale (Jouin) ; apologétique ; mécanique, physique, cosmographie"}};
 function renderProg(){const N=Notes();
  const jp=CPAGES.findIndex(c=>c[0]==="programme");
- let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a></div><div class="kick">${R[jp]}</div><h1>Du programme des huit classes</h1><p class="lead">Où l'on donne ce qu'on étudiait dans chaque classe, d'après le programme du collège Sainte-Marie en 1919, avec la concordance des classes et l'examen du baccalauréat.</p>`;
+ let h=`<div class="crumb"><a href="#accueil">Table</a> · <a href="#cours">Première partie</a></div><div class="kick">${R[jp]}</div><h1>Du programme des huit classes</h1><p class="lead">Où l'on donne ce qu'on étudiait dans chaque classe, d'après le programme du collège Sainte-Marie en 1919, avec la concordance des classes et l'examen du baccalauréat.</p>`;PLN=0;h+=fig(PLX.prog,"top");
  h+=N.put(`<p>Au collège Sainte-Marie, en 1919, le cours d'études, « tout en restant vraiment classique », était adapté aux exigences du pays : outre les lettres latines, grecques et françaises, il comprenait l'histoire, la géographie, les mathématiques et l'anglais. Après la Rhétorique suivaient deux années consacrées à la philosophie, aux mathématiques et aux sciences naturelles.{s19|Cours classique} Le tableau suivant donne la matière de l'enseignement de chaque classe.{s19|Matière de l'enseignement}</p>`);
  h+=`<div class="scroll"><table class="rtab" style="min-width:820px"><thead><tr><th>Classe</th><th>Latin</th><th>Grec</th><th>Français</th><th>Histoire</th><th>Philosophie, religion, sciences, anglais</th></tr></thead><tbody>${LV.map(l=>`<tr><th scope="row"><a href="#${l.id}">${esc(l.n)}</a></th>${["latin","grec","francais","histoire","autres"].map(k=>{const v=S19[l.id][k];return v==="—"?'<td class="m">—</td>':`<td>${esc(v)}</td>`}).join("")}</tr>`).join("")}</tbody></table></div>`;
  h+=`<h2>Concordance des classes</h2>`+N.put(`<p>Les noms des classes ont changé avec le temps. Le Petit Séminaire de Québec les comptait encore à la française, de la septième à la rhétorique, et partageait en deux années ce que d'autres maisons nommaient les belles-lettres ;{q63|passim} le Petit Séminaire de Montréal commençait en sixième.{m00|II} Le <i>Ratio</i> ne compte que cinq classes de lettres, suivies du cours de philosophie.{rat|Règles des professeurs} La concordance qui suit est établie d'après le contenu des programmes ; elle n'est qu'approchée.</p>`)+concTable();
@@ -1460,7 +1516,7 @@ function renderText(key){const N=Notes(),P=PGX[key],AP=key==="pourquoi",j=CPAGES
  const heads=[...P.body.matchAll(/<h2>(.*?)<\/h2>/g)].map(m=>m[1]);
  if(heads.length>2)h+=`<p class="inline-toc">${heads.map((x,n)=>`<a href="#${key}" data-to="t-${n}">${x}</a>`).join(" · ")}</p>`;
  const PX=PLX.txt[key]||{};PLN=0;h+=fig(PX.top,"top");
- let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i],"side")})).replace("@@CONC@@",concTable());
+ let n=0;h+=N.put(P.body.replace(/<h2>(.*?)<\/h2>/g,(m0,t)=>{const i=n++;return `<h2 id="t-${i}">${t}</h2>`+fig(PX[i],"side")+fig(PX["c"+i],"corps")})).replace("@@CONC@@",concTable());
  if(key==="auteurs")h+=autTable(N);
  h+=N.html()+`<div class="pager">${pv?`<a href="#${pv[0]}">← ${pv[1]}</a>`:j===0?'<a href="#pourquoi">← Pourquoi le cours classique ?</a>':AP?'<a href="#accueil">← Accueil</a>':AX?'<a href="#accueil">← Table des matières</a>':'<a href="#accueil">← Table des matières</a>'}${nx?`<a href="#${nx[0]}">${nx[1]} →</a>`:'<a href="#bibliotheque">Bibliothèque →</a>'}</div>`;
  $("texte").innerHTML=h;}
@@ -1478,6 +1534,9 @@ document.addEventListener("keydown",e=>{if(!$("sov").hidden){if(e.key==="Escape"
 document.addEventListener("click",e=>{const a=e.target.closest("a[data-b]");if(a){F.forEach(i=>$(i).value="");renderBooks();pending=a.dataset.b;if(location.hash==="#bibliotheque"){e.preventDefault();jump()}}
  const t=e.target.closest("a[data-to]");if(t){e.preventDefault();$(t.dataset.to)?.scrollIntoView({behavior:"smooth",block:"start"})}});
 
+/* agrandissement des planches */
+const zd=$("zoom");
+document.addEventListener("click",e=>{const a=e.target.closest("a.zm");if(a&&!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&zd.showModal){e.preventDefault();const m=IMG[a.dataset.pl];zd.innerHTML=`<img src="${m.f}" alt="${esc(m.t)}"><p>${cap(m)} ${esc(m.l)}.</p><button type="button">Fermer</button>`;zd.showModal()}else if(zd.open&&(e.target===zd||e.target.closest("#zoom button")))zd.close()});
 /* routage */
 const views=[...document.querySelectorAll("[data-view]")];
 const NAVOF={programme:"cours",bibliotheque:"bibliotheque",credits:"",accueil:""};
